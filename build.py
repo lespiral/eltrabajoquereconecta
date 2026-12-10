@@ -36,12 +36,15 @@ def slugify(s):
 
 
 BOLD = re.compile(r"\*\*(.+?)\*\*")
+ITAL = re.compile(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)")
 
 
 def bold(v):
-    """**text** → negreta, a qualsevol text (recorre llistes i diccionaris)."""
+    """**text** → negreta i *text* → cursiva, a qualsevol text (recorre llistes i diccionaris)."""
     if isinstance(v, str):
-        return Markup(BOLD.sub(r"<strong>\1</strong>", str(escape(v)))) if "**" in v else v
+        if "*" not in v:
+            return v
+        return Markup(ITAL.sub(r"<em>\1</em>", BOLD.sub(r"<strong>\1</strong>", str(escape(v)))))
     if isinstance(v, list):
         return [bold(x) for x in v]
     if isinstance(v, dict):

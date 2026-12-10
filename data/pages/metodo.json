@@ -1,32 +1,31 @@
 {
-  "title": "El método",
-  "kicker": "Origen y atribución",
-  "description": "Qué es el Trabajo que Reconecta, quién lo desarrolló y cómo se cita su origen en esta web.",
-  "lead": "De dónde viene este trabajo y cómo lo cuidamos al compartirlo.",
-  "sections": [
-    {
-      "type": "text",
-      "title": "Origen",
-      "paragraphs": [
-        "El Trabajo que Reconecta lo desarrolló Joanna Macy, junto con otras personas, a partir de los años setenta del siglo XX. Reúne prácticas de grupo para sentir y compartir lo que nos provoca la situación del mundo, y para pasar de ahí a la acción.",
-        "[Per confirmar: nombres de quienes lo han desarrollado junto a Macy, obras de referencia y datos biográficos, verificados uno a uno antes de publicar]"
-      ]
-    },
-    {
-      "type": "text",
-      "title": "Cómo lo citamos",
-      "paragraphs": [
-        "Cada práctica guiada indica su fuente y a quién se atribuye. Las explicaciones están escritas con palabras propias y solo se cita en frases cortas y con la fuente.",
-        "Esta web no es la web oficial del método ni habla en nombre de Joanna Macy ni de otras organizaciones."
-      ]
-    },
-    {
-      "type": "note",
-      "style": "care",
-      "title": "Un trabajo sensible al trauma",
-      "paragraphs": [
-        "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja de hacer cualquier práctica que te desborde. No sustituye a la psicoterapia ni al acompañamiento profesional."
-      ]
-    }
-  ]
+ "title": "El método",
+ "kicker": "Origen y atribución",
+ "description": "Qué es el Trabajo que Reconecta, quién lo desarrolló y cómo se cita su origen en esta web.",
+ "lead": "De dónde viene este trabajo y cómo lo cuidamos al compartirlo.",
+ "sections": [
+  {
+   "type": "text",
+   "title": "Origen",
+   "paragraphs": [
+    "El Trabajo que Reconecta nació a finales de los años setenta, cuando Joanna Macy (1929–2025) y otras personas, entre ellas Chellis Glendinning y Fran Peavey, comprobaron que compartir en grupo el miedo y el dolor por el mundo daba energía para actuar. Al principio se llamó *Despair and Empowerment Work*. Después se fue difundiendo con libros como *Despair and Personal Power in the Nuclear Age* (Macy, 1983), *Coming Back to Life* (Macy y Molly Young Brown, 1998) y *Active Hope* (Macy y Chris Johnstone, 2012; en castellano, *Esperanza activa*, Ediciones La Llave)."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Cómo lo citamos",
+   "paragraphs": [
+    "Cada práctica guiada indica su fuente y a quién se atribuye. Las explicaciones están escritas con palabras propias y solo se cita en frases cortas y con la fuente.",
+    "Esta web no es la web oficial del método ni habla en nombre de Joanna Macy ni de otras organizaciones."
+   ]
+  },
+  {
+   "type": "note",
+   "style": "care",
+   "title": "Un trabajo sensible al trauma",
+   "paragraphs": [
+    "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja de hacer cualquier práctica que te desborde. No sustituye a la psicoterapia ni al acompañamiento profesional."
+   ]
+  }
+ ]
 }
