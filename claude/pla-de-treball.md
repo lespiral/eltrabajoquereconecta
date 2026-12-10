@@ -102,6 +102,17 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Pendent: esperar propagació (minuts a hores); mirar que GitHub Pages passi el «DNS check» i activar «Enforce HTTPS»; comprovar https://eltrabajoquereconecta.com i /ca/.
 - Trucs SWPanel: el «Guardar canvis» de «Modificar» no s'activa → crear nou registre i esborrar l'antic; el camp Host de l'arrel ha d'anar BUIT (no «@»); als formularis, després d'escriure, `End BackSpace <última lletra>` activa la validació; als hostnames del domini cal prémer el botó «Canviar DNS» de cada fila i escriure tot seguit.
 
+## Millores de l'auditoria, fase 1 (10/12/2026, branca `millores-fase1`, NO publicada)
+- Font: Drive › «Claude IA - Gestor De Disseny de Producte Digital» › «86 Auditoria i millores d'eltrabajoquereconecta.com (10/12/2026)». Ordre del projecte «Gestor de disseny»: aplicar a la branca i no publicar fins que l'Aleix digui «publica».
+- Fet (commit 15da745): H1 «Atravesar en compañía lo que nos duele del mundo» / «Travessar en companyia allò que ens fa mal del món» (decisió de l'Aleix); botons «Recorre la Espiral» + «Leer los artículos» i final «Escríbeme» (ES/CA); targeta «Prácticas guiadas» marcada «En preparación»; «Artículos» enllaça a la Biblioteca; bloc «Para leer» amb els 2 articles; propostes d'Elara amb títol «Taller o ciclo en grupo» i tres enllaços diferents amb «se abre otra web»; títol de pestanya de la portada «… el método de Joanna Macy en español» / «… en català»; bloc «Cómo lo citamos» tret d'«El método» (i la frase «no es la web oficial…» treta del tot, decisió de l'Aleix); subtítol i kicker d'«El método» ajustats.
+- També canviat per coherència (a revisar per l'Aleix): metadescripció de portada, descripció del lloc, text del peu i subtítol de la Biblioteca ja no diuen «prácticas guiadas» com a disponibles (la Biblioteca diu que estan en preparació). Els textos nous (lead de portada, intro de «Para leer», kickers) són PROPOSTA.
+- Nou al generador: tipus de secció `articles`, camp de pàgina `tab_title`, `cta2`, `path` i `note` a les targetes.
+- Resultat de la cerca de frases semblants: cap altra frase tipus «web oficial» ni «Cómo lo citamos» a portada, «La Espiral» o Biblioteca; l'única menció a «fuente y atribución» que quedava era el subtítol de la Biblioteca (canviat) i la plantilla de les futures pràctiques (correcta).
+- Verificat amb build de vista prèvia (0 errors) i captures a 390 i 1440 px, sense desbordament ni errors de JS. Falta passar a main amb un build final (no preview) quan l'Aleix digui «publica».
+- Fase 2 (graella 1/2/3 columnes, àrees tàctils 44 px, 14 px mínim, «Cuidar el ritmo» a una línia fora d'«La Espiral», final d'article, «Quién soy»/«El método» ampliats, infografies): pendent d'aprovació de l'Aleix.
+- HTTPS: el DNS (A i www) ja resol bé, però GitHub segueix amb «DNS check in progress» (19:20); tornar a mirar i activar «Enforce HTTPS».
+- Còpia de seguretat: pendent; un zip de main (1,6 MB) no es pot pujar a Drive des d'aquest entorn (el repositori públic a GitHub és la còpia). El «Protocol d'emergència» es pot escriure com a document de Drive.
+
 ## Decisions pendents de l'Aleix
 - Fonts, llicències i atribució de les pràctiques; circuit Creació de cursos → Revisor → aquí.
 - Veu dels àudios.
