@@ -2,12 +2,12 @@
   "home": true,
   "nav_title": "Inici",
   "title": "El Treball que Reconnecta",
-  "kicker": "El mètode de Joanna Macy",
+  "kicker": "El Treball que Reconnecta",
   "description": "Articles sobre el Treball que Reconnecta, el mètode de Joanna Macy per travessar en companyia allò que ens fa mal del món.",
-  "h1": "Travessar en companyia allò que ens fa mal del món",
-  "lead": "El Treball que Reconnecta és un camí per fer lloc al que ens fa mal i tornar a l'acció des d'aquí, amb altres persones.",
+  "h1": "Del dolor pel món a l'acció amb esperança",
+  "lead": "Un camí en quatre passos per transformar el malestar davant la crisi ecològica i social en energia per actuar, amb altres persones.",
   "cta": {
-    "label": "Recorre l'Espiral",
+    "label": "Recórrer l'Espiral",
     "path": "ca/espiral/"
   },
   "sections": [
@@ -49,6 +49,40 @@
           ]
         }
       ]
+    },
+    {
+      "type": "route",
+      "kicker": "Després de llegir, caminar",
+      "title": "Aviat podràs recórrer l'Espiral en set passos, gratis",
+      "intro": "Camins d'Esperança [Activa] adapta l'Espiral en cursos gratuïts amb pràctiques guiades per fer a l'aire lliure.",
+      "items": [
+        {
+          "kicker": "Aquí",
+          "title": "Llegeix l'Espiral",
+          "text": "Entén els quatre passos i d'on ve el mètode.",
+          "path": "ca/espiral/",
+          "link": "Llegir l'Espiral"
+        },
+        {
+          "kicker": "Camins d'Esperança [Activa]",
+          "title": "Practica caminant",
+          "text": "Set passos, gratuïts. A cada un, una pràctica guiada, una ruta per caminar a prop de casa i un primer pas possible.",
+          "tag": "Properament",
+          "now": true
+        },
+        {
+          "kicker": "Elara Social",
+          "title": "Viu-ho amb altres persones",
+          "text": "Si prefereixes fer-ho en grup i acompanyat, descobreix les propostes d'Elara Social.",
+          "path": "ca/#propostes-per-viure-ho-en-persona",
+          "link": "Veure les propostes"
+        }
+      ],
+      "button": {
+        "label": "Avisa'm quan s'obri",
+        "href": "https://xn--esperanaactiva-mjb.cat"
+      },
+      "note": "Et portem a esperançaactiva.cat (en castellà, esperanzaactiva.org). Aquí no demanem el teu correu."
     },
     {
       "type": "cards",
@@ -139,7 +173,11 @@
   ],
   "tab_title": "El Treball que Reconnecta · el mètode de Joanna Macy en català",
   "cta2": {
-    "label": "Llegeix els articles",
-    "path": "ca/biblioteca/"
+    "label": "Com funciona el mètode",
+    "path": "ca/metode/"
+  },
+  "infographic": {
+    "alt": "Un fil embullat es desembulla i entra en una espiral de quatre passos. Del centre surt una fletxa que torna a l'acció. Els quatre passos són llistats a sota.",
+    "back": "Tornar a l'acció"
   }
 }
