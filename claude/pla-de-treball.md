@@ -6,6 +6,8 @@
 - 10/12/2026, Aleix: nom del repositori lespiral/eltrabajoquereconecta (públic).
 - 10/12/2026, Aleix: món visual = base d'Elara (blau #002445, verd #557e4c, crema, Montserrat i Lato) amb un accent propi per a la Espiral. L'accent encara no està triat: es mostraran 2 o 3 proves a la vista prèvia. Quan es triï, apuntar-ho a la Guia de marca (10).
 
+- 10/12/2026, Aleix: correu de contacte de la web = esperanza.activa@elarasocial.com (és el mateix de les webs d'Elara i Camins).
+
 ## Estat
 - Repositori creat el 10/12/2026 (buit; primer commit a main: README i aquest pla, sense web). GitHub Pages NO activat. DNS: cap servei creat per a aquest domini.
 - L'app de Claude de GitHub només té accés a repositoris concrets: s'hi ha afegit aquest el 10/12/2026 (amb l'OK de l'Aleix) perquè hi pugui pujar. A la mateixa pàgina hi ha una sol·licitud de permisos pendent de l'app que NO s'ha tocat.
@@ -32,7 +34,7 @@
 5. SEO tècnic: sitemap, robots, llms.txt, JSON-LD. DNS i redirecció del .cat només amb OK explícit.
 
 ## Decisions pendents de l'Aleix
-- Accent de color. Correu de contacte de la web.
+- Accent de color.
 - Si els 2 articles del mètode d'elarasocial.com es traslladen aquí.
 - Fonts, llicències i atribució de les pràctiques; circuit Creació de cursos → Revisor → aquí.
 - Veu dels àudios.
