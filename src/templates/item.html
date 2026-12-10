@@ -22,6 +22,7 @@
   {% for b in item.body %}
     {% if b is string %}<p>{{ b }}</p>
     {% elif b.h2 %}<h2>{{ b.h2 }}</h2>
+    {% elif b.h3 %}<h3>{{ b.h3 }}</h3>
     {% elif b.list %}<ul class="ticks">{% for x in b.list %}<li>{{ x }}</li>{% endfor %}</ul>
     {% elif b.quote %}<blockquote><p>{{ b.quote }}</p>{% if b.source %}<footer>{{ b.source }}</footer>{% endif %}</blockquote>
     {% endif %}

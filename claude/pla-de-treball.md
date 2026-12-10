@@ -43,8 +43,13 @@
 ## Propostes a la portada (decidit per l'Aleix, 10/12/2026)
 - Secció «Propostes per viure-ho en persona» amb 3 targetes que enllacen a Elara Social (castellà i català): taller/cicle d'El Treball que Reconnecta, grup regular i acompanyament individual. Els textos són resums meus (proposta) de les pàgines d'Elara; no hi ha preus ni dates, que es consulten a elarasocial.com. Si Elara canvia aquelles pàgines, cal revisar-ho. Camins d'Esperança [Activa] no hi és (només es van triar aquestes tres).
 
+## Articles traslladats d'Elara (decidit per l'Aleix, 10/12/2026)
+- Els 2 articles del mètode d'elarasocial.com són ara aquí, en castellà i català, amb `"approved": true` (l'Aleix els va aprovar): «El arte de sostener el mundo…» (2026-03-20; slug ca `lart-de-sostenir-el-mon-…`) i «¿Por qué facilito el Trabajo que Reconecta?» (2026-03-12; slug ca `per-que-facilito-el-treball-que-reconnecta`). Fitxers `data/articles/` i `data/ca/articles/` (stems `el-arte-de-sostener-el-mundo` i `por-que-facilito`). El cos és el text de l'Aleix, sense canvis; només s'hi han afegit `description` (PROPOSTA meva, 1 frase) i els subtítols h3 (la plantilla ara admet `{"h3": …}`).
+- No s'ha traslladat la foto (aquesta web encara no té canal d'imatges d'article; Per confirmar si es vol, i amb quina font/llicència).
+- La biblioteca (/biblioteca/ i /ca/biblioteca/) ja existeix amb aquests 2 articles.
+- NO s'ha tocat el repositori d'Elara: els articles hi continuen publicats. Cal un prompt per al projecte web d'Elara (redirecció o retirada, i enllaç cap aquí; Per confirmar què prefereix l'Aleix). Fins que no es faci, hi ha contingut duplicat entre les dues webs (el canonical de cada web apunta a ella mateixa).
+
 ## Decisions pendents de l'Aleix
-- Si els 2 articles del mètode d'elarasocial.com es traslladen aquí.
 - Fonts, llicències i atribució de les pràctiques; circuit Creació de cursos → Revisor → aquí.
 - Veu dels àudios.
 
