@@ -5,8 +5,17 @@
   {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
   {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
   {% if s.list %}<ul class="ticks">{% for x in s.list %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
-  {% if s.more %}<p><a href="{{ aroot }}{{ pp[s.more.page] }}">{{ s.more.label }}</a></p>{% endif %}
+  {% if s.more %}<p><a href="{{ aroot }}{{ s.more.path or pp[s.more.page] }}">{{ s.more.label }}</a></p>{% endif %}
 </div></section>
+{% elif s.type == "profile" %}
+<section class="sec" id="{{ s.id }}"><div class="wrap"><div class="profile">
+  <figure class="profile__photo"><img src="{{ aroot }}assets/img/quien-soy/{{ s.image.file }}-600.webp" srcset="{{ aroot }}assets/img/quien-soy/{{ s.image.file }}-400.webp 400w, {{ aroot }}assets/img/quien-soy/{{ s.image.file }}-600.webp 600w" sizes="(max-width: 760px) 220px, 300px" alt="{{ s.image.alt }}" width="600" height="750" decoding="async"></figure>
+  <div class="profile__text">
+    {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+    {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+    {% if s.more %}<p><a class="more" href="{{ aroot }}{{ s.more.path or pp[s.more.page] }}">{{ s.more.label }}</a></p>{% endif %}
+  </div>
+</div></div></section>
 {% elif s.type == "cards" %}
 <section class="sec{% if not s.plain %} sec--tint{% endif %}" id="{{ s.id }}"><div class="wrap">
   {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}

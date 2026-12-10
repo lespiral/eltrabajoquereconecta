@@ -5,12 +5,22 @@
   "lead": "Quien acompaña estas prácticas y escribe estos artículos.",
   "sections": [
     {
-      "type": "text",
+      "type": "profile",
+      "image": {
+        "file": "aleix-boronat",
+        "alt": "Retrato de Aleix Boronat"
+      },
       "paragraphs": [
-        "Soy Aleix Boronat. Acompaño procesos personales y de grupo como terapeuta gestalt y facilito el Trabajo que Reconecta.",
-        "También enseño y acompaño mindfulness. Me he formado con Jack Kornfield y Tara Brach y, en mindfulness sensible al trauma, sigo la línea de David A. Treleaven y Willoughby Britton.",
+        "Soy Aleix Boronat. Soy terapeuta gestalt, con formación en Psicología Humanista y en Psicoterapia Integrativa (programa SAT), y facilito El Trabajo que Reconecta.",
+        "También soy mentor y profesor de mindfulness. Me he formado con Jack Kornfield y Tara Brach y, en mindfulness sensible al trauma, sigo la línea de David A. Treleaven y Willoughby Britton.",
+        "Dirijo y cofundé L'Espiral, Psicoterapia y Desarrollo Humano, y soy fundador de Elara Social, donde unimos el trabajo personal y la consciencia con el apoyo comunitario ante los retos sociales y ecológicos.",
+        "Llegué a este trabajo a través del libro *Esperanza activa*, de Joanna Macy y Chris Johnstone, y del curso de Johnstone en activehope.training.",
         "Esta web es un proyecto propio, relacionado con Elara Social."
-      ]
+      ],
+      "more": {
+        "path": "articulos/por-que-facilito-el-trabajo-que-reconecta/",
+        "label": "Léelo en ¿Por qué facilito el Trabajo que Reconecta?"
+      }
     }
   ]
 }

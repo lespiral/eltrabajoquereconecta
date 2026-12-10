@@ -126,3 +126,11 @@ blockquote footer { font-size: .9rem; font-style: normal; color: var(--muted); }
 .figure__cap { margin-top: 8px; font-size: .875rem; color: var(--muted, #4a5a66); text-align: left; }
 .card--img { padding-top: 0; overflow: hidden; border-top-width: 0; }
 .card__img { display: block; width: calc(100% + 48px); max-width: none; margin: 0 -24px 16px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* Perfil (Quién soy): foto i text */
+.profile { display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); gap: clamp(24px, 5vw, 56px); align-items: start; }
+.profile__photo { margin: 0; }
+.profile__photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
+.profile__text { max-width: 40em; }
+.profile__text > :first-child { margin-top: 0; }
+@media (max-width: 760px) { .profile { grid-template-columns: 1fr; } .profile__photo { width: 220px; } }
