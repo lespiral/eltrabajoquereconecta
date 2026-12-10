@@ -2,12 +2,12 @@
   "home": true,
   "nav_title": "Inicio",
   "title": "El Trabajo que Reconecta",
-  "kicker": "El método de Joanna Macy",
+  "kicker": "El Trabajo que Reconecta",
   "description": "Artículos sobre el Trabajo que Reconecta, el método de Joanna Macy para atravesar en compañía lo que nos duele del mundo.",
-  "h1": "Atravesar en compañía lo que nos duele del mundo",
-  "lead": "El Trabajo que Reconecta es un camino para dar espacio a lo que nos duele y volver a la acción desde ahí, con otras personas.",
+  "h1": "Del dolor por el mundo a la acción con esperanza",
+  "lead": "Un camino en cuatro pasos para transformar el malestar ante la crisis ecológica y social en energía para actuar, junto a otras personas.",
   "cta": {
-    "label": "Recorre la Espiral",
+    "label": "Recorrer La Espiral",
     "path": "espiral/"
   },
   "sections": [
@@ -49,6 +49,40 @@
           ]
         }
       ]
+    },
+    {
+      "type": "route",
+      "kicker": "Después de leer, caminar",
+      "title": "Pronto podrás recorrer la Espiral en siete pasos, gratis",
+      "intro": "Caminos de Esperanza [Activa] adapta la Espiral en cursos gratuitos con prácticas guiadas para hacer al aire libre.",
+      "items": [
+        {
+          "kicker": "Aquí",
+          "title": "Lee la Espiral",
+          "text": "Entiende los cuatro pasos y de dónde viene el método.",
+          "path": "espiral/",
+          "link": "Leer la Espiral"
+        },
+        {
+          "kicker": "Caminos de Esperanza [Activa]",
+          "title": "Practica caminando",
+          "text": "Siete pasos, gratis. En cada uno, una práctica guiada, una ruta para caminar cerca de casa y un primer paso posible.",
+          "tag": "Próximamente",
+          "now": true
+        },
+        {
+          "kicker": "Elara Social",
+          "title": "Vívelo con otras personas",
+          "text": "Si prefieres hacerlo en grupo y acompañado, descubre las propuestas de Elara Social.",
+          "path": "#propuestas-para-vivirlo-en-persona",
+          "link": "Ver las propuestas"
+        }
+      ],
+      "button": {
+        "label": "Avísame cuando se abra",
+        "href": "https://esperanzaactiva.org"
+      },
+      "note": "Te llevamos a esperanzaactiva.org (en catalán, esperançaactiva.cat). Aquí no pedimos tu correo."
     },
     {
       "type": "cards",
@@ -139,7 +173,11 @@
   ],
   "tab_title": "El Trabajo que Reconecta · el método de Joanna Macy en español",
   "cta2": {
-    "label": "Leer los artículos",
-    "path": "biblioteca/"
+    "label": "Cómo funciona el método",
+    "path": "metodo/"
+  },
+  "infographic": {
+    "alt": "Un hilo enredado se desenreda y entra en una espiral de cuatro pasos. Del centro sale una flecha que vuelve a la acción. Los cuatro pasos están listados debajo.",
+    "back": "Volver a la acción"
   }
 }

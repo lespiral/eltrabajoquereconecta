@@ -43,6 +43,24 @@
   </div>
   {% if s.more %}<p><a class="more" href="{{ aroot }}{{ s.more.path }}">{{ s.more.label }}</a></p>{% endif %}
 </div></section>
+{% elif s.type == "route" %}
+<section class="sec route" id="{{ s.id }}"><div class="wrap">
+  {% if s.kicker %}<p class="route__k">{{ s.kicker }}</p>{% endif %}
+  <h2>{{ s.title }}</h2>
+  {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
+  <ol class="route__list">
+    {% for c in s["items"] %}<li class="route__card{% if c.now %} route__card--now{% endif %}">
+      <span class="route__n" aria-hidden="true">{{ loop.index }}</span>
+      <p class="route__ck">{{ c.kicker }}</p>
+      <h3>{{ c.title }}</h3>
+      <p>{{ c.text }}</p>
+      {% if c.tag %}<span class="route__tag">{{ c.tag }}</span>{% endif %}
+      {% if c.path %}<p class="route__link"><a href="{{ aroot }}{{ c.path }}">{{ c.link }}</a></p>{% endif %}
+    </li>{% endfor %}
+  </ol>
+  <p class="route__cta"><a class="btn" href="{{ s.button.href }}">{{ s.button.label }}</a></p>
+  {% if s.note %}<p class="route__note">{{ s.note }}</p>{% endif %}
+</div></section>
 {% elif s.type == "steps" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">
   {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}

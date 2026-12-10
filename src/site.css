@@ -69,15 +69,14 @@ a.lang__a:hover { background: var(--agua-100); color: var(--agua-fosc); }
 .head { padding: clamp(40px, 8vw, 80px) 0 clamp(8px, 2vw, 20px); }
 .kicker { font: 700 .78rem/1.3 var(--font-head); letter-spacing: .08em; text-transform: uppercase; color: var(--agua-fosc); margin: 0 0 .9em; }
 .kicker a { color: inherit; }
-.kicker--light { color: var(--verd-clar); }
+.kicker--light { color: var(--verd-clar); font-size: .875rem; }
 .lead { font-size: clamp(1.1rem, 2vw, 1.3rem); color: var(--muted); }
 .meta { font-size: .92rem; color: var(--muted); }
 .hero { background: var(--blau-900); color: #fff; overflow: hidden; }
 .hero h1 { color: #fff; }
 .hero .lead { color: #dbe5ee; max-width: 36em; }
-.hero__in { display: grid; grid-template-columns: 1.4fr 1fr; align-items: center; gap: 32px; padding-block: clamp(48px, 9vw, 104px); }
-.hero__spiral { color: var(--verd-clar); opacity: .85; justify-self: center; width: min(320px, 100%); }
-@media (max-width: 760px) { .hero__in { grid-template-columns: 1fr; } .hero__spiral { width: 160px; justify-self: start; } }
+.hero__in { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 32px; padding-block: clamp(48px, 9vw, 104px); }
+@media (max-width: 860px) { .hero__in { grid-template-columns: 1fr; } }
 
 /* Seccions */
 .sec { padding: clamp(28px, 5vw, 56px) 0; }
@@ -134,3 +133,40 @@ blockquote footer { font-size: .9rem; font-style: normal; color: var(--muted); }
 .profile__text { max-width: 40em; }
 .profile__text > :first-child { margin-top: 0; }
 @media (max-width: 760px) { .profile { grid-template-columns: 1fr; } .profile__photo { width: 220px; } }
+
+/* Infografia de l'heroi (portada): fil enredat → espiral de 4 passos. Versió estàtica per defecte. */
+.hero__fig { margin: 0; width: 100%; max-width: 560px; justify-self: center; }
+.ig { display: block; width: 100%; height: auto; }
+.ig-legend { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+.ig-legend li { display: flex; gap: 10px; align-items: flex-start; color: var(--blau-100); font-size: 1rem; line-height: 1.4; }
+.ig-legend__n { flex: none; display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--agua); border: 2px solid var(--agua-200); color: #fff; font: 700 .875rem/1 var(--font-head); }
+.ig-return { margin: 14px 0 0; color: var(--sol); font: 700 1rem/1.4 var(--font-head); }
+@media (max-width: 520px) { .ig-legend { grid-template-columns: 1fr; } }
+/* Animació: només un cop en carregar, i només si la persona no ha demanat menys moviment */
+@media (prefers-reduced-motion: no-preference) {
+  .ig-draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: ig-draw 2.2s ease-out .3s forwards; }
+  .ig-draw--2 { animation-delay: 2.2s; animation-duration: 2.4s; }
+  .ig-node { opacity: 0; animation: ig-in .5s ease-out forwards; animation-delay: calc(3s + var(--i) * .45s); }
+  .ig-out { opacity: 0; animation: ig-in .8s ease-out 4.9s forwards; }
+}
+@keyframes ig-draw { to { stroke-dashoffset: 0; } }
+@keyframes ig-in { to { opacity: 1; } }
+
+/* Banda «ruta» (portada): lee la Espiral → practica caminando → vívelo con otras personas */
+.route__k { font: 700 .875rem/1.3 var(--font-head); letter-spacing: .08em; text-transform: uppercase; color: var(--agua-fosc); margin: 0 0 .8em; }
+.route__list { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: 1fr; counter-reset: ruta; }
+.route__card { position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 6px; }
+.route__card--now { background: var(--agua-100); border: 2px solid var(--agua); }
+.route__n { display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--agua); color: #fff; font: 700 1rem/1 var(--font-head); margin-bottom: .4em; }
+.route__ck { font: 700 .875rem/1.3 var(--font-head); letter-spacing: .06em; text-transform: uppercase; color: var(--agua-fosc); margin: 0; }
+.route__card h3 { margin: .1em 0 .3em; font-size: 1.2rem; }
+.route__card p { margin: 0; }
+.route__tag { align-self: flex-start; margin-top: .6em; background: var(--care); border: 1px solid var(--care-line); color: var(--care-ink); font: 700 .875rem/1.2 var(--font-head); padding: .4em .8em; border-radius: 999px; }
+.route__link { margin-top: .8em; }
+.route__link a { display: inline-flex; align-items: center; min-height: 44px; font: 700 .95rem var(--font-head); }
+.route__cta { margin: 32px 0 0; }
+.route__note { margin: 12px 0 0; font-size: .9rem; color: var(--muted); max-width: 40em; }
+@media (min-width: 860px) {
+  .route__list { grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .route__card:not(:last-child)::after { content: ""; position: absolute; top: 2.6rem; right: -36px; width: 36px; height: 0; border-top: 3px dotted var(--agua); }
+}
