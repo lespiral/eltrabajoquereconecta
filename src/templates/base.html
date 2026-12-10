@@ -14,9 +14,17 @@
   <meta property="og:type" content="{{ 'article' if kind in ('articles', 'practices') else 'website' }}">
   <meta property="og:site_name" content="{{ site.name }}">
   <meta property="og:locale" content="{{ locale }}">
+  {% if og %}<meta property="og:image" content="{{ og }}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.name }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{ og }}">{% endif %}
   {% for a in alts if not a.missing %}<link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url }}">
   {% endfor %}{% if default_alt %}<link rel="alternate" hreflang="x-default" href="{{ default_alt.url }}">{% endif %}
-  <link rel="icon" type="image/svg+xml" href="{{ aroot }}assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="{{ aroot }}assets/img/favicon-48.png">
+  <link rel="apple-touch-icon" href="{{ aroot }}assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="{{ aroot }}assets/site.css?v={{ version }}">
   {% for j in ld %}<script type="application/ld+json">{{ j }}</script>
   {% endfor %}
@@ -25,7 +33,7 @@
   <a class="skip" href="#contenido">{{ site.ui.skip }}</a>
   <header class="topbar">
     <div class="wrap topbar__in">
-      <a class="brand" href="{{ root }}"><span class="brand__name">{{ site.name }}</span></a>
+      <a class="brand" href="{{ root }}"><img class="brand__logo" src="{{ aroot }}assets/img/logo-icona.png" alt="" width="44" height="44"><span class="brand__name">{{ site.name }}</span></a>
       {% if alts and alts|length > 1 %}
       <p class="lang" role="group" aria-label="{{ site.ui.lang_label }}">
         {% for a in alts %}{% if a.current %}<span class="lang__a is-current" lang="{{ a.lang }}" aria-current="true"><span aria-hidden="true">{{ a.short }}</span><span class="sr-only">{{ a.name }}</span></span>{% elif not a.missing %}<a class="lang__a" href="{{ a.href }}" hreflang="{{ a.lang }}" lang="{{ a.lang }}"><span aria-hidden="true">{{ a.short }}</span><span class="sr-only">{{ a.name }}</span></a>{% endif %}{% endfor %}

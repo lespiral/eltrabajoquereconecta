@@ -253,7 +253,7 @@ def render(lang, template, path, kind, stem, title, description, obj=None, **ctx
     env.globals.update(site=site, lang=lang, locale=LANGS[lang]["locale"], noindex=NOINDEX, version=str(int(time.time())), nav=nav_for(lang), library_on=has_library(lang))
     out = env.get_template(template).render(root=root, aroot=aroot, canonical=canonical, alts=alts, default_alt=default, page_title=full_title,
                                             page_description=description, ld=ld_json, section_key=ctx.pop("section_key", None), kind=kind,
-                                            library_href=library_path(lang) + "/", **ctx)
+                                            library_href=library_path(lang) + "/", og=(SITE_URL + f"assets/img/og-{lang}.jpg") if canonical else None, **ctx)
     where = (obj or {}).get("file", path)
     if out.count("<h1") != 1:
         errors.append(f"{where}: ha de tenir un sol H1 (n'hi ha {out.count('<h1')})")
@@ -301,7 +301,7 @@ for lang in LANGS:
 env = ENVS[BASE_LANG]
 env.globals.update(site=raw[BASE_LANG][0], lang=BASE_LANG, locale="es_ES", noindex=True, version=str(int(time.time())), nav=nav_for(BASE_LANG), library_on=has_library(BASE_LANG))
 (OUT / "404.html").write_text(env.get_template("404.html").render(root=BASE, aroot=BASE, canonical=None, alts=[], default_alt=None, page_title=raw[BASE_LANG][0]["ui"]["404_title"],
-                              page_description=raw[BASE_LANG][0]["ui"]["404_title"], ld=[], section_key=None, kind="404"), encoding="utf-8")
+                              page_description=raw[BASE_LANG][0]["ui"]["404_title"], ld=[], section_key=None, kind="404", og=None, library_href=""), encoding="utf-8")
 
 if pending and not os.environ.get("PREVIEW"):
     errors.append(f"hi ha {pending} marques [Per confirmar] a la web generada: no es pot publicar fins que es resolguin. Per veure-ho en local: PREVIEW=1 python3 build.py (sense fer commit de docs/)")

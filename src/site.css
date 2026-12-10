@@ -44,7 +44,8 @@ img, svg { max-width: 100%; }
 /* Capçalera i menú */
 .topbar { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 1px solid var(--line); }
 .topbar__in { display: flex; align-items: center; gap: 16px; min-height: var(--topbar-h); }
-.brand { font: 800 1.05rem/1.2 var(--font-head); color: var(--blau-900); text-decoration: none; margin-right: auto; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font: 800 1.05rem/1.2 var(--font-head); color: var(--blau-900); text-decoration: none; margin-right: auto; }
+.brand__logo { width: 44px; height: 44px; flex: none; }
 .brand:hover { color: var(--blau-700); }
 .menu ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
 .menu a { display: block; padding: .5em .8em; border-radius: 999px; font: 600 .92rem var(--font-head); color: var(--blau-900); text-decoration: none; }
