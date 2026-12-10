@@ -13,7 +13,7 @@
 </div></header>
 
 {% if item.image %}
-<div class="wrap"><figure class="figure"><img src="{{ aroot }}assets/img/articles/{{ item.image.file }}.jpg" alt="{{ item.image.alt }}" width="1200" height="675" fetchpriority="high"></figure></div>
+<div class="wrap"><figure class="figure"><img src="{{ aroot }}assets/img/articles/{{ item.image.file }}.jpg" alt="{{ item.image.alt }}" width="1200" height="675" fetchpriority="high">{% if item.image.caption %}<figcaption class="figure__cap">{{ item.image.caption }}</figcaption>{% endif %}</figure></div>
 {% endif %}
 
 {% if item.warning %}

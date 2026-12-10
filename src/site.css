@@ -119,5 +119,6 @@ blockquote footer { font-size: .9rem; font-style: normal; color: var(--muted); }
 /* Imatges d'article */
 .figure { margin: 0 auto 8px; max-width: 960px; }
 .figure img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.figure__cap { margin-top: 8px; font-size: .875rem; color: var(--muted, #4a5a66); text-align: left; }
 .card--img { padding-top: 0; overflow: hidden; border-top-width: 0; }
 .card__img { display: block; width: calc(100% + 48px); max-width: none; margin: 0 -24px 16px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }

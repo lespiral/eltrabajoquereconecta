@@ -81,6 +81,14 @@
 6. Titular: només l'Aleix, a títol personal (sense canvis).
 - Preguntes que van directament a l'advocada (sense decisió prèvia de l'Aleix): si l'avís legal és obligatori (art. 10 LSSI); si la pàgina de galetes «cap galeta» és prescindible; transferències fora de la UE (GitHub, Google); jurisdicció; YouTube amb «clic per carregar» quan hi sigui.
 
+## Decisions legals preses per Claude (10/12/2026, a petició de l'Aleix; NO és consell legal, sense revisió de l'advocada)
+Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de la Llei d'IA, aplicable des del 2/8/2026), resums d'Orrick, ecovis.lt, article50.io; INCIBE i Legiscope (LSSI art. 10); Guia de cookies de l'AEPD (jul. 2023); docs de GitHub (Pages registra la IP per seguretat).
+- Imatges IA: art. 50(4) exigeix etiqueta visible si són «deepfake» (semblen reals i podrien passar per autèntiques; la fotorealitat sola no decideix, el context sí). Les dues fotos són realistes i la de «Por qué facilito» pot semblar una foto real de l'espai de l'Aleix → decisió: peu visible «Imagen creada con inteligencia artificial» / «Imatge creada amb intel·ligència artificial» (camp `image.caption` de l'article; es treu esborrant el camp). Canvia la decisió anterior de l'Aleix («sense indicació»): ho sap i ho pot revertir. Pendent: l'advocada ho pot confirmar.
+- Avís legal: es manté (LSSI art. 10; la web promociona tallers i cursos = activitat econòmica).
+- Galetes: es manté la pàgina «cap galeta» sense bàner (AEPD: sense galetes no tècniques no cal consentiment; la pàgina no és obligatòria però no fa mal).
+- Transferències: es manté la frase genèrica (GitHub i Google poden tractar dades fora de la UE amb les garanties del RGPD). No s'ha pogut confirmar l'adhesió de GitHub al Data Privacy Framework (només clàusules contractuals tipus, segons fonts secundàries); per això no s'afegeix cap afirmació més concreta.
+- Pendent a confirmar amb l'advocada (ja no com a document apart): imatge IA, retenció 2 anys vs 1 any d'Elara, Thinkific.
+
 ## Decisions pendents de l'Aleix
 - Fonts, llicències i atribució de les pràctiques; circuit Creació de cursos → Revisor → aquí.
 - Veu dels àudios.
