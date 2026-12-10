@@ -1,0 +1,54 @@
+{
+  "slug": "espiral",
+  "title": "L'Espiral",
+  "kicker": "El camí",
+  "description": "Les quatre etapes de l'Espiral del Treball que Reconnecta: agraïment, dolor pel món, veure amb ulls nous i seguir endavant.",
+  "lead": "Quatre etapes que es recorren en ordre i a les quals es pot tornar les vegades que calgui.",
+  "sections": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Partir de l'agraïment",
+          "paragraphs": [
+            "Comencem per allò que sosté la vida: el que agraïm i el que ens dona força. Des d'aquí és més fàcil mirar allò difícil."
+          ]
+        },
+        {
+          "title": "Honorar el nostre dolor pel món",
+          "paragraphs": [
+            "Fem lloc al dolor, la ràbia, la por i la tristesa que sentim davant del que li passa al món. Compartit i acompanyat, aquest dolor deixa d'aïllar-nos."
+          ]
+        },
+        {
+          "title": "Veure amb ulls nous",
+          "paragraphs": [
+            "Canviem la mirada: ens sabem part d'una xarxa de vida més àmplia i descobrim que no estem sols ni soles."
+          ]
+        },
+        {
+          "title": "Seguir endavant",
+          "paragraphs": [
+            "Passem a l'acció des d'allò que hem sentit i vist: passos concrets, a la nostra mida i amb altres persones."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Com fer-la servir",
+      "paragraphs": [
+        "No cal fer-la de dalt a baix ni d'una sola vegada. Cada pràctica d'aquesta web indica a quina etapa pertany, perquè puguis triar segons com estiguis avui.",
+        "Si una etapa et pesa, pots quedar-te en l'anterior o fer una pausa. L'espiral no té pressa."
+      ]
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "title": "Cuidar el ritme",
+      "paragraphs": [
+        "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional."
+      ]
+    }
+  ]
+}

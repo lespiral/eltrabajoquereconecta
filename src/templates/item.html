@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+<article>
+<header class="head"><div class="wrap wrap--text">
+  <p class="kicker"><a href="{{ aroot }}{{ library_href }}">{{ site.library.title }}</a> · {{ site.collections[item.coll].one }}</p>
+  <h1>{{ item.title }}</h1>
+  <p class="lead">{{ item.description }}</p>
+  <p class="meta">
+    {% if date_text %}<time datetime="{{ item.date }}">{{ date_text }}</time> · {% endif %}{{ site.author }}
+    {% if item.duration %} · {{ site.ui.duration }}: {{ item.duration }}{% endif %}
+    {% if item.stage %} · {{ site.ui.stage }} {{ item.stage }}: {{ site.spiral[item.stage - 1] }}{% endif %}
+  </p>
+</div></header>
+
+{% if item.warning %}
+<section class="sec"><div class="wrap wrap--text">
+  <aside class="note note--care"><h2 class="note__t">{{ site.ui.warning_title }}</h2><p>{{ item.warning }}</p></aside>
+</div></section>
+{% endif %}
+
+<section class="sec"><div class="wrap wrap--text prose">
+  {% for b in item.body %}
+    {% if b is string %}<p>{{ b }}</p>
+    {% elif b.h2 %}<h2>{{ b.h2 }}</h2>
+    {% elif b.list %}<ul class="ticks">{% for x in b.list %}<li>{{ x }}</li>{% endfor %}</ul>
+    {% elif b.quote %}<blockquote><p>{{ b.quote }}</p>{% if b.source %}<footer>{{ b.source }}</footer>{% endif %}</blockquote>
+    {% endif %}
+  {% endfor %}
+</div></section>
+
+{% if item.source or item.attribution %}
+<section class="sec"><div class="wrap wrap--text">
+  <aside class="note note--info">
+    <h2 class="note__t">{{ site.ui.source_title }}</h2>
+    {% if item.source %}<p><strong>{{ site.ui.source }}:</strong> {{ item.source }}</p>{% endif %}
+    {% if item.attribution %}<p>{{ item.attribution }}</p>{% endif %}
+  </aside>
+</div></section>
+{% endif %}
+
+{% if item.next_step %}
+<section class="sec sec--cta"><div class="wrap wrap--text">
+  <h2>{{ site.ui.next_step }}</h2>
+  <p>{{ item.next_step.text }}</p>
+  {% if item.next_step.href %}<p><a class="btn" href="{{ item.next_step.href }}">{{ item.next_step.label or site.ui.next_step }}</a></p>{% endif %}
+</div></section>
+{% endif %}
+</article>
+{% endblock %}

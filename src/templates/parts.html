@@ -1,0 +1,48 @@
+{# Seccions de les pàgines (build.py: SECTION_TYPES) #}
+{% macro section(s) %}
+{% if s.type == "text" %}
+<section class="sec" id="{{ s.id }}"><div class="wrap wrap--text">
+  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+  {% if s.list %}<ul class="ticks">{% for x in s.list %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+</div></section>
+{% elif s.type == "cards" %}
+<section class="sec sec--tint" id="{{ s.id }}"><div class="wrap">
+  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
+  <div class="cards">
+    {% for c in s["items"] %}<article class="card">
+      {% if c.kicker %}<p class="kicker">{{ c.kicker }}</p>{% endif %}
+      <h3>{{ c.title }}</h3>
+      {% for p in c.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+      {% if c.href %}<p><a class="more" href="{{ c.href }}">{{ c.link or "→" }}</a></p>{% endif %}
+    </article>{% endfor %}
+  </div>
+</div></section>
+{% elif s.type == "steps" %}
+<section class="sec" id="{{ s.id }}"><div class="wrap">
+  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
+  <ol class="steps">
+    {% for c in s["items"] %}<li class="step">
+      <span class="step__n" aria-hidden="true">{{ loop.index }}</span>
+      <h3>{{ c.title }}</h3>
+      {% for p in c.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+    </li>{% endfor %}
+  </ol>
+</div></section>
+{% elif s.type == "note" %}
+<section class="sec" id="{{ s.id }}"><div class="wrap wrap--text">
+  <aside class="note note--{{ s.style or 'info' }}">
+    {% if s.title %}<h2 class="note__t">{{ s.title }}</h2>{% endif %}
+    {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+  </aside>
+</div></section>
+{% elif s.type == "cta" %}
+<section class="sec sec--cta" id="{{ s.id }}"><div class="wrap wrap--text">
+  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+  <p><a class="btn" href="{{ s.href or (aroot ~ s.path) }}">{{ s.button }}</a></p>
+</div></section>
+{% endif %}
+{% endmacro %}

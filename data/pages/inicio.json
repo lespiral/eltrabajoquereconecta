@@ -1,0 +1,94 @@
+{
+  "home": true, "nav_title": "Inicio",
+  "title": "El Trabajo que Reconecta",
+  "kicker": "El método de Joanna Macy",
+  "description": "Artículos y prácticas guiadas del Trabajo que Reconecta, el método de Joanna Macy para atravesar en compañía lo que nos duele del mundo.",
+  "h1": "El Trabajo que Reconecta",
+  "lead": "Un camino para atravesar, en compañía, lo que nos duele del mundo y volver a la acción desde ahí.",
+  "cta": {
+    "label": "Conoce la Espiral",
+    "path": "espiral/"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "title": "Qué es",
+      "paragraphs": [
+        "El Trabajo que Reconecta es un método que desarrolló Joanna Macy, junto con otras personas, para ayudarnos a convertir la desesperanza y el agotamiento ante las crisis sociales y ecológicas en ganas y capacidad de actuar.",
+        "No pide ser optimista a la fuerza. Parte de algo más sencillo: sentir lo que nos pasa, hacerlo con otras personas y descubrir desde ahí qué queremos hacer."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "La Espiral, en cuatro pasos",
+      "intro": "El Trabajo que Reconecta se recorre como una espiral: se puede volver a cada etapa las veces que haga falta.",
+      "items": [
+        {
+          "title": "Partir de la gratitud",
+          "paragraphs": [
+            "Empezamos por lo que sostiene la vida: lo que agradecemos y lo que nos da fuerza. Desde ahí es más fácil mirar lo difícil."
+          ]
+        },
+        {
+          "title": "Honrar nuestro dolor por el mundo",
+          "paragraphs": [
+            "Damos espacio al dolor, la rabia, el miedo y la tristeza que sentimos ante lo que le pasa al mundo. Compartido y acompañado, ese dolor deja de aislarnos."
+          ]
+        },
+        {
+          "title": "Ver con ojos nuevos",
+          "paragraphs": [
+            "Cambiamos la mirada: nos sabemos parte de una red de vida más amplia y descubrimos que no estamos solas ni solos."
+          ]
+        },
+        {
+          "title": "Seguir adelante",
+          "paragraphs": [
+            "Pasamos a la acción desde lo que hemos sentido y visto: pasos concretos, a nuestra medida y con otras personas."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Qué vas a encontrar aquí",
+      "items": [
+        {
+          "title": "Prácticas guiadas",
+          "paragraphs": [
+            "Ejercicios para hacer a solas o en grupo, cada uno con su fuente, su duración y su etapa de la Espiral."
+          ]
+        },
+        {
+          "title": "Artículos",
+          "paragraphs": [
+            "Reflexiones y explicaciones del método, escritas con palabras propias y con las fuentes a la vista."
+          ]
+        },
+        {
+          "title": "Una escuela, más adelante",
+          "paragraphs": [
+            "Con el tiempo, un espacio para aprender el método con calma y por etapas."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "title": "Cuidar el ritmo",
+      "paragraphs": [
+        "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja de hacer cualquier práctica que te desborde. No sustituye a la psicoterapia ni al acompañamiento profesional."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "¿Hablamos?",
+      "paragraphs": [
+        "Si quieres saber más o proponer una colaboración, escríbeme."
+      ],
+      "path": "contacto/",
+      "button": "Ir a contacto"
+    }
+  ]
+}

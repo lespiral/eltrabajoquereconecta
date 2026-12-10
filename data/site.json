@@ -1,0 +1,81 @@
+{
+  "name": "El Trabajo que Reconecta",
+  "author": "Aleix Boronat",
+  "publish": {
+    "url": "https://eltrabajoquereconecta.com/",
+    "index": false
+  },
+  "description": "Artículos y prácticas guiadas del Trabajo que Reconecta, el método de Joanna Macy para atravesar en compañía lo que nos duele del mundo.",
+  "contact": {
+    "email": "esperanza.activa@elarasocial.com"
+  },
+  "nav": [
+    {
+      "page": "inicio"
+    },
+    {
+      "page": "espiral"
+    },
+    {
+      "page": "metodo"
+    },
+    {
+      "library": true
+    },
+    {
+      "page": "quien-soy"
+    },
+    {
+      "page": "contacto"
+    }
+  ],
+  "library": {
+    "slug": "biblioteca",
+    "title": "Biblioteca",
+    "description": "Artículos y prácticas guiadas del Trabajo que Reconecta, cada una con su fuente y su atribución."
+  },
+  "collections": {
+    "articles": {
+      "slug": "articulos",
+      "title": "Artículos",
+      "one": "Artículo"
+    },
+    "practices": {
+      "slug": "practicas",
+      "title": "Prácticas guiadas",
+      "one": "Práctica guiada"
+    }
+  },
+  "spiral": [
+    "Partir de la gratitud",
+    "Honrar nuestro dolor por el mundo",
+    "Ver con ojos nuevos",
+    "Seguir adelante"
+  ],
+  "footer": {
+    "text": "Artículos y prácticas guiadas para atravesar en compañía lo que nos duele del mundo.",
+    "related": {
+      "label": "Un proyecto relacionado con",
+      "title": "Elara Social",
+      "href": "https://elarasocial.com/"
+    }
+  },
+  "ui": {
+    "skip": "Saltar al contenido",
+    "lang_label": "Elige el idioma",
+    "menu_open": "Abrir el menú",
+    "menu_close": "Cerrar el menú",
+    "menu_label": "Menú principal",
+    "footer_web": "La web",
+    "footer_contact": "Contacto",
+    "duration": "Duración",
+    "stage": "Etapa",
+    "warning_title": "Antes de empezar",
+    "source_title": "Fuente y atribución",
+    "source": "Fuente",
+    "next_step": "Siguiente paso",
+    "404_title": "Página no encontrada",
+    "404_text": "Esta dirección no existe o ha cambiado. Puedes volver al inicio y seguir desde ahí.",
+    "404_back": "Volver al inicio"
+  }
+}

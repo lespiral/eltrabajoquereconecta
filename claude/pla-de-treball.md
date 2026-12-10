@@ -1,6 +1,6 @@
 # Pla de treball - Web d'El Trabajo que Reconecta (eltrabajoquereconecta.com)
 
-Última actualització: 10/12/2026 (sessió 1).
+Última actualització: 10/12/2026 (sessió 1, esquelet a la branca `esquelet`).
 
 ## Decisions preses
 - 10/12/2026, Aleix: nom del repositori lespiral/eltrabajoquereconecta (públic).
@@ -13,6 +13,11 @@
 - L'app de Claude de GitHub només té accés a repositoris concrets: s'hi ha afegit aquest el 10/12/2026 (amb l'OK de l'Aleix) perquè hi pugui pujar. A la mateixa pàgina hi ha una sol·licitud de permisos pendent de l'app que NO s'ha tocat.
 - Brief i esbós de Gemini: a Drive (GESTIO EMPRESES › El Trabajo que Reconecta › «Claude IA - Web d'El Trabajo que Reconecta»). L'esbós és només referència.
 
+- Branca `esquelet` (NO és a main, no es publica): generador propi (build.py + data/ + src/), castellà a l'arrel i català sota /ca/, hreflang es/ca i x-default a l'es, tipografies pròpies (Montserrat i Lato, OFL), accent Agua. 5 pàgines per llengua (Inicio, La Espiral, El método, Quién soy, Contacto), plantilles d'article, de pràctica guiada (exigeix font, atribució, durada, etapa, advertiment i pas següent) i de biblioteca, sitemap, robots, llms.txt i JSON-LD. Els articles i pràctiques només es generen amb `"approved": true`. Verificat en local amb Chrome (mòbil 390 px i ordinador 1280 px): sense desbordaments ni errors, fonts carregades.
+- `docs/` NO es compromet a la branca (és una vista prèvia amb marques [Per confirmar]). Per publicar: treure `docs/` de `.gitignore`, build sense PREVIEW, commit de `docs/`, i només amb el «publica» de l'Aleix.
+- Tots els textos de les pàgines són PROPOSTA meva (castellà i català), excepte les dades de «Quién soy», que surten del que l'Aleix ha dit d'ell mateix. Cal que els revisi. A «El método» hi ha una marca [Per confirmar] (noms de qui va desenvolupar el mètode amb Macy, obres de referència i dades biogràfiques, per verificar un a un): bloqueja la publicació fins que es resolgui.
+- Falten abans de publicar: textos legals (projecte «Protecció de dades»), imatge Open Graph, logotip, GitHub Pages i DNS (cal OK de l'Aleix), pàgina /ecosistema/ (Per confirmar si cal), contingut de la biblioteca.
+
 ## Discrepàncies trobades (10/12/2026)
 - «01 Mapa digital»: les files d'eltrabajoquereconecta.com i eltreballquereconnecta.cat diuen «En trasllat a SWHosting» (27/11) i autorenovació desmarcada; la fila de SW Hosting (09/12) hi posa el bloqueig activat, i les instruccions del projecte diuen que ja són a SWHosting amb autorenovació activada. Per comprovar a SWPanel.
 - La Guia de marca no té el món visual d'El Trabajo que Reconecta.
@@ -23,15 +28,16 @@
 - Escola (fase 2): no es construeix ara.
 
 ## Tècnic
-- Base: sistema de lespiral/elarasocial (build.py, data/, plantilles, Montserrat i Lato allotjades). Allà el català és la llengua base (unes 27 referències a «ca» a build.py, més x-default i la 404): cal fer la llengua base configurable.
+- Base: no s'ha copiat el build.py d'elarasocial (és molt específic d'Elara: preus, edicions, escenes). S'ha escrit un generador més curt amb el mateix estil (JSON + Jinja + un sol CSS, marques [Per confirmar], un sol H1, títols i descripcions únics) i llengua base configurable. Només s'han copiat les tipografies (OFL).
+- Vista prèvia: `PREVIEW=1 python3 build.py` i servir docs/ en local; `SITE_URL=...` per canviar l'adreça.
 - Res de Google Fonts ni CDN; YouTube amb youtube-nocookie i clic per carregar.
 
 ## Pla de la primera setmana
 1. FET: nom del repositori i accés de l'app de Claude. Accent decidit (Agua #1d6f7a).
-2. Esquelet en una branca, amb vista prèvia noindex.
-3. Pàgines base amb textos de l'Aleix (els nous, com a proposta): Inicio, Espiral, Método, Quién soy, Contacto.
+2. FET (branca `esquelet`, vista prèvia local noindex; falta que l'Aleix la vegi).
+3. FET com a proposta: Inicio, Espiral, Método, Quién soy, Contacto (es i ca). Pendent de revisió de l'Aleix.
 4. Primer article i, si l'Aleix els té aprovats, una o dues pràctiques.
-5. SEO tècnic: sitemap, robots, llms.txt, JSON-LD. DNS i redirecció del .cat només amb OK explícit.
+5. SEO tècnic: FET al generador (sitemap només quan publish.index sigui true). DNS i redirecció del .cat només amb OK explícit.
 
 ## Decisions pendents de l'Aleix
 - Si els 2 articles del mètode d'elarasocial.com es traslladen aquí.
@@ -39,4 +45,5 @@
 - Veu dels àudios.
 
 ## Trucs que funcionen
+- Captures de verificació: servidor `python3 -m http.server` a docs/ i Chrome del servidor (/usr/bin/google-chrome) amb Playwright (`executable_path`, `--no-sandbox`).
 - Si git no pot pujar a un repositori nou: afegir-lo a l'app de Claude a github.com/settings/installations (Repository access) i acabar la sincronització a claude.ai.

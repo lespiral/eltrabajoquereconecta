@@ -1,0 +1,18 @@
+{
+  "slug": "contacte",
+  "title": "Contacte",
+  "kicker": "Escriu-me",
+  "description": "Com contactar amb El Treball que Reconnecta: per correu electrònic, per saber-ne més o proposar una col·laboració.",
+  "lead": "Si vols saber-ne més, comentar-me alguna cosa sobre una pràctica o proposar una col·laboració, escriu-me.",
+  "sections": [
+    {
+      "type": "cta",
+      "title": "Correu electrònic",
+      "paragraphs": [
+        "Aquesta és l'adreça de contacte de la web."
+      ],
+      "href": "mailto:esperanza.activa@elarasocial.com",
+      "button": "esperanza.activa@elarasocial.com"
+    }
+  ]
+}

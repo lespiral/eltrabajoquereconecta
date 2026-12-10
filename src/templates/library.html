@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="head"><div class="wrap wrap--text">
+  <h1>{{ site.library.title }}</h1>
+  <p class="lead">{{ site.library.description }}</p>
+</div></header>
+{% for g in groups %}
+<section class="sec"><div class="wrap">
+  <h2>{{ g.title }}</h2>
+  <div class="cards">
+    {% for it in g["items"] %}<article class="card">
+      {% if it.a.stage %}<p class="kicker">{{ site.ui.stage }} {{ it.a.stage }} · {{ it.a.duration }}</p>{% endif %}
+      <h3><a href="{{ aroot }}{{ it.path }}">{{ it.a.title }}</a></h3>
+      <p>{{ it.a.description }}</p>
+    </article>{% endfor %}
+  </div>
+</div></section>
+{% endfor %}
+{% endblock %}

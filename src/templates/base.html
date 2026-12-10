@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_description }}">
+  {% if noindex or (page and page.noindex) %}<meta name="robots" content="noindex">{% endif %}
+  {% if canonical %}<link rel="canonical" href="{{ canonical }}">
+  <meta property="og:url" content="{{ canonical }}">{% endif %}
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_description }}">
+  <meta property="og:type" content="{{ 'article' if kind in ('articles', 'practices') else 'website' }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:locale" content="{{ locale }}">
+  {% for a in alts if not a.missing %}<link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url }}">
+  {% endfor %}{% if default_alt %}<link rel="alternate" hreflang="x-default" href="{{ default_alt.url }}">{% endif %}
+  <link rel="icon" type="image/svg+xml" href="{{ aroot }}assets/img/favicon.svg">
+  <link rel="stylesheet" href="{{ aroot }}assets/site.css?v={{ version }}">
+  {% for j in ld %}<script type="application/ld+json">{{ j }}</script>
+  {% endfor %}
+</head>
+<body>
+  <a class="skip" href="#contenido">{{ site.ui.skip }}</a>
+  <header class="topbar">
+    <div class="wrap topbar__in">
+      <a class="brand" href="{{ root }}"><span class="brand__name">{{ site.name }}</span></a>
+      {% if alts and alts|length > 1 %}
+      <p class="lang" role="group" aria-label="{{ site.ui.lang_label }}">
+        {% for a in alts %}{% if a.current %}<span class="lang__a is-current" lang="{{ a.lang }}" aria-current="true"><span aria-hidden="true">{{ a.short }}</span><span class="sr-only">{{ a.name }}</span></span>{% elif not a.missing %}<a class="lang__a" href="{{ a.href }}" hreflang="{{ a.lang }}" lang="{{ a.lang }}"><span aria-hidden="true">{{ a.short }}</span><span class="sr-only">{{ a.name }}</span></a>{% endif %}{% endfor %}
+      </p>
+      {% endif %}
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-label-open="{{ site.ui.menu_open }}" data-label-close="{{ site.ui.menu_close }}" aria-label="{{ site.ui.menu_open }}"><span class="menu-btn__bars" aria-hidden="true"></span></button>
+      <nav id="menu" class="menu" aria-label="{{ site.ui.menu_label }}">
+        <ul>
+          {% for n in nav %}<li><a href="{{ aroot }}{{ n.path }}"{% if n.key == section_key %} aria-current="page"{% endif %}>{{ n.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+{% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <div class="footer__about">
+        <p class="footer__name">{{ site.name }}</p>
+        <p>{{ site.footer.text }}</p>
+        {% if site.footer.related %}<p class="footer__rel">{{ site.footer.related.label }} <a href="{{ site.footer.related.href }}" rel="noopener">{{ site.footer.related.title }}</a></p>{% endif %}
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">{{ site.ui.footer_web }}</p>
+        <ul>{% for n in nav %}<li><a href="{{ aroot }}{{ n.path }}">{{ n.title }}</a></li>{% endfor %}</ul>
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">{{ site.ui.footer_contact }}</p>
+        <ul><li><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li></ul>
+      </div>
+    </div>
+  </footer>
+  <script src="{{ aroot }}assets/site.js?v={{ version }}" defer></script>
+</body>
+</html>

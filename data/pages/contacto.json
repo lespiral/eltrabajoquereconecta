@@ -1,0 +1,17 @@
+{
+  "title": "Contacto",
+  "kicker": "Escríbeme",
+  "description": "Cómo contactar con El Trabajo que Reconecta: por correo electrónico, para saber más o proponer una colaboración.",
+  "lead": "Si quieres saber más, comentarme algo sobre una práctica o proponer una colaboración, escríbeme.",
+  "sections": [
+    {
+      "type": "cta",
+      "title": "Correo electrónico",
+      "paragraphs": [
+        "Esta es la dirección de contacto de la web."
+      ],
+      "href": "mailto:esperanza.activa@elarasocial.com",
+      "button": "esperanza.activa@elarasocial.com"
+    }
+  ]
+}

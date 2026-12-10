@@ -1,0 +1,73 @@
+{
+  "name": "El Treball que Reconnecta",
+  "description": "Articles i pràctiques guiades del Treball que Reconnecta, el mètode de Joanna Macy per travessar en companyia allò que ens fa mal del món.",
+  "nav": [
+    {
+      "page": "inicio"
+    },
+    {
+      "page": "espiral"
+    },
+    {
+      "page": "metodo"
+    },
+    {
+      "library": true
+    },
+    {
+      "page": "quien-soy"
+    },
+    {
+      "page": "contacto"
+    }
+  ],
+  "library": {
+    "slug": "biblioteca",
+    "title": "Biblioteca",
+    "description": "Articles i pràctiques guiades del Treball que Reconnecta, cadascuna amb la seva font i la seva atribució."
+  },
+  "collections": {
+    "articles": {
+      "slug": "articles",
+      "title": "Articles",
+      "one": "Article"
+    },
+    "practices": {
+      "slug": "practiques",
+      "title": "Pràctiques guiades",
+      "one": "Pràctica guiada"
+    }
+  },
+  "spiral": [
+    "Partir de l'agraïment",
+    "Honorar el nostre dolor pel món",
+    "Veure amb ulls nous",
+    "Seguir endavant"
+  ],
+  "footer": {
+    "text": "Articles i pràctiques guiades per travessar en companyia allò que ens fa mal del món.",
+    "related": {
+      "label": "Un projecte relacionat amb",
+      "title": "Elara Social",
+      "href": "https://elarasocial.com/"
+    }
+  },
+  "ui": {
+    "skip": "Salta al contingut",
+    "lang_label": "Tria la llengua",
+    "menu_open": "Obre el menú",
+    "menu_close": "Tanca el menú",
+    "menu_label": "Menú principal",
+    "footer_web": "La web",
+    "footer_contact": "Contacte",
+    "duration": "Durada",
+    "stage": "Etapa",
+    "warning_title": "Abans de començar",
+    "source_title": "Font i atribució",
+    "source": "Font",
+    "next_step": "Pas següent",
+    "404_title": "Pàgina no trobada",
+    "404_text": "Aquesta adreça no existeix o ha canviat. Pots tornar a l'inici i seguir des d'allà.",
+    "404_back": "Torna a l'inici"
+  }
+}

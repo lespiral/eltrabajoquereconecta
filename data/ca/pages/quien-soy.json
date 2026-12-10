@@ -1,0 +1,17 @@
+{
+  "slug": "qui-soc",
+  "title": "Qui sóc",
+  "kicker": "Aleix Boronat",
+  "description": "Aleix Boronat, terapeuta gestalt, facilitador del Treball que Reconnecta i professor de mindfulness.",
+  "lead": "Qui acompanya aquestes pràctiques i escriu aquests articles.",
+  "sections": [
+    {
+      "type": "text",
+      "paragraphs": [
+        "Sóc l'Aleix Boronat. Acompanyo processos personals i de grup com a terapeuta gestalt i facilito el Treball que Reconnecta.",
+        "També ensenyo i acompanyo mindfulness. M'he format amb Jack Kornfield i Tara Brach i, en mindfulness sensible al trauma, segueixo la línia de David A. Treleaven i Willoughby Britton.",
+        "Aquesta web és un projecte propi, relacionat amb Elara Social."
+      ]
+    }
+  ]
+}

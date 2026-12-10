@@ -1,0 +1,94 @@
+{
+  "home": true, "nav_title": "Inici",
+  "title": "El Treball que Reconnecta",
+  "kicker": "El mètode de Joanna Macy",
+  "description": "Articles i pràctiques guiades del Treball que Reconnecta, el mètode de Joanna Macy per travessar en companyia allò que ens fa mal del món.",
+  "h1": "El Treball que Reconnecta",
+  "lead": "Un camí per travessar, en companyia, allò que ens fa mal del món i tornar a l'acció des d'aquí.",
+  "cta": {
+    "label": "Coneix l'Espiral",
+    "path": "ca/espiral/"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "title": "Què és",
+      "paragraphs": [
+        "El Treball que Reconnecta és un mètode que va desenvolupar Joanna Macy, amb altres persones, per ajudar-nos a convertir la desesperança i l'esgotament davant de les crisis socials i ecològiques en ganes i capacitat d'actuar.",
+        "No demana ser optimista a la força. Parteix d'una cosa més senzilla: sentir el que ens passa, fer-ho amb altres persones i descobrir des d'aquí què volem fer."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "L'Espiral, en quatre passos",
+      "intro": "El Treball que Reconnecta es recorre com una espiral: es pot tornar a cada etapa les vegades que calgui.",
+      "items": [
+        {
+          "title": "Partir de l'agraïment",
+          "paragraphs": [
+            "Comencem per allò que sosté la vida: el que agraïm i el que ens dona força. Des d'aquí és més fàcil mirar allò difícil."
+          ]
+        },
+        {
+          "title": "Honorar el nostre dolor pel món",
+          "paragraphs": [
+            "Fem lloc al dolor, la ràbia, la por i la tristesa que sentim davant del que li passa al món. Compartit i acompanyat, aquest dolor deixa d'aïllar-nos."
+          ]
+        },
+        {
+          "title": "Veure amb ulls nous",
+          "paragraphs": [
+            "Canviem la mirada: ens sabem part d'una xarxa de vida més àmplia i descobrim que no estem sols ni soles."
+          ]
+        },
+        {
+          "title": "Seguir endavant",
+          "paragraphs": [
+            "Passem a l'acció des d'allò que hem sentit i vist: passos concrets, a la nostra mida i amb altres persones."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Què hi trobaràs",
+      "items": [
+        {
+          "title": "Pràctiques guiades",
+          "paragraphs": [
+            "Exercicis per fer sol o en grup, cadascun amb la seva font, la seva durada i la seva etapa de l'Espiral."
+          ]
+        },
+        {
+          "title": "Articles",
+          "paragraphs": [
+            "Reflexions i explicacions del mètode, escrites amb paraules pròpies i amb les fonts a la vista."
+          ]
+        },
+        {
+          "title": "Una escola, més endavant",
+          "paragraphs": [
+            "Amb el temps, un espai per aprendre el mètode amb calma i per etapes."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "title": "Cuidar el ritme",
+      "paragraphs": [
+        "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Parlem?",
+      "paragraphs": [
+        "Si vols saber-ne més o proposar una col·laboració, escriu-me."
+      ],
+      "path": "ca/contacte/",
+      "button": "Ves a contacte"
+    }
+  ]
+}

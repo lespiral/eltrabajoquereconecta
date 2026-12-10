@@ -1,0 +1,33 @@
+{
+  "slug": "metode",
+  "title": "El mètode",
+  "kicker": "Origen i atribució",
+  "description": "Què és el Treball que Reconnecta, qui el va desenvolupar i com es cita el seu origen en aquesta web.",
+  "lead": "D'on ve aquest treball i com el cuidem en compartir-lo.",
+  "sections": [
+    {
+      "type": "text",
+      "title": "Origen",
+      "paragraphs": [
+        "El Treball que Reconnecta el va desenvolupar Joanna Macy, amb altres persones, a partir dels anys setanta del segle XX. Reuneix pràctiques de grup per sentir i compartir el que ens provoca la situació del món, i per passar d'aquí a l'acció.",
+        "[Per confirmar: noms de qui l'ha desenvolupat amb Macy, obres de referència i dades biogràfiques, verificats un a un abans de publicar]"
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Com el citem",
+      "paragraphs": [
+        "Cada pràctica guiada indica la seva font i a qui s'atribueix. Les explicacions estan escrites amb paraules pròpies i només es cita en frases curtes i amb la font.",
+        "Aquesta web no és la web oficial del mètode ni parla en nom de Joanna Macy ni d'altres organitzacions."
+      ]
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "title": "Un treball sensible al trauma",
+      "paragraphs": [
+        "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional."
+      ]
+    }
+  ]
+}

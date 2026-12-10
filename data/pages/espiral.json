@@ -1,0 +1,53 @@
+{
+  "title": "La Espiral",
+  "kicker": "El camino",
+  "description": "Las cuatro etapas de la Espiral del Trabajo que Reconecta: gratitud, dolor por el mundo, ver con ojos nuevos y seguir adelante.",
+  "lead": "Cuatro etapas que se recorren en orden y a las que se puede volver las veces que haga falta.",
+  "sections": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Partir de la gratitud",
+          "paragraphs": [
+            "Empezamos por lo que sostiene la vida: lo que agradecemos y lo que nos da fuerza. Desde ahí es más fácil mirar lo difícil."
+          ]
+        },
+        {
+          "title": "Honrar nuestro dolor por el mundo",
+          "paragraphs": [
+            "Damos espacio al dolor, la rabia, el miedo y la tristeza que sentimos ante lo que le pasa al mundo. Compartido y acompañado, ese dolor deja de aislarnos."
+          ]
+        },
+        {
+          "title": "Ver con ojos nuevos",
+          "paragraphs": [
+            "Cambiamos la mirada: nos sabemos parte de una red de vida más amplia y descubrimos que no estamos solas ni solos."
+          ]
+        },
+        {
+          "title": "Seguir adelante",
+          "paragraphs": [
+            "Pasamos a la acción desde lo que hemos sentido y visto: pasos concretos, a nuestra medida y con otras personas."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Cómo usarla",
+      "paragraphs": [
+        "No hace falta hacerla de principio a fin ni en una sola vez. Cada práctica de esta web indica a qué etapa pertenece, para que puedas elegir según cómo estés hoy.",
+        "Si una etapa te pesa, puedes quedarte en la anterior o hacer una pausa. La espiral no tiene prisa."
+      ]
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "title": "Cuidar el ritmo",
+      "paragraphs": [
+        "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja de hacer cualquier práctica que te desborde. No sustituye a la psicoterapia ni al acompañamiento profesional."
+      ]
+    }
+  ]
+}
