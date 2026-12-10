@@ -4,7 +4,7 @@
 
 ## Decisions preses
 - 10/12/2026, Aleix: nom del repositori lespiral/eltrabajoquereconecta (públic).
-- 10/12/2026, Aleix: món visual = base d'Elara (blau #002445, verd #557e4c, crema, Montserrat i Lato) amb un accent propi per a la Espiral. L'accent encara no està triat: es mostraran 2 o 3 proves a la vista prèvia. Quan es triï, apuntar-ho a la Guia de marca (10).
+- 10/12/2026, Aleix: món visual = base d'Elara (blau #002445, verd #557e4c, crema, Montserrat i Lato) amb un accent propi. Accent triat: **Agua #1d6f7a** (contrast 5,8 sobre blanc i 5,4 sobre crema; només per a text, enllaços i botons sobre crema o blanc, mai sobre el blau ni el verd). Pendent: apuntar-ho a la Guia de marca (10).
 
 - 10/12/2026, Aleix: correu de contacte de la web = esperanza.activa@elarasocial.com (és el mateix de les webs d'Elara i Camins).
 
@@ -27,14 +27,13 @@
 - Res de Google Fonts ni CDN; YouTube amb youtube-nocookie i clic per carregar.
 
 ## Pla de la primera setmana
-1. FET: nom del repositori i accés de l'app de Claude. Pendent: accent de color.
+1. FET: nom del repositori i accés de l'app de Claude. Accent decidit (Agua #1d6f7a).
 2. Esquelet en una branca, amb vista prèvia noindex.
 3. Pàgines base amb textos de l'Aleix (els nous, com a proposta): Inicio, Espiral, Método, Quién soy, Contacto.
 4. Primer article i, si l'Aleix els té aprovats, una o dues pràctiques.
 5. SEO tècnic: sitemap, robots, llms.txt, JSON-LD. DNS i redirecció del .cat només amb OK explícit.
 
 ## Decisions pendents de l'Aleix
-- Accent de color.
 - Si els 2 articles del mètode d'elarasocial.com es traslladen aquí.
 - Fonts, llicències i atribució de les pràctiques; circuit Creació de cursos → Revisor → aquí.
 - Veu dels àudios.
