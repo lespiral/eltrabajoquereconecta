@@ -3,7 +3,7 @@
   "author": "Aleix Boronat",
   "publish": {
     "url": "https://eltrabajoquereconecta.com/",
-    "index": false
+    "index": true
   },
   "description": "Artículos y prácticas guiadas del Trabajo que Reconecta, el método de Joanna Macy para atravesar en compañía lo que nos duele del mundo.",
   "contact": {
