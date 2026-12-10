@@ -12,6 +12,10 @@
   </p>
 </div></header>
 
+{% if item.image %}
+<div class="wrap"><figure class="figure"><img src="{{ aroot }}assets/img/articles/{{ item.image.file }}.jpg" alt="{{ item.image.alt }}" width="1200" height="675" fetchpriority="high"></figure></div>
+{% endif %}
+
 {% if item.warning %}
 <section class="sec"><div class="wrap wrap--text">
   <aside class="note note--care"><h2 class="note__t">{{ site.ui.warning_title }}</h2><p>{{ item.warning }}</p></aside>

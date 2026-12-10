@@ -244,6 +244,8 @@ def jsonld_for(lang, site, kind, obj, canonical, title, description):
              "author": person, "publisher": org, "mainEntityOfPage": canonical}
         if obj.get("date"):
             g["datePublished"] = obj["date"]
+        if obj.get("image"):
+            g["image"] = SITE_URL + f"assets/img/articles/{obj['image']['file']}.jpg"
         return [g]
     return [{"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": description, "inLanguage": lang, "url": canonical, "isPartOf": {"@type": "WebSite", "name": site["name"], "url": SITE_URL}}]
 
@@ -268,7 +270,8 @@ def render(lang, template, path, kind, stem, title, description, obj=None, **ctx
     env.globals.update(site=site, lang=lang, locale=LANGS[lang]["locale"], noindex=NOINDEX, version=str(int(time.time())), nav=nav_for(lang), legal=legal_for(lang), pp=pagepaths(lang), library_on=has_library(lang))
     out = env.get_template(template).render(root=root, aroot=aroot, canonical=canonical, alts=alts, default_alt=default, page_title=full_title,
                                             page_description=description, ld=ld_json, section_key=ctx.pop("section_key", None), kind=kind,
-                                            library_href=library_path(lang) + "/", og=(SITE_URL + f"assets/img/og-{lang}.jpg") if canonical else None, **ctx)
+                                            library_href=library_path(lang) + "/", og=((SITE_URL + f"assets/img/articles/{obj['image']['file']}.jpg") if (obj or {}).get("image") else (SITE_URL + f"assets/img/og-{lang}.jpg")) if canonical else None,
+                                            og_h=675 if (obj or {}).get("image") else 630, **ctx)
     where = (obj or {}).get("file", path)
     if out.count("<h1") != 1:
         errors.append(f"{where}: ha de tenir un sol H1 (n'hi ha {out.count('<h1')})")

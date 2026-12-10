@@ -66,6 +66,12 @@
 - Per cada article nou publicat aquí: passar a l'Aleix una fitxa per al projecte d'Elara (títol, data, intro d'1-2 frases, URL es i ca).
 - Prompt per a Elara donat a l'Aleix el 10/12/2026 (a aplicar només després de publicar aquesta web).
 
+## Imatges dels articles (10/12/2026)
+- Origen: carpeta de Drive «Elara Social › Claude IA - Web en castellà de Camins d'Esperança [Activa] (esperanzaactiva.org) › Imatges per a la web»: `elara-articles-sostenir-el-mon.jpg` (article «El arte de sostener el mundo») i `elara-articles-facilito-tqr.jpg` (article «Por qué facilito…»). Són imatges generades amb IA, segons l'Aleix; no cal dir-ho a la web (decisió seva).
+- A la web (branca esquelet): `src/img/articles/<stem>.jpg` (1200 px) i `<stem>-card.jpg` (640 px); camp `image: {file, alt}` als JSON dels articles (es i ca); es mostren a la capçalera de l'article, a la targeta de la biblioteca, a og:image i a JSON-LD. Alt neutre i descriptiu, sense text que les presenti com a fotos d'un esdeveniment real.
+- Per confirmar amb l'advocada (Begonya Porcel Monfort): si hi ha obligació d'indicar que una imatge realista és generada amb IA (normativa europea de transparència) i les condicions d'ús comercial de l'eina que les ha generat. No és consell legal. Mentrestant, no hi ha cap peu de foto que les presenti com a reals.
+- Si es volen més imatges d'altres articles, mateix procediment (la carpeta té més imatges; escollir-les amb l'Aleix).
+
 ## Decisions pendents de l'Aleix
 - Fonts, llicències i atribució de les pràctiques; circuit Creació de cursos → Revisor → aquí.
 - Veu dels àudios.

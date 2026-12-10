@@ -8,7 +8,8 @@
 <section class="sec"><div class="wrap">
   <h2>{{ g.title }}</h2>
   <div class="cards">
-    {% for it in g["items"] %}<article class="card">
+    {% for it in g["items"] %}<article class="card{% if it.a.image %} card--img{% endif %}">
+      {% if it.a.image %}<a href="{{ aroot }}{{ it.path }}" tabindex="-1" aria-hidden="true"><img class="card__img" src="{{ aroot }}assets/img/articles/{{ it.a.image.file }}-card.jpg" alt="" width="640" height="360" loading="lazy"></a>{% endif %}
       {% if it.a.stage %}<p class="kicker">{{ site.ui.stage }} {{ it.a.stage }} · {{ it.a.duration }}</p>{% endif %}
       <h3><a href="{{ aroot }}{{ it.path }}">{{ it.a.title }}</a></h3>
       <p>{{ it.a.description }}</p>
