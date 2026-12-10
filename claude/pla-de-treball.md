@@ -72,6 +72,15 @@
 - Per confirmar amb l'advocada (Begonya Porcel Monfort): si hi ha obligació d'indicar que una imatge realista és generada amb IA (normativa europea de transparència) i les condicions d'ús comercial de l'eina que les ha generat. No és consell legal. Mentrestant, no hi ha cap peu de foto que les presenti com a reals.
 - Si es volen més imatges d'altres articles, mateix procediment (la carpeta té més imatges; escollir-les amb l'Aleix).
 
+## Preguntes per a l'advocada: respostes de l'Aleix (10/12/2026, una per una)
+1. Imatges generades amb IA: es publiquen sense indicació; ho preguntarà a l'advocada (si diu que cal avisar-ho, es canvia).
+2. Avís de salut: més explícit. Text nou a l'avís legal (es i ca) = PROPOSTA meva, a revisar per l'advocada: no és un tractament mèdic ni psicològic, no substitueix un professional ni una psicoteràpia, si cal ajuda consultar un professional, en urgència 112.
+3. Pràctiques: adaptades amb paraules pròpies i amb atribució (norma del projecte). L'advocada ha de dir com citar-les.
+4. Conservació dels correus: 2 anys (canviat a la privacitat, es i ca). Elara diu 1 any: caldria alinear-ho (Per confirmar amb l'advocada i amb «Protecció de dades»).
+5. Cursos de pagament a Thinkific amb enllaç des d'aquesta web: advocada = condicions de contractació, desistiment i política de privacitat de Thinkific; gestoria = alta d'activitat i factura. Quan hi hagi el primer enllaç: afegir a la privacitat la frase sobre Thinkific («Enllaços a altres webs») i avisar «Protecció de dades» (no s'ha afegit encara perquè no hi ha cap enllaç a Thinkific).
+6. Titular: només l'Aleix, a títol personal (sense canvis).
+- Preguntes que van directament a l'advocada (sense decisió prèvia de l'Aleix): si l'avís legal és obligatori (art. 10 LSSI); si la pàgina de galetes «cap galeta» és prescindible; transferències fora de la UE (GitHub, Google); jurisdicció; YouTube amb «clic per carregar» quan hi sigui.
+
 ## Decisions pendents de l'Aleix
 - Fonts, llicències i atribució de les pràctiques; circuit Creació de cursos → Revisor → aquí.
 - Veu dels àudios.
