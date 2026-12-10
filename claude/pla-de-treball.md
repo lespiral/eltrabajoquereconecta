@@ -81,6 +81,11 @@
 6. Titular: només l'Aleix, a títol personal (sense canvis).
 - Preguntes que van directament a l'advocada (sense decisió prèvia de l'Aleix): si l'avís legal és obligatori (art. 10 LSSI); si la pàgina de galetes «cap galeta» és prescindible; transferències fora de la UE (GitHub, Google); jurisdicció; YouTube amb «clic per carregar» quan hi sigui.
 
+## Publicació (10/12/2026)
+- FET: dates legals posades (10/12/2026), indexació activada, build final (0 marques, CNAME, sitemap, robots, llms), verificat en mòbil i ordinador, `main` actualitzat (commit e9b748d) i pujat a GitHub. Branca `esquelet` conservada.
+- BLOQUEJAT: activar GitHub Pages (Settings › Pages › Deploy from a branch › main › /docs) dona error 500 de GitHub (3 intents, estat de GitHub operatiu, repo públic). Pendent reintentar (a mà l'Aleix o de nou) abans de res més.
+- PENDENT després: DNS a SWPanel (A de @ a les 4 IP de GitHub Pages; CNAME www → lespiral.github.io; redirecció del .cat) NOMÉS amb OK de l'Aleix; anul·lar baixa programada del .cat a Arsys (projecte Assistent de gestió); «Enforce HTTPS» a Pages; còpia de seguretat + Protocol d'emergència; Search Console/Bing; prompt per a Elara.
+
 ## Decisions legals preses per Claude (10/12/2026, a petició de l'Aleix; NO és consell legal, sense revisió de l'advocada)
 Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de la Llei d'IA, aplicable des del 2/8/2026), resums d'Orrick, ecovis.lt, article50.io; INCIBE i Legiscope (LSSI art. 10); Guia de cookies de l'AEPD (jul. 2023); docs de GitHub (Pages registra la IP per seguretat).
 - Imatges IA: art. 50(4) exigeix etiqueta visible si són «deepfake» (semblen reals i podrien passar per autèntiques; el context decideix). Vaig afegir un peu «Imatge creada amb IA», però l'Aleix el va treure (10/12/2026): les imatges es publiquen SENSE indicació, decisió seva. El suport tècnic queda (camp opcional `image.caption` a l'article). Pendent: que l'advocada ho confirmi; si diu que cal, tornar-hi.
