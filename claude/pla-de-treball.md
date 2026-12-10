@@ -83,7 +83,7 @@
 
 ## Publicació (10/12/2026)
 - FET: dates legals posades (10/12/2026), indexació activada, build final (0 marques, CNAME, sitemap, robots, llms), verificat en mòbil i ordinador, `main` actualitzat (commit e9b748d) i pujat a GitHub. Branca `esquelet` conservada.
-- BLOQUEJAT: activar GitHub Pages (Settings › Pages › Deploy from a branch › main › /docs) dona error 500 de GitHub (3 intents, estat de GitHub operatiu, repo públic). Pendent reintentar (a mà l'Aleix o de nou) abans de res més.
+- FET (10/12/2026 18:2x): GitHub Pages activat (main › /docs, 4t intent; els 3 primers van donar error 500 de GitHub). Domini personalitzat eltrabajoquereconecta.com agafat del fitxer CNAME; «DNS check in progress»; Enforce HTTPS no disponible fins que el DNS apunti a GitHub.
 - PENDENT després: DNS a SWPanel (A de @ a les 4 IP de GitHub Pages; CNAME www → lespiral.github.io; redirecció del .cat) NOMÉS amb OK de l'Aleix; anul·lar baixa programada del .cat a Arsys (projecte Assistent de gestió); «Enforce HTTPS» a Pages; còpia de seguretat + Protocol d'emergència; Search Console/Bing; prompt per a Elara.
 
 ## Decisions legals preses per Claude (10/12/2026, a petició de l'Aleix; NO és consell legal, sense revisió de l'advocada)
