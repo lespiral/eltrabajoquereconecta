@@ -1,6 +1,6 @@
 {
   "name": "El Treball que Reconnecta",
-  "description": "Articles i pràctiques guiades del Treball que Reconnecta, el mètode de Joanna Macy per travessar en companyia allò que ens fa mal del món.",
+  "description": "Articles sobre el Treball que Reconnecta, el mètode de Joanna Macy per travessar en companyia allò que ens fa mal del món.",
   "nav": [
     {
       "page": "inicio"
@@ -24,7 +24,7 @@
   "library": {
     "slug": "biblioteca",
     "title": "Biblioteca",
-    "description": "Articles i pràctiques guiades del Treball que Reconnecta, cadascuna amb la seva font i la seva atribució."
+    "description": "Articles del Treball que Reconnecta. Les pràctiques guiades, cadascuna amb la seva font i la seva atribució, són en preparació."
   },
   "collections": {
     "articles": {
@@ -45,7 +45,7 @@
     "Seguir endavant"
   ],
   "footer": {
-    "text": "Articles i pràctiques guiades per travessar en companyia allò que ens fa mal del món.",
+    "text": "Articles per travessar en companyia allò que ens fa mal del món.",
     "related": {
       "label": "Un projecte relacionat amb",
       "title": "Elara Social",

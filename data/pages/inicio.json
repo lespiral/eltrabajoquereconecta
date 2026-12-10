@@ -3,11 +3,11 @@
   "nav_title": "Inicio",
   "title": "El Trabajo que Reconecta",
   "kicker": "El método de Joanna Macy",
-  "description": "Artículos y prácticas guiadas del Trabajo que Reconecta, el método de Joanna Macy para atravesar en compañía lo que nos duele del mundo.",
-  "h1": "El Trabajo que Reconecta",
-  "lead": "Un camino para atravesar, en compañía, lo que nos duele del mundo y volver a la acción desde ahí.",
+  "description": "Artículos sobre el Trabajo que Reconecta, el método de Joanna Macy para atravesar en compañía lo que nos duele del mundo.",
+  "h1": "Atravesar en compañía lo que nos duele del mundo",
+  "lead": "El Trabajo que Reconecta es un camino para dar espacio a lo que nos duele y volver a la acción desde ahí, con otras personas.",
   "cta": {
-    "label": "Conoce la Espiral",
+    "label": "Recorre la Espiral",
     "path": "espiral/"
   },
   "sections": [
@@ -58,15 +58,28 @@
           "title": "Prácticas guiadas",
           "paragraphs": [
             "Ejercicios para hacer a solas o en grupo, cada uno con su fuente, su duración y su etapa de la Espiral."
-          ]
+          ],
+          "kicker": "En preparación"
         },
         {
           "title": "Artículos",
           "paragraphs": [
             "Reflexiones y explicaciones del método, escritas con palabras propias y con las fuentes a la vista."
-          ]
+          ],
+          "path": "biblioteca/",
+          "link": "Leer los artículos"
         }
-      ]
+      ],
+      "plain": true
+    },
+    {
+      "type": "articles",
+      "title": "Para leer",
+      "intro": "Dos textos para entrar en el método con calma.",
+      "more": {
+        "path": "biblioteca/",
+        "label": "Ver todos los artículos"
+      }
     },
     {
       "type": "cards",
@@ -75,13 +88,14 @@
       "intro": "Talleres y acompañamientos que ofrece Elara Social. Las fechas y condiciones actualizadas están en su web.",
       "items": [
         {
-          "kicker": "En grupo · taller o ciclo",
-          "title": "El Trabajo que Reconecta",
+          "kicker": "Una sesión o varias",
+          "title": "Taller o ciclo en grupo",
           "paragraphs": [
             "Un espacio en grupo para reconectar con la vida, dar sitio a lo que duele y encontrar pequeños pasos para actuar juntas y juntos. Se ofrece como taller de una sesión o como ciclo de encuentros. No requiere experiencia previa y no es terapia."
           ],
           "href": "https://elarasocial.com/es/el-trabajo-que-reconecta/",
-          "link": "Más información en Elara Social"
+          "link": "Ver el taller y el ciclo en Elara Social",
+          "note": "se abre otra web"
         },
         {
           "kicker": "En grupo · con continuidad",
@@ -90,7 +104,8 @@
             "Un grupo que se reúne cada mes o cada quince días para detenernos, reconectar con la vida y sostenernos entre todas y todos, cada cual a su ritmo. No requiere experiencia previa y no es terapia."
           ],
           "href": "https://elarasocial.com/es/grupo-regular-de-el-trabajo-que-reconecta/",
-          "link": "Más información en Elara Social"
+          "link": "Ver el grupo regular en Elara Social",
+          "note": "se abre otra web"
         },
         {
           "kicker": "Individual",
@@ -99,7 +114,8 @@
             "Una mentoría vivencial, en línea o presencial, para pasar del malestar a una acción con sentido. Tú marcas el ritmo y el proceso es confidencial. No es terapia."
           ],
           "href": "https://elarasocial.com/es/acompanamiento-individual/",
-          "link": "Más información en Elara Social"
+          "link": "Ver el acompañamiento individual en Elara Social",
+          "note": "se abre otra web"
         }
       ]
     },
@@ -118,7 +134,12 @@
         "Si quieres saber más o proponer una colaboración, escríbeme."
       ],
       "path": "contacto/",
-      "button": "Ir a contacto"
+      "button": "Escríbeme"
     }
-  ]
+  ],
+  "tab_title": "El Trabajo que Reconecta · el método de Joanna Macy en español",
+  "cta2": {
+    "label": "Leer los artículos",
+    "path": "biblioteca/"
+  }
 }

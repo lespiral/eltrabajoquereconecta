@@ -1,32 +1,24 @@
 {
- "slug": "metode",
- "title": "El mètode",
- "kicker": "Origen i atribució",
- "description": "Què és el Treball que Reconnecta, qui el va desenvolupar i com es cita el seu origen en aquesta web.",
- "lead": "D'on ve aquest treball i com el cuidem en compartir-lo.",
- "sections": [
-  {
-   "type": "text",
-   "title": "Origen",
-   "paragraphs": [
-    "El Treball que Reconnecta va néixer a finals dels anys setanta, quan Joanna Macy (1929–2025) i altres persones, entre elles Chellis Glendinning i Fran Peavey, van comprovar que compartir en grup la por i el dolor pel món donava energia per actuar. Al principi es va dir *Despair and Empowerment Work*. Després es va anar difonent amb llibres com *Despair and Personal Power in the Nuclear Age* (Macy, 1983), *Coming Back to Life* (Macy i Molly Young Brown, 1998) i *Active Hope* (Macy i Chris Johnstone, 2012; en castellà, *Esperanza activa*, Ediciones La Llave)."
-   ]
-  },
-  {
-   "type": "text",
-   "title": "Com el citem",
-   "paragraphs": [
-    "Cada pràctica guiada indica la seva font i a qui s'atribueix. Les explicacions estan escrites amb paraules pròpies i només es cita en frases curtes i amb la font.",
-    "Aquesta web no és la web oficial del mètode ni parla en nom de Joanna Macy ni d'altres organitzacions."
-   ]
-  },
-  {
-   "type": "note",
-   "style": "care",
-   "title": "Un treball sensible al trauma",
-   "paragraphs": [
-    "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional."
-   ]
-  }
- ]
+  "slug": "metode",
+  "title": "El mètode",
+  "kicker": "Origen del mètode",
+  "description": "Què és el Treball que Reconnecta, qui el va desenvolupar i d'on ve.",
+  "lead": "D'on ve aquest treball i a qui es deu.",
+  "sections": [
+    {
+      "type": "text",
+      "title": "Origen",
+      "paragraphs": [
+        "El Treball que Reconnecta va néixer a finals dels anys setanta, quan Joanna Macy (1929–2025) i altres persones, entre elles Chellis Glendinning i Fran Peavey, van comprovar que compartir en grup la por i el dolor pel món donava energia per actuar. Al principi es va dir *Despair and Empowerment Work*. Després es va anar difonent amb llibres com *Despair and Personal Power in the Nuclear Age* (Macy, 1983), *Coming Back to Life* (Macy i Molly Young Brown, 1998) i *Active Hope* (Macy i Chris Johnstone, 2012; en castellà, *Esperanza activa*, Ediciones La Llave)."
+      ]
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "title": "Un treball sensible al trauma",
+      "paragraphs": [
+        "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional."
+      ]
+    }
+  ]
 }

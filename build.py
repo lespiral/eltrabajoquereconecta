@@ -25,7 +25,7 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 DATA, SRC, OUT = ROOT / "data", ROOT / "src", ROOT / "docs"
 PENDENT = re.compile(r"\[(?:PENDENT|Per confirmar)[^\]]*\]")
-SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list"}
+SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles"}
 COLLECTIONS = {"articles": "article", "practices": "practice"}
 errors, warnings = [], []
 
@@ -265,7 +265,7 @@ def render(lang, template, path, kind, stem, title, description, obj=None, **ctx
     default = next((a for a in alts if a["lang"] == BASE_LANG and not a["missing"]), None)
     ld = jsonld_for(lang, site, kind, obj or {}, canonical, title, description) if canonical else []
     ld_json = [Markup(json.dumps(x, ensure_ascii=False).replace("</", "<\\/")) for x in ld]
-    full_title = f"{title} · {site['name']}" if title != site["name"] else site["name"]
+    full_title = (obj or {}).get("tab_title") or (f"{title} · {site['name']}" if title != site["name"] else site["name"])
     env = ENVS[lang]
     env.globals.update(site=site, lang=lang, locale=LANGS[lang]["locale"], noindex=NOINDEX, version=str(int(time.time())), nav=nav_for(lang), legal=legal_for(lang), pp=pagepaths(lang), library_on=has_library(lang))
     out = env.get_template(template).render(root=root, aroot=aroot, canonical=canonical, alts=alts, default_alt=default, page_title=full_title,
@@ -296,6 +296,7 @@ OUT.mkdir()
 
 for lang in LANGS:
     site, pages, items = raw[lang]
+    home_articles = [{"a": a, "path": url_path(lang, "articles", a) + "/"} for a in sorted(items.get("articles", {}).values(), key=lambda x: x.get("date", ""), reverse=True)]
     for p in pages.values():
         path = url_path(lang, "pages", p)
         desc = p.get("description")
@@ -303,7 +304,7 @@ for lang in LANGS:
             errors.append(f"{p['file']}: falta «description»")
             continue
         render(lang, "home.html" if p.get("home") else "page.html", path, "home" if p.get("home") else "pages", p["stem"], p["title"] if not p.get("home") else site["name"], desc, p,
-               page=p, section_key=p["stem"])
+               page=p, section_key=p["stem"], home_articles=home_articles)
     for c, coll in items.items():
         for a in sorted(coll.values(), key=lambda x: x.get("date", ""), reverse=True):
             render(lang, "item.html", url_path(lang, c, a), c, a["stem"], a["title"], a["description"], a, item=a, section_key="library",

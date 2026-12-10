@@ -3,11 +3,11 @@
   "nav_title": "Inici",
   "title": "El Treball que Reconnecta",
   "kicker": "El mètode de Joanna Macy",
-  "description": "Articles i pràctiques guiades del Treball que Reconnecta, el mètode de Joanna Macy per travessar en companyia allò que ens fa mal del món.",
-  "h1": "El Treball que Reconnecta",
-  "lead": "Un camí per travessar, en companyia, allò que ens fa mal del món i tornar a l'acció des d'aquí.",
+  "description": "Articles sobre el Treball que Reconnecta, el mètode de Joanna Macy per travessar en companyia allò que ens fa mal del món.",
+  "h1": "Travessar en companyia allò que ens fa mal del món",
+  "lead": "El Treball que Reconnecta és un camí per fer lloc al que ens fa mal i tornar a l'acció des d'aquí, amb altres persones.",
   "cta": {
-    "label": "Coneix l'Espiral",
+    "label": "Recorre l'Espiral",
     "path": "ca/espiral/"
   },
   "sections": [
@@ -58,15 +58,28 @@
           "title": "Pràctiques guiades",
           "paragraphs": [
             "Exercicis per fer sol o en grup, cadascun amb la seva font, la seva durada i la seva etapa de l'Espiral."
-          ]
+          ],
+          "kicker": "En preparació"
         },
         {
           "title": "Articles",
           "paragraphs": [
             "Reflexions i explicacions del mètode, escrites amb paraules pròpies i amb les fonts a la vista."
-          ]
+          ],
+          "path": "ca/biblioteca/",
+          "link": "Llegeix els articles"
         }
-      ]
+      ],
+      "plain": true
+    },
+    {
+      "type": "articles",
+      "title": "Per llegir",
+      "intro": "Dos textos per entrar al mètode amb calma.",
+      "more": {
+        "path": "ca/biblioteca/",
+        "label": "Veure tots els articles"
+      }
     },
     {
       "type": "cards",
@@ -75,13 +88,14 @@
       "intro": "Tallers i acompanyaments que ofereix Elara Social. Les dates i condicions actualitzades són a la seva web.",
       "items": [
         {
-          "kicker": "En grup · taller o cicle",
-          "title": "El Treball que Reconnecta",
+          "kicker": "Una sessió o diverses",
+          "title": "Taller o cicle en grup",
           "paragraphs": [
             "Un espai en grup per reconnectar amb la vida, fer lloc al que fa mal i trobar petits passos per actuar plegats. S'ofereix com a taller d'una sessió o com a cicle de trobades. No cal experiència prèvia i no és teràpia."
           ],
           "href": "https://elarasocial.com/el-treball-que-reconnecta/",
-          "link": "Més informació a Elara Social"
+          "link": "Veure el taller i el cicle a Elara Social",
+          "note": "s'obre una altra web"
         },
         {
           "kicker": "En grup · amb continuïtat",
@@ -90,7 +104,8 @@
             "Un grup que es troba cada mes o cada quinze dies per aturar-nos, reconnectar amb la vida i sostenir-nos entre tots i totes, cadascú al seu ritme. No cal experiència prèvia i no és teràpia."
           ],
           "href": "https://elarasocial.com/grup-regular-de-el-treball-que-reconnecta/",
-          "link": "Més informació a Elara Social"
+          "link": "Veure el grup regular a Elara Social",
+          "note": "s'obre una altra web"
         },
         {
           "kicker": "Individual",
@@ -99,7 +114,8 @@
             "Una mentoria vivencial, en línia o presencial, per passar del malestar a una acció amb sentit. Tu marques el ritme i el procés és confidencial. No és teràpia."
           ],
           "href": "https://elarasocial.com/acompanyament-individual/",
-          "link": "Més informació a Elara Social"
+          "link": "Veure l'acompanyament individual a Elara Social",
+          "note": "s'obre una altra web"
         }
       ]
     },
@@ -118,7 +134,12 @@
         "Si vols saber-ne més o proposar una col·laboració, escriu-me."
       ],
       "path": "ca/contacte/",
-      "button": "Ves a contacte"
+      "button": "Escriu-me"
     }
-  ]
+  ],
+  "tab_title": "El Treball que Reconnecta · el mètode de Joanna Macy en català",
+  "cta2": {
+    "label": "Llegeix els articles",
+    "path": "ca/biblioteca/"
+  }
 }

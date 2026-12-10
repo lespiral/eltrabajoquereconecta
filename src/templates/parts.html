@@ -1,5 +1,5 @@
 {# Seccions de les pàgines (build.py: SECTION_TYPES) #}
-{% macro section(s, aroot='') %}
+{% macro section(s, aroot='', arts=[]) %}
 {% if s.type == "text" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap wrap--text">
   {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
@@ -16,9 +16,23 @@
       {% if c.kicker %}<p class="kicker">{{ c.kicker }}</p>{% endif %}
       <h3>{{ c.title }}</h3>
       {% for p in c.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
-      {% if c.href %}<p><a class="more" href="{{ c.href }}">{{ c.link or "→" }}</a></p>{% endif %}
+      {% if c.href %}<p><a class="more" href="{{ c.href }}">{{ c.link or "→" }}</a>{% if c.note %} <span class="more__note">({{ c.note }})</span>{% endif %}</p>
+      {% elif c.path %}<p><a class="more" href="{{ aroot }}{{ c.path }}">{{ c.link or "→" }}</a></p>{% endif %}
     </article>{% endfor %}
   </div>
+</div></section>
+{% elif s.type == "articles" and arts %}
+<section class="sec{% if not s.plain %} sec--tint{% endif %}" id="{{ s.id }}"><div class="wrap">
+  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
+  <div class="cards">
+    {% for it in arts %}<article class="card{% if it.a.image %} card--img{% endif %}">
+      {% if it.a.image %}<a href="{{ aroot }}{{ it.path }}" tabindex="-1" aria-hidden="true"><img class="card__img" src="{{ aroot }}assets/img/articles/{{ it.a.image.file }}-card.jpg" alt="" width="640" height="360" loading="lazy"></a>{% endif %}
+      <h3><a href="{{ aroot }}{{ it.path }}">{{ it.a.title }}</a></h3>
+      <p>{{ it.a.description }}</p>
+    </article>{% endfor %}
+  </div>
+  {% if s.more %}<p><a class="more" href="{{ aroot }}{{ s.more.path }}">{{ s.more.label }}</a></p>{% endif %}
 </div></section>
 {% elif s.type == "steps" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">

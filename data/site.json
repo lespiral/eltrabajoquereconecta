@@ -5,7 +5,7 @@
     "url": "https://eltrabajoquereconecta.com/",
     "index": true
   },
-  "description": "Artículos y prácticas guiadas del Trabajo que Reconecta, el método de Joanna Macy para atravesar en compañía lo que nos duele del mundo.",
+  "description": "Artículos sobre el Trabajo que Reconecta, el método de Joanna Macy para atravesar en compañía lo que nos duele del mundo.",
   "contact": {
     "email": "esperanza.activa@elarasocial.com"
   },
@@ -32,7 +32,7 @@
   "library": {
     "slug": "biblioteca",
     "title": "Biblioteca",
-    "description": "Artículos y prácticas guiadas del Trabajo que Reconecta, cada una con su fuente y su atribución."
+    "description": "Artículos del Trabajo que Reconecta. Las prácticas guiadas, cada una con su fuente y su atribución, están en preparación."
   },
   "collections": {
     "articles": {
@@ -53,7 +53,7 @@
     "Seguir adelante"
   ],
   "footer": {
-    "text": "Artículos y prácticas guiadas para atravesar en compañía lo que nos duele del mundo.",
+    "text": "Artículos para atravesar en compañía lo que nos duele del mundo.",
     "related": {
       "label": "Un proyecto relacionado con",
       "title": "Elara Social",
