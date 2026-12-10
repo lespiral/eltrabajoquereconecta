@@ -1,5 +1,6 @@
 {
-  "home": true, "nav_title": "Inici",
+  "home": true,
+  "nav_title": "Inici",
   "title": "El Treball que Reconnecta",
   "kicker": "El mètode de Joanna Macy",
   "description": "Articles i pràctiques guiades del Treball que Reconnecta, el mètode de Joanna Macy per travessar en companyia allò que ens fa mal del món.",
@@ -63,12 +64,6 @@
           "title": "Articles",
           "paragraphs": [
             "Reflexions i explicacions del mètode, escrites amb paraules pròpies i amb les fonts a la vista."
-          ]
-        },
-        {
-          "title": "Una escola, més endavant",
-          "paragraphs": [
-            "Amb el temps, un espai per aprendre el mètode amb calma i per etapes."
           ]
         }
       ]

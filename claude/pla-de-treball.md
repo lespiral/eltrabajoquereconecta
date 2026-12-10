@@ -25,7 +25,7 @@
 ## Proposta d'estructura (castellà a l'arrel, català sota /ca/; Per confirmar)
 - / Inicio · /espiral/ (i una pàgina per etapa) · /biblioteca/ (llista i filtra) · /practicas/<nom>/ · /articulos/<nom>/ · /metodo/ · /ecosistema/ · /quien-soy/ · /contacto/ · textos legals (Protecció de dades).
 - Català: /ca/ amb les seves adreces, hreflang es/ca a cada pàgina.
-- Escola (fase 2): no es construeix ara.
+- Escola (fase 2): no es construeix ara i NO es menciona a la web (decidit per l'Aleix el 10/12/2026: ho tenim present però encara no ho diem).
 
 ## Tècnic
 - Base: no s'ha copiat el build.py d'elarasocial (és molt específic d'Elara: preus, edicions, escenes). S'ha escrit un generador més curt amb el mateix estil (JSON + Jinja + un sol CSS, marques [Per confirmar], un sol H1, títols i descripcions únics) i llengua base configurable. Només s'han copiat les tipografies (OFL).
@@ -38,6 +38,9 @@
 3. FET com a proposta: Inicio, Espiral, Método, Quién soy, Contacto (es i ca). Pendent de revisió de l'Aleix.
 4. Primer article i, si l'Aleix els té aprovats, una o dues pràctiques.
 5. SEO tècnic: FET al generador (sitemap només quan publish.index sigui true). DNS i redirecció del .cat només amb OK explícit.
+
+## Idea de l'Aleix (10/12/2026, sense decidir)
+- A la portada, en lloc de la targeta de l'escola (ja treta), potser hi aniran els tallers que s'ofereixen a elarasocial.com o propostes relacionades amb El Treball que Reconnecta, com Camins d'Esperança [Activa] (esperanzaactiva.org). Cal que ho confirmi i que digui quins; els preus, dates i descripcions s'han de prendre d'aquelles webs, sense inventar-ne.
 
 ## Decisions pendents de l'Aleix
 - Si els 2 articles del mètode d'elarasocial.com es traslladen aquí.

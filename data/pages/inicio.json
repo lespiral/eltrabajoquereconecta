@@ -1,5 +1,6 @@
 {
-  "home": true, "nav_title": "Inicio",
+  "home": true,
+  "nav_title": "Inicio",
   "title": "El Trabajo que Reconecta",
   "kicker": "El método de Joanna Macy",
   "description": "Artículos y prácticas guiadas del Trabajo que Reconecta, el método de Joanna Macy para atravesar en compañía lo que nos duele del mundo.",
@@ -63,12 +64,6 @@
           "title": "Artículos",
           "paragraphs": [
             "Reflexiones y explicaciones del método, escritas con palabras propias y con las fuentes a la vista."
-          ]
-        },
-        {
-          "title": "Una escuela, más adelante",
-          "paragraphs": [
-            "Con el tiempo, un espacio para aprender el método con calma y por etapas."
           ]
         }
       ]
