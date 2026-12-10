@@ -13,84 +13,85 @@
     {
       "type": "compare",
       "id": "que-es",
+      "label": "Para empezar",
       "title": "Qué es la Esperanza Activa",
       "paragraphs": [
-        "Frente a una época que a veces nos pide demasiado, las defensas pueden anestesiarnos: apatía, cinismo, consumo compulsivo. Joanna Macy advirtió de que uno de los mayores peligros es esa insensibilización y la incapacidad de responder. La Esperanza Activa es lo contrario: tomar conciencia, reconocer la gravedad y elegir actuar."
+        "Ante una época que a veces nos pide demasiado, las defensas pueden anestesiarnos. Joanna Macy advirtió de que uno de los mayores peligros es ==la insensibilización y la incapacidad de responder==. La Esperanza Activa es lo contrario: ==tomar conciencia, reconocer la gravedad y elegir actuar==."
       ],
       "left": {
         "icon": "hourglass",
-        "title": "La esperanza de la parada del autobús",
-        "items": [
-          "Confía en que las cosas mejorarán y espera.",
-          "Depende del optimismo.",
-          "Si el optimismo flaquea, nos paraliza o nos anestesia."
-        ]
+        "label": "Una forma de esperar",
+        "title": "La esperanza pasiva",
+        "text": "Es esperar a que otros —agentes externos— traigan aquello que deseamos."
       },
       "right": {
         "icon": "path",
+        "label": "Una forma de actuar",
         "title": "La Esperanza Activa",
-        "items": [
-          "Mira con claridad, reconoce la gravedad y, aun así, elige actuar.",
-          "No es un estado de ánimo: es una práctica.",
-          "Se construye con pasos reales."
-        ]
+        "text": "Es convertirnos en participantes activos del proceso de acercarnos a aquello que esperamos."
       }
     },
     {
+      "type": "quote",
+      "id": "cita",
+      "text": "La Esperanza Activa es una práctica: ==algo que hacemos, no algo que tenemos==.",
+      "source": "Basado en la definición de Joanna Macy y Chris Johnstone, *Esperanza activa* (*Active Hope*, 2012)."
+    },
+    {
       "type": "moves",
-      "id": "movimientos",
-      "title": "Tres movimientos, un camino",
-      "intro": "La Esperanza Activa se practica con tres movimientos.",
+      "id": "pasos",
+      "label": "Cómo se practica",
+      "title": "Los tres pasos de la Esperanza Activa",
       "items": [
         {
-          "title": "Ver con claridad",
-          "text": "Tomar conciencia de la situación y reconocer su gravedad, sin apartar la mirada."
+          "title": "Ver la realidad con claridad",
+          "text": "Partimos de donde estamos: vemos lo que vemos y sentimos lo que sentimos, sin maquillarlo."
         },
         {
-          "title": "Elegir hacia dónde",
-          "text": "Decidir en qué dirección queremos avanzar y qué nos importa de verdad."
+          "title": "Identificar lo que esperamos",
+          "text": "Nos preguntamos en qué dirección querríamos que se movieran las cosas o qué valores querríamos ver expresados."
         },
         {
-          "title": "Dar un paso",
-          "text": "Hacer algo concreto, a nuestra medida y con otras personas."
+          "title": "Dar pasos en esa dirección",
+          "text": "Actuamos para movernos a nosotras mismas o a la situación hacia ahí. Cada paso cuenta."
         }
       ],
+      "source": "Fuente: Joanna Macy y Chris Johnstone, *Esperanza activa* (*Active Hope*, 2012).",
       "more": {
         "path": "espiral/",
         "label": "Ver las cuatro etapas de La Espiral"
       }
     },
     {
-      "type": "levels",
-      "id": "niveles",
-      "title": "Tres niveles: persona, grupo y comunidad",
-      "intro": "El desgaste actual no es solo individual, es estructural. Por eso el cuidado personal y la transformación colectiva van juntos.",
-      "items": [
-        {
-          "icon": "person",
-          "title": "Persona",
-          "text": "Espacios individuales de mentoría y acompañamiento."
-        },
-        {
-          "icon": "group",
-          "title": "Grupo",
-          "text": "Espacios de grupo para compartir lo que sentimos y sostenernos unas a otras."
-        },
-        {
-          "icon": "community",
-          "title": "Comunidad",
-          "text": "Espacios de encuentro donde compartir recursos, conocimientos y apoyo mutuo."
-        }
-      ],
-      "more": {
-        "href": "https://elarasocial.com/es/que-hacemos/",
-        "label": "Más información en Elara Social",
-        "note": "se abre otra web"
-      }
-    },
-    {
       "type": "caminos",
       "id": "caminos"
+    },
+    {
+      "type": "elara",
+      "id": "elara-social",
+      "label": "Propuestas de Elara Social",
+      "title": "Si quieres vivirlo acompañado: espacios con Elara Social",
+      "lead": "Elara Social acompaña a personas, equipos y comunidades con la Espiral. Son ==propuestas de acompañamiento y espacios de grupo== para dar el siguiente paso desde lo que es importante para ti.",
+      "items": [
+        {
+          "title": "Para personas y grupos",
+          "text": "Espacios individuales y de grupo, de mentoría y acompañamiento, para volver a encontrarte y dar el siguiente paso.",
+          "link": "Ver propuestas para personas",
+          "href": "https://elarasocial.com/es/personas/"
+        },
+        {
+          "title": "Para equipos y organizaciones",
+          "text": "Acompañamiento a colectivos que quieren cuidar la salud relacional sin renunciar a su misión.",
+          "link": "Ver propuestas para equipos",
+          "href": "https://elarasocial.com/es/entidades/"
+        },
+        {
+          "title": "Para la comunidad",
+          "text": "Espacios de encuentro donde compartir recursos, conocimientos y apoyo mutuo ante los retos sociales y ecológicos.",
+          "link": "Ver propuestas para la comunidad",
+          "href": "https://elarasocial.com/es/entidades/"
+        }
+      ]
     },
     {
       "type": "note",

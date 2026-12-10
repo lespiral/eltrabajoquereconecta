@@ -24,7 +24,7 @@
   "library": {
     "slug": "biblioteca",
     "title": "Biblioteca",
-    "description": "Articles del Treball que Reconnecta. Les pràctiques guiades, cadascuna amb la seva font i la seva atribució, són en preparació."
+    "description": "Articles del Treball que Reconnecta. Les pràctiques guiades estan en preparació."
   },
   "collections": {
     "articles": {
@@ -73,28 +73,37 @@
   "bands": {
     "caminos": {
       "kicker": "Camins d'Esperança [Activa]",
-      "title": "Set passos per caminar l'Espiral, gratis",
-      "text": "Camins d'Esperança [Activa] adapta l'Espiral en cursos gratuïts de set passos, amb pràctiques guiades per fer caminant.",
-      "alt": "Una espiral amb set nodes numerats del 1 al 7: els set passos de cada curs.",
+      "title": "Set passos per caminar l'Espiral, ==gratis==",
+      "text": "Camins d'Esperança [Activa] adapta l'Espiral en ==set passos senzills==, amb ==pràctiques guiades== que es fan caminant. Pots fer-ho en 7 dies o ==al teu ritme==, i ==no cal experiència prèvia==.",
+      "alt": "Una espiral de set passos que es va recorrent: el que estimo, el que em sosté, el que em preocupa, el que m'inspira, l'esperança, el meu paper i el següent pas possible",
+      "steps": [
+        "El que estimo",
+        "El que em|sosté",
+        "El que em|preocupa",
+        "El que|m'inspira",
+        "L'esperança",
+        "El meu paper",
+        "El següent|pas possible"
+      ],
+      "legend_title": "Cada pas, tres moments",
       "legend": [
         {
           "name": "Practica",
-          "text": "(guiada, uns 15 minuts)"
+          "text": "una pràctica guiada d'uns 15 minuts"
         },
         {
           "name": "Camina",
-          "text": "(un passeig al teu ritme)"
+          "text": "un temps de reflexió en una ruta"
         },
         {
           "name": "Integra",
-          "text": "(el que has viscut)"
+          "text": "un tancament per portar-ho a la vida"
         }
       ],
       "button": {
         "label": "Conèixer Camins d'Esperança",
         "href": "https://xn--esperanaactiva-mjb.cat"
-      },
-      "note": "És gratuït. S'obre a esperançaactiva.cat."
+      }
     }
   }
 }

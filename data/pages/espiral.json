@@ -11,33 +11,34 @@
         {
           "icon": "sprout",
           "title": "Partir de la gratitud",
-          "text": "Empezamos por lo que sostiene la vida: lo que amamos y agradecemos. Es el refugio desde el que se puede mirar lo difícil.",
+          "text": "Empezamos por lo que sostiene la vida: ==lo que amamos y agradecemos==. Es el refugio desde el que se puede mirar lo difícil.",
           "quote": "Me encanta…"
         },
         {
           "icon": "drop",
           "title": "Honrar nuestro dolor por el mundo",
-          "text": "Damos espacio a la tristeza, la rabia y el miedo. Si el mundo duele, no es debilidad: es estar vivo y conectado.",
+          "text": "Damos espacio a la tristeza, la rabia y el miedo. Si el mundo duele, ==no es debilidad: es estar vivo y conectado==.",
           "quote": "Compartido y acompañado, el dolor deja de aislarnos."
         },
         {
           "icon": "eye",
           "title": "Ver con ojos nuevos",
-          "text": "Cambiamos la mirada: la realidad no es una imagen fija. Nos sabemos parte de una red de vida más amplia y visualizamos hacia dónde queremos ir.",
+          "text": "Cambiamos la mirada: la realidad no es una imagen fija. Nos sabemos ==parte de una red de vida más amplia== y visualizamos hacia dónde queremos ir.",
           "quote": "No estamos solas ni solos."
         },
         {
           "icon": "path",
           "title": "Seguir adelante",
-          "text": "Pasamos a la acción: no hacerlo todo, sino encontrar nuestra parte en el cambio, con pasos concretos y con otras personas.",
+          "text": "Pasamos a la acción: no hacerlo todo, sino ==encontrar nuestra parte en el cambio==, con pasos concretos y con otras personas.",
           "quote": "¿Qué paso concreto puedo dar esta semana?"
         }
-      ]
+      ],
+      "lead": "Una forma de ==procesar tanto la belleza como el dolor del mundo== y encontrar maneras de responder con determinación."
     },
     {
       "type": "loop",
       "id": "bucle",
-      "text": "Se recorre en orden y se puede volver a cada etapa las veces que haga falta. La espiral no tiene prisa."
+      "text": "Se recorre en orden y se puede volver a cada etapa ==las veces que haga falta==. La espiral no tiene prisa."
     },
     {
       "type": "note",
@@ -57,9 +58,10 @@
         "caption": "Joanna Macy (1929–2025)"
       },
       "paragraphs": [
-        "El Trabajo que Reconecta nació a finales de los años setenta, cuando Joanna Macy (1929–2025) y otras personas, entre ellas Chellis Glendinning y Fran Peavey, comprobaron que compartir en grupo el miedo y el dolor por el mundo daba energía para actuar. Al principio se llamó *Despair and Empowerment Work*.",
+        "El Trabajo que Reconecta nació a finales de los años setenta, cuando ==Joanna Macy== (1929–2025) y otras personas, entre ellas Chellis Glendinning y Fran Peavey, comprobaron que ==compartir en grupo el miedo y el dolor por el mundo daba energía para actuar==. Al principio se llamó *Despair and Empowerment Work*.",
         "Después se fue difundiendo con libros como *Despair and Personal Power in the Nuclear Age* (Macy, 1983), *Coming Back to Life* (Macy y Molly Young Brown, 1998) y *Active Hope* (Macy y Chris Johnstone, 2012; en castellano, *Esperanza activa*, Ediciones La Llave)."
-      ]
+      ],
+      "label": "Origen"
     }
   ],
   "head": "blue"

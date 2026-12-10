@@ -25,7 +25,7 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 DATA, SRC, OUT = ROOT / "data", ROOT / "src", ROOT / "docs"
 PENDENT = re.compile(r"\[(?:PENDENT|Per confirmar)[^\]]*\]")
-SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "stages", "loop", "origin", "compare", "moves", "levels", "caminos"}
+SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "stages", "loop", "origin", "compare", "quote", "moves", "elara", "caminos"}
 COLLECTIONS = {"articles": "article", "practices": "practice"}
 errors, warnings = [], []
 
@@ -37,14 +37,15 @@ def slugify(s):
 
 BOLD = re.compile(r"\*\*(.+?)\*\*")
 ITAL = re.compile(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)")
+MARK = re.compile(r"==(.+?)==")
 
 
 def bold(v):
-    """**text** → negreta i *text* → cursiva, a qualsevol text (recorre llistes i diccionaris)."""
+    """**text** → negreta, *text* → cursiva i ==text== → frase subratllada (<mark class="clau">), a qualsevol text (recorre llistes i diccionaris)."""
     if isinstance(v, str):
-        if "*" not in v:
+        if "*" not in v and "==" not in v:
             return v
-        return Markup(ITAL.sub(r"<em>\1</em>", BOLD.sub(r"<strong>\1</strong>", str(escape(v)))))
+        return Markup(MARK.sub(r'<mark class="clau">\1</mark>', ITAL.sub(r"<em>\1</em>", BOLD.sub(r"<strong>\1</strong>", str(escape(v))))))
     if isinstance(v, list):
         return [bold(x) for x in v]
     if isinstance(v, dict):
@@ -197,6 +198,7 @@ class Ctx:
 
 def make_env(lang):
     env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True)
+    env.filters["rich"] = bold
     return env
 
 

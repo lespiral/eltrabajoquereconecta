@@ -32,7 +32,7 @@
   "library": {
     "slug": "biblioteca",
     "title": "Biblioteca",
-    "description": "Artículos del Trabajo que Reconecta. Las prácticas guiadas, cada una con su fuente y su atribución, están en preparación."
+    "description": "Artículos del Trabajo que Reconecta. Las prácticas guiadas están en preparación."
   },
   "collections": {
     "articles": {
@@ -86,28 +86,37 @@
   "bands": {
     "caminos": {
       "kicker": "Caminos de Esperanza [Activa]",
-      "title": "Siete pasos para caminar la Espiral, gratis",
-      "text": "Caminos de Esperanza [Activa] adapta la Espiral en cursos gratuitos de siete pasos, con prácticas guiadas para hacer caminando.",
-      "alt": "Una espiral con siete nodos numerados del 1 al 7: los siete pasos de cada curso.",
+      "title": "Siete pasos para caminar la Espiral, ==gratis==",
+      "text": "Caminos de Esperanza [Activa] adapta la Espiral en ==siete pasos sencillos==, con ==prácticas guiadas== que se hacen caminando. Puedes hacerlo en 7 días o ==a tu ritmo==, y ==no hace falta experiencia previa==.",
+      "alt": "Una espiral de siete pasos que se va recorriendo: lo que amo, lo que me sostiene, lo que me preocupa, lo que me inspira, la esperanza, mi papel y el siguiente paso posible",
+      "steps": [
+        "Lo que amo",
+        "Lo que me|sostiene",
+        "Lo que me|preocupa",
+        "Lo que me|inspira",
+        "La esperanza",
+        "Mi papel",
+        "El siguiente|paso posible"
+      ],
+      "legend_title": "Cada paso, tres momentos",
       "legend": [
         {
           "name": "Practica",
-          "text": "(guiada, unos 15 minutos)"
+          "text": "una práctica guiada de unos 15 minutos"
         },
         {
           "name": "Camina",
-          "text": "(un paseo a tu ritmo)"
+          "text": "un tiempo de reflexión en una ruta"
         },
         {
           "name": "Integra",
-          "text": "(lo que has vivido)"
+          "text": "un cierre para llevarlo a la vida"
         }
       ],
       "button": {
         "label": "Conocer Caminos de Esperanza",
         "href": "https://esperanzaactiva.org"
-      },
-      "note": "Es gratuito. Se abre en esperanzaactiva.org (en catalán, esperançaactiva.cat)."
+      }
     }
   }
 }

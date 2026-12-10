@@ -38,7 +38,7 @@
       {% if c.kicker %}<p class="kicker">{{ c.kicker }}</p>{% endif %}
       <h3>{{ c.title }}</h3>
       {% for p in c.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
-      {% if c.href %}<p><a class="more" href="{{ c.href }}">{{ c.link or "→" }}</a>{% if c.note %} <span class="more__note">({{ c.note }})</span>{% endif %}</p>
+      {% if c.href %}<p><a class="more" href="{{ c.href }}">{{ c.link or "→" }}</a></p>
       {% elif c.path %}<p><a class="more" href="{{ aroot }}{{ c.path }}">{{ c.link or "→" }}</a></p>{% endif %}
     </article>{% endfor %}
   </div>
@@ -59,6 +59,7 @@
 {% elif s.type == "stages" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">
   {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% if s.lead %}<p class="sec__lead">{{ s.lead }}</p>{% endif %}
   <ol class="stages">
     {% for c in s["items"] %}<li class="stage">
       <div class="stage__top"><span class="stage__n" aria-hidden="true">{{ loop.index }}</span><span class="stage__icon">{{ icon(c.icon) }}</span></div>
@@ -77,24 +78,32 @@
 <section class="sec" id="{{ s.id }}"><div class="wrap"><div class="origin">
   <figure class="origin__photo"><img src="{{ aroot }}assets/img/espiral/{{ s.image.file }}-447.webp" srcset="{{ aroot }}assets/img/espiral/{{ s.image.file }}-340.webp 340w, {{ aroot }}assets/img/espiral/{{ s.image.file }}-447.webp 447w" sizes="(max-width: 760px) 340px, 340px" alt="{{ s.image.alt }}" width="447" height="399" decoding="async">{% if s.image.caption %}<figcaption>{{ s.image.caption }}</figcaption>{% endif %}</figure>
   <div class="origin__text">
+    {% if s.label %}<p class="sec__k">{{ s.label }}</p>{% endif %}
     <h2>{{ s.title }}</h2>
     {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
   </div>
 </div></div></section>
 {% elif s.type == "compare" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">
-  <div class="wrap--text"><h2>{{ s.title }}</h2>
-  {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}</div>
+  <div class="wrap--text">{% if s.label %}<p class="sec__k">{{ s.label }}</p>{% endif %}<h2>{{ s.title }}</h2>
+  {% for p in s.paragraphs or [] %}<p class="sec__lead">{{ p }}</p>{% endfor %}</div>
   <div class="compare">
     {% for c in [s.left, s.right] %}<div class="compare__col{% if loop.last %} compare__col--on{% endif %}">
       <span class="compare__icon">{{ icon(c.icon) }}</span>
+      <p class="compare__k">{{ c.label }}</p>
       <h3>{{ c.title }}</h3>
-      <ul class="compare__list">{% for x in c["items"] %}<li>{{ x }}</li>{% endfor %}</ul>
+      <p>{{ c.text }}</p>
     </div>{% endfor %}
   </div>
 </div></section>
+{% elif s.type == "quote" %}
+<section class="sec sec--tight" id="{{ s.id }}"><div class="wrap wrap--text">
+  <blockquote class="pullquote"><p>{{ s.text }}</p></blockquote>
+  {% if s.source %}<p class="src">{{ s.source }}</p>{% endif %}
+</div></section>
 {% elif s.type == "moves" %}
 <section class="sec sec--tint" id="{{ s.id }}"><div class="wrap">
+  {% if s.label %}<p class="sec__k">{{ s.label }}</p>{% endif %}
   <h2>{{ s.title }}</h2>
   {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
   <ol class="moves">
@@ -104,31 +113,35 @@
       <p>{{ c.text }}</p>
     </li>{% endfor %}
   </ol>
+  {% if s.source %}<p class="src">{{ s.source }}</p>{% endif %}
   {% if s.more %}<p class="moves__more"><a class="btn btn--ghost" href="{{ aroot }}{{ s.more.path }}">{{ s.more.label }}</a></p>{% endif %}
 </div></section>
-{% elif s.type == "levels" %}
-<section class="sec" id="{{ s.id }}"><div class="wrap">
+{% elif s.type == "elara" %}
+<section class="sec elara" id="{{ s.id }}"><div class="wrap">
+  <p class="elara__pill">{{ s.label }}</p>
   <h2>{{ s.title }}</h2>
-  {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
-  <ul class="levels">
-    {% for c in s["items"] %}<li class="level"><span class="level__icon">{{ icon(c.icon) }}</span><h3>{{ c.title }}</h3><p>{{ c.text }}</p></li>{% endfor %}
+  <p class="sec__lead">{{ s.lead }}</p>
+  <ul class="elara__cards">
+    {% for c in s["items"] %}<li class="elara__card"><h3>{{ c.title }}</h3><p>{{ c.text }}</p><p class="elara__link"><a href="{{ c.href }}">{{ c.link }}</a></p></li>{% endfor %}
   </ul>
-  {% if s.more %}<p class="levels__more"><a class="more" href="{{ s.more.href }}">{{ s.more.label }}</a> <span class="more__note">({{ s.more.note }})</span></p>{% endif %}
 </div></section>
 {% elif s.type == "caminos" %}
 {% set band = site.bands.caminos %}
 <section class="sec band" id="{{ s.id }}"><div class="wrap"><div class="band__in">
   <div class="band__text">
     <p class="band__k">{{ band.kicker }}</p>
-    <h2>{{ band.title }}</h2>
-    <p>{{ band.text }}</p>
+    <h2>{{ band.title|rich }}</h2>
+    <p class="sec__lead">{{ band.text|rich }}</p>
+    <h3 class="band__h">{{ band.legend_title }}</h3>
     <ul class="band__legend">
       {% for x in band.legend %}<li><strong>{{ x.name }}</strong> <span>{{ x.text }}</span></li>{% endfor %}
     </ul>
     <p class="band__cta"><a class="btn" href="{{ band.button.href }}">{{ band.button.label }}</a></p>
-    <p class="band__note">{{ band.note }}</p>
   </div>
-  <figure class="band__fig">{% include "_espiral7.html" %}</figure>
+  <figure class="band__fig">
+    {% include "_espiral7.html" %}
+    <ol class="ig8-legend">{% for st in band.steps %}<li><span class="ig8-legend__n" aria-hidden="true">{{ loop.index }}</span><span>{{ st.replace("|", " ") }}</span></li>{% endfor %}</ol>
+  </figure>
 </div></div></section>
 {% elif s.type == "steps" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">

@@ -12,33 +12,34 @@
         {
           "icon": "sprout",
           "title": "Partir de l'agraïment",
-          "text": "Comencem per allò que sosté la vida: el que estimem i agraïm. És el refugi des d'on es pot mirar allò difícil.",
+          "text": "Comencem per allò que sosté la vida: ==el que estimem i agraïm==. És el refugi des d'on es pot mirar allò difícil.",
           "quote": "M'encanta…"
         },
         {
           "icon": "drop",
           "title": "Honorar el nostre dolor pel món",
-          "text": "Fem lloc a la tristesa, la ràbia i la por. Si el món fa mal, no és debilitat: és estar viu i connectat.",
+          "text": "Fem lloc a la tristesa, la ràbia i la por. Si el món fa mal, ==no és debilitat: és estar viu i connectat==.",
           "quote": "Compartit i acompanyat, el dolor deixa d'aïllar-nos."
         },
         {
           "icon": "eye",
           "title": "Veure amb ulls nous",
-          "text": "Canviem la mirada: la realitat no és una imatge fixa. Ens sabem part d'una xarxa de vida més àmplia i visualitzem cap on volem anar.",
+          "text": "Canviem la mirada: la realitat no és una imatge fixa. Ens sabem ==part d'una xarxa de vida més àmplia== i visualitzem cap on volem anar.",
           "quote": "No estem sols ni soles."
         },
         {
           "icon": "path",
           "title": "Seguir endavant",
-          "text": "Passem a l'acció: no fer-ho tot, sinó trobar la nostra part en el canvi, amb passos concrets i amb altres persones.",
+          "text": "Passem a l'acció: no fer-ho tot, sinó ==trobar la nostra part en el canvi==, amb passos concrets i amb altres persones.",
           "quote": "Quin pas concret puc fer aquesta setmana?"
         }
-      ]
+      ],
+      "lead": "Una manera de ==processar tant la bellesa com el dolor del món== i trobar maneres de respondre amb determinació."
     },
     {
       "type": "loop",
       "id": "bucle",
-      "text": "Es recorre en ordre i es pot tornar a cada etapa les vegades que calgui. L'espiral no té pressa."
+      "text": "Es recorre en ordre i es pot tornar a cada etapa ==les vegades que calgui==. L'espiral no té pressa."
     },
     {
       "type": "note",
@@ -58,9 +59,10 @@
         "caption": "Joanna Macy (1929–2025)"
       },
       "paragraphs": [
-        "El Treball que Reconnecta va néixer a finals dels anys setanta, quan Joanna Macy (1929–2025) i altres persones, entre elles Chellis Glendinning i Fran Peavey, van comprovar que compartir en grup la por i el dolor pel món donava energia per actuar. Al principi es va dir *Despair and Empowerment Work*.",
+        "El Treball que Reconnecta va néixer a finals dels anys setanta, quan ==Joanna Macy== (1929–2025) i altres persones, entre elles Chellis Glendinning i Fran Peavey, van comprovar que ==compartir en grup la por i el dolor pel món donava energia per actuar==. Al principi es va dir *Despair and Empowerment Work*.",
         "Després es va anar difonent amb llibres com *Despair and Personal Power in the Nuclear Age* (Macy, 1983), *Coming Back to Life* (Macy i Molly Young Brown, 1998) i *Active Hope* (Macy i Chris Johnstone, 2012; en castellà, *Esperanza activa*, Ediciones La Llave)."
-      ]
+      ],
+      "label": "Origen"
     }
   ],
   "head": "blue"
