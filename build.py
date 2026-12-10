@@ -336,6 +336,9 @@ shutil.copytree(SRC / "fonts", OUT / "assets" / "fonts")
 if (SRC / "img").exists():
     shutil.copytree(SRC / "img", OUT / "assets" / "img")
 (OUT / ".nojekyll").write_text("")
+# CNAME per a GitHub Pages: només amb la construcció final (no a la vista prèvia)
+if not os.environ.get("PREVIEW"):
+    (OUT / "CNAME").write_text(SITE_URL.split("//", 1)[1].rstrip("/") + "\n")
 
 # robots, sitemap (amb alternates hreflang) i llms.txt
 if NOINDEX:
