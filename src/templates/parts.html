@@ -1,3 +1,16 @@
+{# Icones pròpies (traç net, 48×48). Decoratives: aria-hidden; el títol que les acompanya ja ho diu. #}
+{% macro icon(n) %}<svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+{% if n == "sprout" %}<path d="M24 41V22"/><path d="M24 27C24 17 14 14 8 16c0 9 7 12 16 11z"/><path d="M24 22c0-9 8-13 16-12 0 9-7 13-16 12z"/><path d="M13 41h22"/>
+{% elif n == "drop" %}<path d="M24 6C24 6 11 21 11 30a13 13 0 0 0 26 0C37 21 24 6 24 6z"/><path d="M18 31a6 6 0 0 0 5 5"/>
+{% elif n == "eye" %}<path d="M3 24C9 14 16 10 24 10s15 4 21 14c-6 10-13 14-21 14S9 34 3 24z"/><circle cx="24" cy="24" r="6"/><circle cx="24" cy="24" r="1" fill="currentColor"/>
+{% elif n == "path" %}<path d="M7 40c12 0 8-13 18-13s5-13 16-15"/><path d="M34 9l8 3-4 8"/>
+{% elif n == "loop" %}<path d="M36 13A15 15 0 1 0 39 26"/><path d="M37 5l-1 9-9-2"/>
+{% elif n == "hourglass" %}<path d="M13 7h22M13 41h22"/><path d="M15 7c0 11 9 14 9 17s-9 6-9 17M33 7c0 11-9 14-9 17s9 6 9 17"/>
+{% elif n == "person" %}<circle cx="24" cy="15" r="7"/><path d="M9 41c0-12 30-12 30 0"/>
+{% elif n == "group" %}<circle cx="24" cy="14" r="5.5"/><circle cx="10" cy="22" r="4.5"/><circle cx="38" cy="22" r="4.5"/><path d="M13 40c0-9 22-9 22 0"/><path d="M2 38c0-6 6-8 10-6M46 38c0-6-6-8-10-6"/>
+{% elif n == "community" %}<circle cx="24" cy="9" r="4.5"/><circle cx="8" cy="35" r="4.5"/><circle cx="40" cy="35" r="4.5"/><circle cx="24" cy="26" r="4.5"/><path d="M24 13.5v8M20 29l-8 3.5M28 29l8 3.5M12 35h24M10.5 31 21.5 12.5M37.5 31 26.5 12.5"/>
+{% endif %}
+</svg>{% endmacro %}
 {# Seccions de les pàgines (build.py: SECTION_TYPES) #}
 {% macro section(s, aroot='', arts=[]) %}
 {% if s.type == "text" %}
@@ -43,24 +56,80 @@
   </div>
   {% if s.more %}<p><a class="more" href="{{ aroot }}{{ s.more.path }}">{{ s.more.label }}</a></p>{% endif %}
 </div></section>
-{% elif s.type == "route" %}
-<section class="sec route" id="{{ s.id }}"><div class="wrap">
-  {% if s.kicker %}<p class="route__k">{{ s.kicker }}</p>{% endif %}
-  <h2>{{ s.title }}</h2>
-  {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
-  <ol class="route__list">
-    {% for c in s["items"] %}<li class="route__card{% if c.now %} route__card--now{% endif %}">
-      <span class="route__n" aria-hidden="true">{{ loop.index }}</span>
-      <p class="route__ck">{{ c.kicker }}</p>
+{% elif s.type == "stages" %}
+<section class="sec" id="{{ s.id }}"><div class="wrap">
+  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  <ol class="stages">
+    {% for c in s["items"] %}<li class="stage">
+      <div class="stage__top"><span class="stage__n" aria-hidden="true">{{ loop.index }}</span><span class="stage__icon">{{ icon(c.icon) }}</span></div>
       <h3>{{ c.title }}</h3>
       <p>{{ c.text }}</p>
-      {% if c.tag %}<span class="route__tag">{{ c.tag }}</span>{% endif %}
-      {% if c.path %}<p class="route__link"><a href="{{ aroot }}{{ c.path }}">{{ c.link }}</a></p>{% endif %}
+      <p class="stage__q">{{ c.quote }}</p>
     </li>{% endfor %}
   </ol>
-  <p class="route__cta"><a class="btn" href="{{ s.button.href }}">{{ s.button.label }}</a></p>
-  {% if s.note %}<p class="route__note">{{ s.note }}</p>{% endif %}
 </div></section>
+{% elif s.type == "loop" %}
+<section class="sec sec--tight" id="{{ s.id }}"><div class="wrap wrap--text"><div class="loop">
+  <span class="loop__icon">{{ icon("loop") }}</span>
+  <p>{{ s.text }}</p>
+</div></div></section>
+{% elif s.type == "origin" %}
+<section class="sec" id="{{ s.id }}"><div class="wrap"><div class="origin">
+  <figure class="origin__photo"><img src="{{ aroot }}assets/img/espiral/{{ s.image.file }}-447.webp" srcset="{{ aroot }}assets/img/espiral/{{ s.image.file }}-340.webp 340w, {{ aroot }}assets/img/espiral/{{ s.image.file }}-447.webp 447w" sizes="(max-width: 760px) 340px, 340px" alt="{{ s.image.alt }}" width="447" height="399" decoding="async">{% if s.image.caption %}<figcaption>{{ s.image.caption }}</figcaption>{% endif %}</figure>
+  <div class="origin__text">
+    <h2>{{ s.title }}</h2>
+    {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+  </div>
+</div></div></section>
+{% elif s.type == "compare" %}
+<section class="sec" id="{{ s.id }}"><div class="wrap">
+  <div class="wrap--text"><h2>{{ s.title }}</h2>
+  {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}</div>
+  <div class="compare">
+    {% for c in [s.left, s.right] %}<div class="compare__col{% if loop.last %} compare__col--on{% endif %}">
+      <span class="compare__icon">{{ icon(c.icon) }}</span>
+      <h3>{{ c.title }}</h3>
+      <ul class="compare__list">{% for x in c["items"] %}<li>{{ x }}</li>{% endfor %}</ul>
+    </div>{% endfor %}
+  </div>
+</div></section>
+{% elif s.type == "moves" %}
+<section class="sec sec--tint" id="{{ s.id }}"><div class="wrap">
+  <h2>{{ s.title }}</h2>
+  {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
+  <ol class="moves">
+    {% for c in s["items"] %}<li class="move">
+      <span class="move__n" aria-hidden="true">{{ loop.index }}</span>
+      <h3>{{ c.title }}</h3>
+      <p>{{ c.text }}</p>
+    </li>{% endfor %}
+  </ol>
+  {% if s.more %}<p class="moves__more"><a class="btn btn--ghost" href="{{ aroot }}{{ s.more.path }}">{{ s.more.label }}</a></p>{% endif %}
+</div></section>
+{% elif s.type == "levels" %}
+<section class="sec" id="{{ s.id }}"><div class="wrap">
+  <h2>{{ s.title }}</h2>
+  {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
+  <ul class="levels">
+    {% for c in s["items"] %}<li class="level"><span class="level__icon">{{ icon(c.icon) }}</span><h3>{{ c.title }}</h3><p>{{ c.text }}</p></li>{% endfor %}
+  </ul>
+  {% if s.more %}<p class="levels__more"><a class="more" href="{{ s.more.href }}">{{ s.more.label }}</a> <span class="more__note">({{ s.more.note }})</span></p>{% endif %}
+</div></section>
+{% elif s.type == "caminos" %}
+{% set band = site.bands.caminos %}
+<section class="sec band" id="{{ s.id }}"><div class="wrap"><div class="band__in">
+  <div class="band__text">
+    <p class="band__k">{{ band.kicker }}</p>
+    <h2>{{ band.title }}</h2>
+    <p>{{ band.text }}</p>
+    <ul class="band__legend">
+      {% for x in band.legend %}<li><strong>{{ x.name }}</strong> <span>{{ x.text }}</span></li>{% endfor %}
+    </ul>
+    <p class="band__cta"><a class="btn" href="{{ band.button.href }}">{{ band.button.label }}</a></p>
+    <p class="band__note">{{ band.note }}</p>
+  </div>
+  <figure class="band__fig">{% include "_espiral7.html" %}</figure>
+</div></div></section>
 {% elif s.type == "steps" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">
   {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}

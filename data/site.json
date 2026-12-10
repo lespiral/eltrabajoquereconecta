@@ -17,7 +17,7 @@
       "page": "espiral"
     },
     {
-      "page": "metodo"
+      "page": "esperanza-activa"
     },
     {
       "library": true
@@ -82,5 +82,32 @@
     "404_title": "Página no encontrada",
     "404_text": "Esta dirección no existe o ha cambiado. Puedes volver al inicio y seguir desde ahí.",
     "404_back": "Volver al inicio"
+  },
+  "bands": {
+    "caminos": {
+      "kicker": "Caminos de Esperanza [Activa]",
+      "title": "Siete pasos para caminar la Espiral, gratis",
+      "text": "Caminos de Esperanza [Activa] adapta la Espiral en cursos gratuitos de siete pasos, con prácticas guiadas para hacer caminando.",
+      "alt": "Una espiral con siete nodos numerados del 1 al 7: los siete pasos de cada curso.",
+      "legend": [
+        {
+          "name": "Practica",
+          "text": "(guiada, unos 15 minutos)"
+        },
+        {
+          "name": "Camina",
+          "text": "(un paseo a tu ritmo)"
+        },
+        {
+          "name": "Integra",
+          "text": "(lo que has vivido)"
+        }
+      ],
+      "button": {
+        "label": "Conocer Caminos de Esperanza",
+        "href": "https://esperanzaactiva.org"
+      },
+      "note": "Es gratuito. Se abre en esperanzaactiva.org (en catalán, esperançaactiva.cat)."
+    }
   }
 }

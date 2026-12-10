@@ -51,38 +51,8 @@
       ]
     },
     {
-      "type": "route",
-      "kicker": "Després de llegir, caminar",
-      "title": "Aviat podràs recórrer l'Espiral en set passos, gratis",
-      "intro": "Camins d'Esperança [Activa] adapta l'Espiral en cursos gratuïts amb pràctiques guiades per fer a l'aire lliure.",
-      "items": [
-        {
-          "kicker": "Aquí",
-          "title": "Llegeix l'Espiral",
-          "text": "Entén els quatre passos i d'on ve el mètode.",
-          "path": "ca/espiral/",
-          "link": "Llegir l'Espiral"
-        },
-        {
-          "kicker": "Camins d'Esperança [Activa]",
-          "title": "Practica caminant",
-          "text": "Set passos, gratuïts. A cada un, una pràctica guiada, una ruta per caminar a prop de casa i un primer pas possible.",
-          "tag": "Properament",
-          "now": true
-        },
-        {
-          "kicker": "Elara Social",
-          "title": "Viu-ho amb altres persones",
-          "text": "Si prefereixes fer-ho en grup i acompanyat, descobreix les propostes d'Elara Social.",
-          "path": "ca/#propostes-per-viure-ho-en-persona",
-          "link": "Veure les propostes"
-        }
-      ],
-      "button": {
-        "label": "Avisa'm quan s'obri",
-        "href": "https://xn--esperanaactiva-mjb.cat"
-      },
-      "note": "Et portem a esperançaactiva.cat (en castellà, esperanzaactiva.org). Aquí no demanem el teu correu."
+      "type": "caminos",
+      "id": "camins"
     },
     {
       "type": "cards",
@@ -173,8 +143,8 @@
   ],
   "tab_title": "El Treball que Reconnecta · el mètode de Joanna Macy en català",
   "cta2": {
-    "label": "Com funciona el mètode",
-    "path": "ca/metode/"
+    "label": "Què és l'Esperança Activa",
+    "path": "ca/esperanca-activa/"
   },
   "infographic": {
     "alt": "Un fil embullat es desembulla i entra en una espiral de quatre passos. Del centre surt una fletxa que torna a l'acció. Els quatre passos són llistats a sota.",

@@ -51,38 +51,8 @@
       ]
     },
     {
-      "type": "route",
-      "kicker": "Después de leer, caminar",
-      "title": "Pronto podrás recorrer la Espiral en siete pasos, gratis",
-      "intro": "Caminos de Esperanza [Activa] adapta la Espiral en cursos gratuitos con prácticas guiadas para hacer al aire libre.",
-      "items": [
-        {
-          "kicker": "Aquí",
-          "title": "Lee la Espiral",
-          "text": "Entiende los cuatro pasos y de dónde viene el método.",
-          "path": "espiral/",
-          "link": "Leer la Espiral"
-        },
-        {
-          "kicker": "Caminos de Esperanza [Activa]",
-          "title": "Practica caminando",
-          "text": "Siete pasos, gratis. En cada uno, una práctica guiada, una ruta para caminar cerca de casa y un primer paso posible.",
-          "tag": "Próximamente",
-          "now": true
-        },
-        {
-          "kicker": "Elara Social",
-          "title": "Vívelo con otras personas",
-          "text": "Si prefieres hacerlo en grupo y acompañado, descubre las propuestas de Elara Social.",
-          "path": "#propuestas-para-vivirlo-en-persona",
-          "link": "Ver las propuestas"
-        }
-      ],
-      "button": {
-        "label": "Avísame cuando se abra",
-        "href": "https://esperanzaactiva.org"
-      },
-      "note": "Te llevamos a esperanzaactiva.org (en catalán, esperançaactiva.cat). Aquí no pedimos tu correo."
+      "type": "caminos",
+      "id": "caminos"
     },
     {
       "type": "cards",
@@ -173,8 +143,8 @@
   ],
   "tab_title": "El Trabajo que Reconecta · el método de Joanna Macy en español",
   "cta2": {
-    "label": "Cómo funciona el método",
-    "path": "metodo/"
+    "label": "Qué es la Esperanza Activa",
+    "path": "esperanza-activa/"
   },
   "infographic": {
     "alt": "Un hilo enredado se desenreda y entra en una espiral de cuatro pasos. Del centro sale una flecha que vuelve a la acción. Los cuatro pasos están listados debajo.",

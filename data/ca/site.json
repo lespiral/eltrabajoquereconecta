@@ -9,7 +9,7 @@
       "page": "espiral"
     },
     {
-      "page": "metodo"
+      "page": "esperanza-activa"
     },
     {
       "library": true
@@ -69,5 +69,32 @@
     "404_title": "Pàgina no trobada",
     "404_text": "Aquesta adreça no existeix o ha canviat. Pots tornar a l'inici i seguir des d'allà.",
     "404_back": "Torna a l'inici"
+  },
+  "bands": {
+    "caminos": {
+      "kicker": "Camins d'Esperança [Activa]",
+      "title": "Set passos per caminar l'Espiral, gratis",
+      "text": "Camins d'Esperança [Activa] adapta l'Espiral en cursos gratuïts de set passos, amb pràctiques guiades per fer caminant.",
+      "alt": "Una espiral amb set nodes numerats del 1 al 7: els set passos de cada curs.",
+      "legend": [
+        {
+          "name": "Practica",
+          "text": "(guiada, uns 15 minuts)"
+        },
+        {
+          "name": "Camina",
+          "text": "(un passeig al teu ritme)"
+        },
+        {
+          "name": "Integra",
+          "text": "(el que has viscut)"
+        }
+      ],
+      "button": {
+        "label": "Conèixer Camins d'Esperança",
+        "href": "https://xn--esperanaactiva-mjb.cat"
+      },
+      "note": "És gratuït. S'obre a esperançaactiva.cat."
+    }
   }
 }

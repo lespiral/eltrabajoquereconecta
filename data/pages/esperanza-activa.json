@@ -1,0 +1,104 @@
+{
+  "title": "Esperanza Activa",
+  "nav_title": "Esperanza Activa",
+  "head": "blue",
+  "redirect_from": [
+    "metodo"
+  ],
+  "kicker": "Esperanza Activa",
+  "description": "Qué es la Esperanza Activa: una práctica para mirar de frente lo que nos preocupa y elegir un paso. Tres movimientos y tres niveles: persona, grupo y comunidad.",
+  "h1": "Mirar de frente lo que nos preocupa y elegir un paso",
+  "lead": "La Esperanza Activa no es optimismo ni un estado de ánimo: es una práctica que se construye con pasos reales.",
+  "sections": [
+    {
+      "type": "compare",
+      "id": "que-es",
+      "title": "Qué es la Esperanza Activa",
+      "paragraphs": [
+        "Frente a una época que a veces nos pide demasiado, las defensas pueden anestesiarnos: apatía, cinismo, consumo compulsivo. Joanna Macy advirtió de que uno de los mayores peligros es esa insensibilización y la incapacidad de responder. La Esperanza Activa es lo contrario: tomar conciencia, reconocer la gravedad y elegir actuar."
+      ],
+      "left": {
+        "icon": "hourglass",
+        "title": "La esperanza de la parada del autobús",
+        "items": [
+          "Confía en que las cosas mejorarán y espera.",
+          "Depende del optimismo.",
+          "Si el optimismo flaquea, nos paraliza o nos anestesia."
+        ]
+      },
+      "right": {
+        "icon": "path",
+        "title": "La Esperanza Activa",
+        "items": [
+          "Mira con claridad, reconoce la gravedad y, aun así, elige actuar.",
+          "No es un estado de ánimo: es una práctica.",
+          "Se construye con pasos reales."
+        ]
+      }
+    },
+    {
+      "type": "moves",
+      "id": "movimientos",
+      "title": "Tres movimientos, un camino",
+      "intro": "La Esperanza Activa se practica con tres movimientos.",
+      "items": [
+        {
+          "title": "Ver con claridad",
+          "text": "Tomar conciencia de la situación y reconocer su gravedad, sin apartar la mirada."
+        },
+        {
+          "title": "Elegir hacia dónde",
+          "text": "Decidir en qué dirección queremos avanzar y qué nos importa de verdad."
+        },
+        {
+          "title": "Dar un paso",
+          "text": "Hacer algo concreto, a nuestra medida y con otras personas."
+        }
+      ],
+      "more": {
+        "path": "espiral/",
+        "label": "Ver las cuatro etapas de La Espiral"
+      }
+    },
+    {
+      "type": "levels",
+      "id": "niveles",
+      "title": "Tres niveles: persona, grupo y comunidad",
+      "intro": "El desgaste actual no es solo individual, es estructural. Por eso el cuidado personal y la transformación colectiva van juntos.",
+      "items": [
+        {
+          "icon": "person",
+          "title": "Persona",
+          "text": "Espacios individuales de mentoría y acompañamiento."
+        },
+        {
+          "icon": "group",
+          "title": "Grupo",
+          "text": "Espacios de grupo para compartir lo que sentimos y sostenernos unas a otras."
+        },
+        {
+          "icon": "community",
+          "title": "Comunidad",
+          "text": "Espacios de encuentro donde compartir recursos, conocimientos y apoyo mutuo."
+        }
+      ],
+      "more": {
+        "href": "https://elarasocial.com/es/que-hacemos/",
+        "label": "Más información en Elara Social",
+        "note": "se abre otra web"
+      }
+    },
+    {
+      "type": "caminos",
+      "id": "caminos"
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "title": "Cuidar el ritmo",
+      "paragraphs": [
+        "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja de hacer cualquier práctica que te desborde. No sustituye a la psicoterapia ni al acompañamiento profesional."
+      ]
+    }
+  ]
+}

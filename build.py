@@ -25,7 +25,7 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 DATA, SRC, OUT = ROOT / "data", ROOT / "src", ROOT / "docs"
 PENDENT = re.compile(r"\[(?:PENDENT|Per confirmar)[^\]]*\]")
-SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "route"}
+SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "stages", "loop", "origin", "compare", "moves", "levels", "caminos"}
 COLLECTIONS = {"articles": "article", "practices": "practice"}
 errors, warnings = [], []
 
@@ -204,6 +204,7 @@ ENVS = {l: make_env(l) for l in LANGS}
 PAGES = []          # (url, {lang: url}) per al sitemap
 SEEN = {}           # (lang, title) i (lang, description) → fitxer, per detectar duplicats
 OUT_PAGES = []      # per a llms.txt
+REDIRECTS = []      # (adreça antiga, adreça nova)
 pending = 0
 
 
@@ -305,6 +306,23 @@ for lang in LANGS:
             continue
         render(lang, "home.html" if p.get("home") else "page.html", path, "home" if p.get("home") else "pages", p["stem"], p["title"] if not p.get("home") else site["name"], desc, p,
                page=p, section_key=p["stem"], home_articles=home_articles)
+    # Redireccions de pàgines que han canviat d'adreça (GitHub Pages no fa 301: meta refresh + canonical + noindex)
+    for p in pages.values():
+        for old in p.get("redirect_from", []):
+            old_path = (LANGS[lang]["prefix"] + old).strip("/")
+            new_path = url_path(lang, "pages", p)
+            depth = len(old_path.split("/"))
+            rel = "../" * depth + new_path + "/"
+            absu = SITE_URL + new_path + "/"
+            dest = OUT / old_path / "index.html"
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_text(f'''<!doctype html>
+<html lang="{lang}"><head><meta charset="utf-8"><title>{escape(p["title"])}</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="{absu}"><meta http-equiv="refresh" content="0; url={rel}">
+<meta name="viewport" content="width=device-width, initial-scale=1"></head>
+<body><p><a href="{rel}">{escape(p["title"])}</a></p></body></html>
+''', encoding="utf-8")
+            REDIRECTS.append((old_path, new_path))
     for c, coll in items.items():
         for a in sorted(coll.values(), key=lambda x: x.get("date", ""), reverse=True):
             render(lang, "item.html", url_path(lang, c, a), c, a["stem"], a["title"], a["description"], a, item=a, section_key="library",

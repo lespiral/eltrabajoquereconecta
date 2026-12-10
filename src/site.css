@@ -152,21 +152,71 @@ blockquote footer { font-size: .9rem; font-style: normal; color: var(--muted); }
 @keyframes ig-draw { to { stroke-dashoffset: 0; } }
 @keyframes ig-in { to { opacity: 1; } }
 
-/* Banda «ruta» (portada): lee la Espiral → practica caminando → vívelo con otras personas */
-.route__k { font: 700 .875rem/1.3 var(--font-head); letter-spacing: .08em; text-transform: uppercase; color: var(--agua-fosc); margin: 0 0 .8em; }
-.route__list { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: 1fr; counter-reset: ruta; }
-.route__card { position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 6px; }
-.route__card--now { background: var(--agua-100); border: 2px solid var(--agua); }
-.route__n { display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--agua); color: #fff; font: 700 1rem/1 var(--font-head); margin-bottom: .4em; }
-.route__ck { font: 700 .875rem/1.3 var(--font-head); letter-spacing: .06em; text-transform: uppercase; color: var(--agua-fosc); margin: 0; }
-.route__card h3 { margin: .1em 0 .3em; font-size: 1.2rem; }
-.route__card p { margin: 0; }
-.route__tag { align-self: flex-start; margin-top: .6em; background: var(--care); border: 1px solid var(--care-line); color: var(--care-ink); font: 700 .875rem/1.2 var(--font-head); padding: .4em .8em; border-radius: 999px; }
-.route__link { margin-top: .8em; }
-.route__link a { display: inline-flex; align-items: center; min-height: 44px; font: 700 .95rem var(--font-head); }
-.route__cta { margin: 32px 0 0; }
-.route__note { margin: 12px 0 0; font-size: .9rem; color: var(--muted); max-width: 40em; }
-@media (min-width: 860px) {
-  .route__list { grid-template-columns: repeat(3, 1fr); gap: 36px; }
-  .route__card:not(:last-child)::after { content: ""; position: absolute; top: 2.6rem; right: -36px; width: 36px; height: 0; border-top: 3px dotted var(--agua); }
-}
+/* Capçalera blava de pàgina (La Espiral, Esperanza Activa) */
+.head--blue { background: var(--blau-900); color: #fff; padding: clamp(40px, 7vw, 72px) 0; }
+.head--blue h1 { color: #fff; }
+.head--blue .kicker { color: var(--verd-clar); font-size: .875rem; }
+.head--blue .lead { color: #dbe5ee; }
+.sec--tight { padding: 0 0 clamp(16px, 3vw, 28px); }
+
+/* La Espiral: quatre etapes amb icona */
+.stages { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .stages { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1040px) { .stages { grid-template-columns: repeat(4, 1fr); } }
+.stage { background: var(--paper); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); border-top: 4px solid var(--verd); display: flex; flex-direction: column; }
+.stage__top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.stage__n { font: 800 3.2rem/1 var(--font-head); color: var(--verd-clar); }
+.stage__icon, .level__icon, .compare__icon, .loop__icon { color: var(--agua); display: inline-flex; }
+.stage__icon .icon { width: 52px; height: 52px; }
+.stage h3 { margin-bottom: .5em; }
+.stage p { margin: 0 0 .8em; }
+.stage__q { margin-top: auto !important; padding-top: .8em; border-top: 1px solid var(--line); font: 700 .98rem/1.5 var(--font-head); color: var(--agua-fosc); }
+.loop { display: flex; gap: 16px; align-items: center; background: var(--agua-100); border: 1px solid var(--agua-200); border-radius: var(--radius); padding: 18px 22px; max-width: 760px; }
+.loop .icon { width: 44px; height: 44px; flex: none; }
+.loop p { margin: 0; font-weight: 700; color: var(--agua-fosc); }
+.origin { display: grid; grid-template-columns: minmax(220px, 340px) minmax(0, 1fr); gap: clamp(24px, 5vw, 56px); align-items: start; }
+.origin__photo { margin: 0; }
+.origin__photo img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.origin__photo figcaption { margin-top: 8px; font-size: .9rem; color: var(--muted); }
+.origin__text { max-width: 40em; }
+.origin__text h2 { margin-top: 0; }
+@media (max-width: 760px) { .origin { grid-template-columns: 1fr; } .origin__photo { max-width: 340px; } }
+
+/* Esperanza Activa: comparació, tres moviments, tres nivells */
+.compare { display: grid; gap: 20px; grid-template-columns: 1fr; margin-top: 24px; }
+@media (min-width: 760px) { .compare { grid-template-columns: 1fr 1fr; } }
+.compare__col { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+.compare__col--on { background: var(--agua-100); border: 2px solid var(--agua); }
+.compare__icon .icon { width: 44px; height: 44px; }
+.compare__col h3 { margin: .5em 0 .6em; }
+.compare__col--on h3 { color: var(--agua-fosc); }
+.compare__list { margin: 0; padding-left: 1.2em; } .compare__list li { margin-bottom: .5em; }
+.moves { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: 1fr; counter-reset: m; }
+@media (min-width: 860px) { .moves { grid-template-columns: repeat(3, 1fr); gap: 40px; } }
+.move { position: relative; background: var(--paper); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
+.move__n { display: inline-grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--agua); color: #fff; border: 3px solid var(--agua-200); font: 700 1.05rem/1 var(--font-head); margin-bottom: .6em; }
+.move h3 { margin-bottom: .3em; } .move p { margin: 0; }
+@media (min-width: 860px) { .move:not(:last-child)::after { content: ""; position: absolute; top: 2.9rem; right: -40px; width: 40px; border-top: 3px dotted var(--agua); } }
+.moves__more { margin: 28px 0 0; }
+.btn--ghost { background: transparent; color: var(--agua-fosc); box-shadow: inset 0 0 0 2px var(--agua); } .btn--ghost:hover { background: var(--agua-100); color: var(--agua-fosc); }
+.levels { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .levels { grid-template-columns: repeat(3, 1fr); } }
+.level { background: var(--paper); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); border-top: 4px solid var(--agua); }
+.level__icon .icon { width: 48px; height: 48px; }
+.level h3 { margin: .5em 0 .4em; } .level p { margin: 0; }
+.levels__more { margin: 24px 0 0; }
+.levels__more a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Banda cap a Caminos de Esperanza [Activa] (portada i Esperanza Activa) */
+.band { background: var(--cream); border-block: 1px solid var(--line); }
+.band__in { display: grid; gap: 32px; grid-template-columns: 1fr; align-items: center; }
+@media (min-width: 860px) { .band__in { grid-template-columns: 1.1fr 1fr; gap: 56px; } }
+.band__k { font: 700 .875rem/1.3 var(--font-head); letter-spacing: .08em; text-transform: uppercase; color: var(--agua-fosc); margin: 0 0 .8em; }
+.band__legend { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 6px; }
+.band__legend li { padding-left: 1.4em; position: relative; }
+.band__legend li::before { content: ""; position: absolute; left: .1em; top: .65em; width: .6em; height: .6em; border-radius: 50%; background: var(--agua); }
+.band__legend strong { font-family: var(--font-head); color: var(--blau-900); }
+.band__cta { margin: 26px 0 0; }
+.band__note { margin: 12px 0 0; font-size: .9rem; color: var(--muted); max-width: 40em; }
+.band__fig { margin: 0; justify-self: center; width: 100%; max-width: 400px; }
+.ig7 { display: block; width: 100%; height: auto; }

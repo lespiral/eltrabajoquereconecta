@@ -1,0 +1,105 @@
+{
+  "slug": "esperanca-activa",
+  "title": "Esperança Activa",
+  "nav_title": "Esperança Activa",
+  "head": "blue",
+  "redirect_from": [
+    "metode"
+  ],
+  "kicker": "Esperança Activa",
+  "description": "Què és l'Esperança Activa: una pràctica per mirar de front el que ens preocupa i triar un pas. Tres moviments i tres nivells: persona, grup i comunitat.",
+  "h1": "Mirar de front el que ens preocupa i triar un pas",
+  "lead": "L'Esperança Activa no és optimisme ni un estat d'ànim: és una pràctica que es construeix amb passos reals.",
+  "sections": [
+    {
+      "type": "compare",
+      "id": "que-es",
+      "title": "Què és l'Esperança Activa",
+      "paragraphs": [
+        "Davant d'una època que a vegades ens demana massa, les defenses poden anestesiar-nos: apatia, cinisme, consum compulsiu. Joanna Macy va advertir que un dels majors perills és aquesta insensibilització i la incapacitat de respondre. L'Esperança Activa és el contrari: prendre consciència, reconèixer la gravetat i triar actuar."
+      ],
+      "left": {
+        "icon": "hourglass",
+        "title": "L'esperança de la parada de l'autobús",
+        "items": [
+          "Confia que les coses milloraran i espera.",
+          "Depèn de l'optimisme.",
+          "Si l'optimisme flaqueja, ens paralitza o ens anestesia."
+        ]
+      },
+      "right": {
+        "icon": "path",
+        "title": "L'Esperança Activa",
+        "items": [
+          "Mira amb claredat, reconeix la gravetat i, tot i això, tria actuar.",
+          "No és un estat d'ànim: és una pràctica.",
+          "Es construeix amb passos reals."
+        ]
+      }
+    },
+    {
+      "type": "moves",
+      "id": "moviments",
+      "title": "Tres moviments, un camí",
+      "intro": "L'Esperança Activa es practica amb tres moviments.",
+      "items": [
+        {
+          "title": "Veure amb claredat",
+          "text": "Prendre consciència de la situació i reconèixer-ne la gravetat, sense apartar la mirada."
+        },
+        {
+          "title": "Triar cap on",
+          "text": "Decidir en quina direcció volem avançar i què ens importa de debò."
+        },
+        {
+          "title": "Fer un pas",
+          "text": "Fer alguna cosa concreta, a la nostra mida i amb altres persones."
+        }
+      ],
+      "more": {
+        "path": "ca/espiral/",
+        "label": "Veure les quatre etapes de l'Espiral"
+      }
+    },
+    {
+      "type": "levels",
+      "id": "nivells",
+      "title": "Tres nivells: persona, grup i comunitat",
+      "intro": "El desgast actual no és només individual, és estructural. Per això la cura personal i la transformació col·lectiva van juntes.",
+      "items": [
+        {
+          "icon": "person",
+          "title": "Persona",
+          "text": "Espais individuals de mentoria i acompanyament."
+        },
+        {
+          "icon": "group",
+          "title": "Grup",
+          "text": "Espais de grup per compartir el que sentim i sostenir-nos mútuament."
+        },
+        {
+          "icon": "community",
+          "title": "Comunitat",
+          "text": "Espais de trobada on compartir recursos, coneixements i suport mutu."
+        }
+      ],
+      "more": {
+        "href": "https://elarasocial.com/que-fem/",
+        "label": "Més informació a Elara Social",
+        "note": "s'obre una altra web"
+      }
+    },
+    {
+      "type": "caminos",
+      "id": "camins"
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "title": "Cuidar el ritme",
+      "paragraphs": [
+        "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional."
+      ]
+    }
+  ]
+}
