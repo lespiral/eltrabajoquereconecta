@@ -84,7 +84,7 @@
 ## Publicació (10/12/2026)
 - FET: dates legals posades (10/12/2026), indexació activada, build final (0 marques, CNAME, sitemap, robots, llms), verificat en mòbil i ordinador, `main` actualitzat (commit e9b748d) i pujat a GitHub. Branca `esquelet` conservada.
 - FET (10/12/2026 18:2x): GitHub Pages activat (main › /docs, 4t intent; els 3 primers van donar error 500 de GitHub). Domini personalitzat eltrabajoquereconecta.com agafat del fitxer CNAME; «DNS check in progress»; Enforce HTTPS no disponible fins que el DNS apunti a GitHub.
-- PENDENT després: DNS a SWPanel (A de @ a les 4 IP de GitHub Pages; CNAME www → lespiral.github.io; redirecció del .cat) NOMÉS amb OK de l'Aleix; anul·lar baixa programada del .cat a Arsys (projecte Assistent de gestió); «Enforce HTTPS» a Pages; còpia de seguretat + Protocol d'emergència; Search Console/Bing; prompt per a Elara.
+- PENDENT després: DNS a SWPanel (A de @ a les 4 IP de GitHub Pages; CNAME www → lespiral.github.io; el .cat ja no es redirigeix, vegeu decisió del 18:42) NOMÉS amb OK de l'Aleix; anul·lar baixa programada del .cat a Arsys (projecte Assistent de gestió); «Enforce HTTPS» a Pages; còpia de seguretat + Protocol d'emergència; Search Console/Bing; prompt per a Elara.
 
 ## Decisions legals preses per Claude (10/12/2026, a petició de l'Aleix; NO és consell legal, sense revisió de l'advocada)
 Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de la Llei d'IA, aplicable des del 2/8/2026), resums d'Orrick, ecovis.lt, article50.io; INCIBE i Legiscope (LSSI art. 10); Guia de cookies de l'AEPD (jul. 2023); docs de GitHub (Pages registra la IP per seguretat).
@@ -98,6 +98,7 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Servei «Hosting DNS Free» (EM500, 0 €) creat per l'Aleix (ell va acceptar el contracte i va introduir les seves dades).
 - Zona DNS feta per Claude amb l'OK explícit de l'Aleix: 4 registres A a l'arrel (185.199.108.153, .109.153, .110.153, .111.153), CNAME `www` → `lespiral.github.io`, i els NS que assigna SWPanel (dns2.swpanel.com, dns3.swpanel.com). L'A per defecte (81.25.112.96) esborrat.
 - Servidors de noms del domini canviats d'Arsys (dns43/dns44.servidoresdns.net) a `dns2.swpanel.com` i `dns3.swpanel.com` (l'Aleix va dir «Ho fas tu» per a la casella de responsabilitat). Només el .com; el .cat NO s'ha tocat.
+- DECISIÓ de l'Aleix (10/12/2026, 18:42): eltreballquereconnecta.cat NO es renova ni es paga; es deixa caducar (baixa programada d'Arsys per al 14/02/2027). Per tant NO hi haurà redirecció del .cat ni cal anul·lar la baixa. La versió en català viu a eltrabajoquereconecta.com/ca/. Cal avisar el projecte «Assistent de gestió i continuïtat» (el seu pendent d'anul·lar la baixa queda sense efecte) i no promocionar mai aquesta adreça .cat.
 - Pendent: esperar propagació (minuts a hores); mirar que GitHub Pages passi el «DNS check» i activar «Enforce HTTPS»; comprovar https://eltrabajoquereconecta.com i /ca/.
 - Trucs SWPanel: el «Guardar canvis» de «Modificar» no s'activa → crear nou registre i esborrar l'antic; el camp Host de l'arrel ha d'anar BUIT (no «@»); als formularis, després d'escriure, `End BackSpace <última lletra>` activa la validació; als hostnames del domini cal prémer el botó «Canviar DNS» de cada fila i escriure tot seguit.
 
