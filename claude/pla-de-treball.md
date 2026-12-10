@@ -60,6 +60,12 @@
 - Comprovat: el repositori (públic) només conté els correus esperanza.activa@elarasocial.com i lespiral@lespiral.cat; cap altra dada de persones.
 - Cal que el projecte «Protecció de dades» comprovi els textos a la web publicada (castellà i català) un cop publicada.
 
+## Elara i els articles (decisió de l'Aleix, 10/12/2026, 17:53)
+- elarasocial.com conserva les dues targetes d'article (foto, data, títol, intro) i l'enllaç apunta a aquesta web. Per cada article nou d'aquí, Elara afegirà una targeta nova. Les fotos queden a Elara (aquí no n'hi ha; si es volen, decidir font i permís).
+- Elara NOMÉS ha de canviar els enllaços quan aquesta web estigui publicada (ara el domini no resol: servidors de noms d'Arsys, falta GitHub Pages i DNS). Les pàgines pròpies dels articles a Elara: redirecció (meta refresh + canonical, GitHub Pages no fa 301) o retirar; ho decideix el projecte web d'Elara.
+- Per cada article nou publicat aquí: passar a l'Aleix una fitxa per al projecte d'Elara (títol, data, intro d'1-2 frases, URL es i ca).
+- Prompt per a Elara donat a l'Aleix el 10/12/2026 (a aplicar només després de publicar aquesta web).
+
 ## Decisions pendents de l'Aleix
 - Fonts, llicències i atribució de les pràctiques; circuit Creació de cursos → Revisor → aquí.
 - Veu dels àudios.
