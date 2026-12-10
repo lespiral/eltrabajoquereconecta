@@ -58,7 +58,12 @@
       "label": "Un proyecto relacionado con",
       "title": "Elara Social",
       "href": "https://elarasocial.com/"
-    }
+    },
+    "legal": [
+      "aviso-legal",
+      "politica-de-privacidad",
+      "politica-de-cookies"
+    ]
   },
   "ui": {
     "skip": "Saltar al contenido",

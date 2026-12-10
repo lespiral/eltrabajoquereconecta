@@ -6,5 +6,5 @@
   <h1>{{ page.h1 or page.title }}</h1>
   {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
 </div></header>
-{% for s in page.sections %}{{ section(s) }}{% endfor %}
+{% for s in page.sections %}{{ section(s, aroot) }}{% endfor %}
 {% endblock %}

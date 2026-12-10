@@ -1,0 +1,72 @@
+{
+  "title": "Política de privacidad",
+  "legal_title": "Privacidad",
+  "kicker": "Información legal",
+  "description": "Qué datos tratamos cuando visitas eltrabajoquereconecta.com o nos escribes, para qué los usamos y cuáles son tus derechos.",
+  "lead": "Aquí te explicamos qué datos tuyos tratamos cuando visitas esta web o nos escribes, para qué los usamos y qué puedes hacer con ellos.",
+  "sections": [
+    {
+      "type": "text",
+      "title": "Quién es responsable de tus datos",
+      "paragraphs": [
+        "Aleix Boronat Monfort, C/ Jaume Casanovas 177, local 2, 08820 El Prat de Llobregat (Barcelona). Correo: lespiral@lespiral.cat. El NIF figura en el aviso legal."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Cuando solo visitas la web",
+      "paragraphs": [
+        "La web está alojada en GitHub Pages (GitHub, Inc.), y el dominio se gestiona con [Per confirmar: SW Hosting o Arsys, según el estado del traslado el día de publicar]. El servidor recibe tu dirección IP y datos básicos del navegador para poder mostrarte las páginas. No los usamos para identificarte. Esta web no tiene formularios, no usa cookies ni herramientas de analítica y no guarda información en tu dispositivo. Las tipografías se sirven desde la propia web."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Cuando nos escribes",
+      "paragraphs": [
+        "Puedes escribirnos a esperanza.activa@elarasocial.com (el correo es de Google). Usamos tu nombre, tu correo y tu mensaje solo para responderte, porque nos lo pides (artículo 6.1.b del RGPD). No hace falta que nos cuentes datos de salud. Si lo haces, solo los usamos para responderte y no los copiamos en ninguna lista ni documento. Conservamos la conversación el tiempo necesario para responderte y, como máximo, un año después del último mensaje."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Enlaces a otras webs",
+      "paragraphs": [
+        "Esta web enlaza con elarasocial.com (talleres, grupo regular y acompañamiento individual) y puede enlazar con otras. Al hacer clic sales de esta web y se aplica la política de la web a la que vas."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Quién más tiene acceso",
+      "paragraphs": [
+        "Solo los servicios que usamos, en nuestro nombre: Google (correo), GitHub (alojamiento de la web) y el proveedor del dominio. No vendemos tus datos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Tus derechos",
+      "paragraphs": [
+        "Puedes pedirnos acceso a tus datos, que los corrijamos o los borremos, que limitemos su uso o te opongas a él, recibirlos en un formato que puedas llevar a otro servicio y retirar el consentimiento que nos hayas dado. Escribe a lespiral@lespiral.cat. Te responderemos en un máximo de un mes. Solo te pediremos un documento de identidad si tenemos dudas razonables de que la petición sea tuya. Si crees que no hemos tratado bien tus datos, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es)."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Edad",
+      "paragraphs": [
+        "La web se dirige a personas adultas."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Cambios en esta política",
+      "paragraphs": [
+        "Si la cambiamos, publicaremos la nueva versión en esta página con la fecha de actualización."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Última actualización",
+      "paragraphs": [
+        "[Per confirmar: día] de diciembre de 2026"
+      ]
+    }
+  ]
+}

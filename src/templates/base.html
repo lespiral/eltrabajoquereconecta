@@ -58,6 +58,7 @@
       <div class="footer__about">
         <p class="footer__name">{{ site.name }}</p>
         <p>{{ site.footer.text }}</p>
+        {% if legal %}<p class="footer__legal">{% for l in legal %}<a href="{{ aroot }}{{ l.path }}">{{ l.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
         {% if site.footer.related %}<p class="footer__rel">{{ site.footer.related.label }} <a href="{{ site.footer.related.href }}" rel="noopener">{{ site.footer.related.title }}</a></p>{% endif %}
       </div>
       <div class="footer__col">

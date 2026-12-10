@@ -12,6 +12,17 @@
       ],
       "href": "mailto:esperanza.activa@elarasocial.com",
       "button": "esperanza.activa@elarasocial.com"
+    },
+    {
+      "type": "text",
+      "title": "Tus datos",
+      "paragraphs": [
+        "Si nos escribes, usaremos tu correo y tu mensaje solo para responderte. No hace falta que cuentes datos de salud."
+      ],
+      "more": {
+        "page": "politica-de-privacidad",
+        "label": "Más información en la política de privacidad"
+      }
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "slug": "avis-legal",
+  "title": "Avís legal",
+  "legal_title": "Avís legal",
+  "kicker": "Informació legal",
+  "description": "Avís legal d'eltrabajoquereconecta.com: qui és el titular de la web, com contactar i les condicions d'ús.",
+  "lead": "Qui hi ha darrere d'aquesta web i en quines condicions s'ofereix el seu contingut.",
+  "sections": [
+    {
+      "type": "text",
+      "title": "Titular de la web",
+      "paragraphs": [
+        "Aleix Boronat Monfort",
+        "NIF: [Per confirmar: copiar de l'avís legal publicat a elarasocial.com, amb l'OK de l'Aleix]",
+        "Adreça: C/ Jaume Casanovas 177, local 2, 08820 El Prat de Llobregat (Barcelona)",
+        "Correu de contacte: esperanza.activa@elarasocial.com",
+        "Per exercir els teus drets de protecció de dades: lespiral@lespiral.cat",
+        "Web: https://eltrabajoquereconecta.com/ca/"
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Què ofereix aquesta web",
+      "paragraphs": [
+        "Informació sobre El Treball que Reconnecta: l'espiral, el mètode, una biblioteca d'articles i com posar-te en contacte. La web enllaça amb elarasocial.com, on hi ha els tallers, el grup regular i l'acompanyament individual."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Propietat intel·lectual",
+      "paragraphs": [
+        "Els textos, les imatges i els materials d'aquesta web són del titular o s'hi fan servir indicant-ne l'origen. No es poden copiar, distribuir ni modificar sense autorització, tret de citar-los amb indicació de la font."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Responsabilitat",
+      "paragraphs": [
+        "Procurem que la informació sigui correcta i estigui al dia, però pot tenir errors. Els continguts són informatius i educatius: no substitueixen l'atenció d'un professional de la salut ni una psicoteràpia."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Enllaços a altres webs",
+      "paragraphs": [
+        "Aquesta web enllaça amb altres webs (per exemple, elarasocial.com). No en controlem el contingut ni les polítiques."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Llei aplicable",
+      "paragraphs": [
+        "Aquesta web es regeix per la legislació espanyola."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Última actualització",
+      "paragraphs": [
+        "[Per confirmar: dia] de desembre de 2026"
+      ]
+    }
+  ]
+}

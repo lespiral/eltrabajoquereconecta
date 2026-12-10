@@ -221,6 +221,18 @@ def nav_for(lang):
     return nav
 
 
+def pagepaths(lang):
+    """stem → camí (amb barra final) de cada pàgina, per als enllaços entre pàgines."""
+    pages = raw[lang][1]
+    return {k: (url_path(lang, "pages", p) + "/").lstrip("/") for k, p in pages.items()}
+
+
+def legal_for(lang):
+    site, pages, items = raw[lang]
+    pp = pagepaths(lang)
+    return [{"title": pages[k].get("legal_title") or pages[k]["title"], "path": pp[k]} for k in site["footer"].get("legal", []) if k in pages]
+
+
 def jsonld_for(lang, site, kind, obj, canonical, title, description):
     org = {"@type": "Organization", "name": site["name"], "url": SITE_URL}
     person = {"@type": "Person", "name": site["author"]}
@@ -253,7 +265,7 @@ def render(lang, template, path, kind, stem, title, description, obj=None, **ctx
     ld_json = [Markup(json.dumps(x, ensure_ascii=False).replace("</", "<\\/")) for x in ld]
     full_title = f"{title} · {site['name']}" if title != site["name"] else site["name"]
     env = ENVS[lang]
-    env.globals.update(site=site, lang=lang, locale=LANGS[lang]["locale"], noindex=NOINDEX, version=str(int(time.time())), nav=nav_for(lang), library_on=has_library(lang))
+    env.globals.update(site=site, lang=lang, locale=LANGS[lang]["locale"], noindex=NOINDEX, version=str(int(time.time())), nav=nav_for(lang), legal=legal_for(lang), pp=pagepaths(lang), library_on=has_library(lang))
     out = env.get_template(template).render(root=root, aroot=aroot, canonical=canonical, alts=alts, default_alt=default, page_title=full_title,
                                             page_description=description, ld=ld_json, section_key=ctx.pop("section_key", None), kind=kind,
                                             library_href=library_path(lang) + "/", og=(SITE_URL + f"assets/img/og-{lang}.jpg") if canonical else None, **ctx)
@@ -302,7 +314,7 @@ for lang in LANGS:
 
 # 404 (castellà, a l'arrel; GitHub Pages el serveix a qualsevol adreça que no existeix)
 env = ENVS[BASE_LANG]
-env.globals.update(site=raw[BASE_LANG][0], lang=BASE_LANG, locale="es_ES", noindex=True, version=str(int(time.time())), nav=nav_for(BASE_LANG), library_on=has_library(BASE_LANG))
+env.globals.update(site=raw[BASE_LANG][0], lang=BASE_LANG, locale="es_ES", noindex=True, version=str(int(time.time())), nav=nav_for(BASE_LANG), legal=legal_for(BASE_LANG), pp=pagepaths(BASE_LANG), library_on=has_library(BASE_LANG))
 (OUT / "404.html").write_text(env.get_template("404.html").render(root=BASE, aroot=BASE, canonical=None, alts=[], default_alt=None, page_title=raw[BASE_LANG][0]["ui"]["404_title"],
                               page_description=raw[BASE_LANG][0]["ui"]["404_title"], ld=[], section_key=None, kind="404", og=None, library_href=""), encoding="utf-8")
 

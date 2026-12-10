@@ -1,0 +1,38 @@
+{
+  "slug": "politica-de-galetes",
+  "title": "Política de galetes",
+  "legal_title": "Galetes",
+  "kicker": "Informació legal",
+  "description": "Aquesta web no fa servir galetes ni desa informació al teu dispositiu. Què vol dir i quan canviaria.",
+  "lead": "Aquesta web no fa servir galetes.",
+  "sections": [
+    {
+      "type": "text",
+      "title": "Què fem (i què no)",
+      "paragraphs": [
+        "Aquesta web no fa servir galetes pròpies ni de tercers, no fa servir eines d'analítica i no desa informació al teu dispositiu. Les tipografies es serveixen des de la mateixa web, així que el teu navegador no es connecta amb Google per carregar-les. La web enllaça amb elarasocial.com, que té la seva pròpia política de galetes."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Si això canvia",
+      "paragraphs": [
+        "Si més endavant afegim vídeos, analítica o altres serveis que facin servir galetes o desin informació al teu dispositiu, ho direm aquí i et demanarem el consentiment abans d'activar-los."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Dubtes",
+      "paragraphs": [
+        "Escriu a esperanza.activa@elarasocial.com"
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Última actualització",
+      "paragraphs": [
+        "[Per confirmar: dia] de desembre de 2026"
+      ]
+    }
+  ]
+}

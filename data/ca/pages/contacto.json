@@ -13,6 +13,17 @@
       ],
       "href": "mailto:esperanza.activa@elarasocial.com",
       "button": "esperanza.activa@elarasocial.com"
+    },
+    {
+      "type": "text",
+      "title": "Les teves dades",
+      "paragraphs": [
+        "Si ens escrius, farem servir el teu correu i el teu missatge només per respondre't. No cal que expliquis dades de salut."
+      ],
+      "more": {
+        "page": "politica-de-privacidad",
+        "label": "Més informació a la política de privacitat"
+      }
     }
   ]
 }

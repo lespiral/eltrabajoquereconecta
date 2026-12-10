@@ -18,7 +18,7 @@
 - Tots els textos de les pàgines són PROPOSTA meva (castellà i català), excepte les dades de «Quién soy», que surten del que l'Aleix ha dit d'ell mateix. Cal que els revisi. «El método»: la marca [Per confirmar] s'ha resolt el 10/12/2026 (opció A de l'Aleix, text proposta meva). Verificat a 2+ fonts: Macy 1929–2025 (va morir el 19/07/2025), Despair and Empowerment Work a finals dels 70, llibres de 1983, 1998 i 2012, Esperanza activa a Ediciones La Llave. Només una font (workthatreconnects.org): Glendinning i Peavey com a co-iniciadors. No inclòs: any de l'edició castellana, Council of All Beings, nom suggerit per Fran Macy.
 - Logotip: decidit per l'Aleix el 10/12/2026 (ell confirma que el pot reutilitzar): colors d'Elara (blau #01315b i verd #557e4c) en lloc dels originals (#003d7e i #457c35). Versions noves (PNG, fons transparent) a Drive, a la carpeta «El Treball que Reconnecta» (GESTIO EMPRESES), al costat dels originals, que no s'han tocat: «Logo El Treball que Reconnecta - icona - colors Elara.png» i «... - lletres - colors Elara.png». A la capçalera hi va la icona al costat del nom en castellà o català (el logo amb lletres porta el nom en català). Favicon, apple-touch i imatge Open Graph (es i ca) fets a partir de la icona nova.
 - Build sense PREVIEW: 0 marques, OK. build.py admet *cursiva* (a més de **negreta**).
-- Falten abans de publicar: textos legals (projecte «Protecció de dades»), GitHub Pages i DNS (cal OK de l'Aleix), pàgina /ecosistema/ (Per confirmar si cal), contingut de la biblioteca.
+- Falten abans de publicar: dades dels textos legals (NIF, dia, proveïdor del domini) i revisió de l'advocada, GitHub Pages i DNS (cal OK de l'Aleix), pàgina /ecosistema/ (Per confirmar si cal), contingut de la biblioteca.
 
 ## Discrepàncies trobades (10/12/2026)
 - «01 Mapa digital»: les files d'eltrabajoquereconecta.com i eltreballquereconnecta.cat diuen «En trasllat a SWHosting» (27/11) i autorenovació desmarcada; la fila de SW Hosting (09/12) hi posa el bloqueig activat, i les instruccions del projecte diuen que ja són a SWHosting amb autorenovació activada. Per comprovar a SWPanel.
@@ -49,6 +49,16 @@
 - No s'ha traslladat la foto (aquesta web encara no té canal d'imatges d'article; Per confirmar si es vol, i amb quina font/llicència).
 - La biblioteca (/biblioteca/ i /ca/biblioteca/) ja existeix amb aquests 2 articles.
 - NO s'ha tocat el repositori d'Elara: els articles hi continuen publicats. Cal un prompt per al projecte web d'Elara (redirecció o retirada, i enllaç cap aquí; Per confirmar què prefereix l'Aleix). Fins que no es faci, hi ha contingut duplicat entre les dues webs (el canonical de cada web apunta a ella mateixa).
+
+## Textos legals (10/12/2026)
+- El projecte «Protecció de dades» va crear el document de Drive «Per al projecte Web d'El Trabajo que Reconecta: què cal canviar – 2026-12-10» (carpeta «Claude IA - Protecció de dades»): 3 textos (avís legal, privacitat, galetes «cap galeta», sense bàner), peu de pàgina i frase a Contacto. Esborrany, no és consell legal: ho ha de revisar l'advocada (Begonya Porcel Monfort).
+- Titular: Aleix Boronat Monfort a títol personal (opció A triada per l'Aleix el 10/12/2026, com Elara i Camins). Contacte visible esperanza.activa@elarasocial.com; drets: lespiral@lespiral.cat (Per confirmar que val per a aquesta web).
+- Aplicat a la branca `esquelet`: pàgines /aviso-legal/, /politica-de-privacidad/, /politica-de-cookies/ i /ca/avis-legal/, /ca/politica-de-privacitat/, /ca/politica-de-galetes/; enllaços al peu (`footer.legal` a site.json, `legal_title` a cada pàgina) i bloc «Tus datos / Les teves dades» a Contacto (camp `more` de les seccions de text per enllaçar una pàgina).
+- Les 10 marques [Per confirmar] que queden són dades que falten i bloquegen el build final (per disseny): NIF (2; es copia de l'avís legal d'elarasocial.com amb l'OK de l'Aleix, no el copio jo), dia d'actualització (6) i proveïdor del domini (2; SW Hosting o Arsys, segons l'estat del trasllat al panell de SWHosting el dia de publicar).
+- Notes del document que NO són al text publicat i que cal portar a l'advocada: si l'avís legal és obligatori; frase «no substitueixen un professional de la salut»; termini d'un any per als correus (proposta, com elarasocial.com); transferències fora de la UE; permís per citar material de Macy i Johnstone; si no hi ha jurisdicció.
+- Si s'afegeix YouTube, Thinkific, formulari, analítica, mapes o botó de WhatsApp: avisar abans el projecte «Protecció de dades» (taula del punt 4 del document).
+- Comprovat: el repositori (públic) només conté els correus esperanza.activa@elarasocial.com i lespiral@lespiral.cat; cap altra dada de persones.
+- Cal que el projecte «Protecció de dades» comprovi els textos a la web publicada (castellà i català) un cop publicada.
 
 ## Decisions pendents de l'Aleix
 - Fonts, llicències i atribució de les pràctiques; circuit Creació de cursos → Revisor → aquí.

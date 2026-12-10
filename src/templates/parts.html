@@ -1,10 +1,11 @@
 {# Seccions de les pàgines (build.py: SECTION_TYPES) #}
-{% macro section(s) %}
+{% macro section(s, aroot='') %}
 {% if s.type == "text" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap wrap--text">
   {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
   {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
   {% if s.list %}<ul class="ticks">{% for x in s.list %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+  {% if s.more %}<p><a href="{{ aroot }}{{ pp[s.more.page] }}">{{ s.more.label }}</a></p>{% endif %}
 </div></section>
 {% elif s.type == "cards" %}
 <section class="sec{% if not s.plain %} sec--tint{% endif %}" id="{{ s.id }}"><div class="wrap">

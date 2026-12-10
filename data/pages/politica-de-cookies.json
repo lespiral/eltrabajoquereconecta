@@ -1,0 +1,37 @@
+{
+  "title": "Política de cookies",
+  "legal_title": "Cookies",
+  "kicker": "Información legal",
+  "description": "Esta web no usa cookies ni guarda información en tu dispositivo. Qué significa y cuándo cambiaría.",
+  "lead": "Esta web no usa cookies.",
+  "sections": [
+    {
+      "type": "text",
+      "title": "Qué hacemos (y qué no)",
+      "paragraphs": [
+        "Esta web no usa cookies propias ni de terceros, no usa herramientas de analítica y no guarda información en tu dispositivo. Las tipografías se sirven desde la propia web, así que tu navegador no se conecta con Google para cargarlas. La web enlaza con elarasocial.com, que tiene su propia política de cookies."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Si esto cambia",
+      "paragraphs": [
+        "Si más adelante añadimos vídeos, analítica u otros servicios que usen cookies o guarden información en tu dispositivo, lo diremos aquí y te pediremos el consentimiento antes de activarlos."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Dudas",
+      "paragraphs": [
+        "Escribe a esperanza.activa@elarasocial.com"
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Última actualización",
+      "paragraphs": [
+        "[Per confirmar: día] de diciembre de 2026"
+      ]
+    }
+  ]
+}

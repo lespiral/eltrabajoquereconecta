@@ -1,0 +1,73 @@
+{
+  "slug": "politica-de-privacitat",
+  "title": "Política de privacitat",
+  "legal_title": "Privacitat",
+  "kicker": "Informació legal",
+  "description": "Quines dades tractem quan visites eltrabajoquereconecta.com o ens escrius, per a què les fem servir i quins són els teus drets.",
+  "lead": "Aquí t'expliquem quines dades teves tractem quan visites aquesta web o ens escrius, per a què les fem servir i què en pots fer.",
+  "sections": [
+    {
+      "type": "text",
+      "title": "Qui és responsable de les teves dades",
+      "paragraphs": [
+        "Aleix Boronat Monfort, C/ Jaume Casanovas 177, local 2, 08820 El Prat de Llobregat (Barcelona). Correu: lespiral@lespiral.cat. El NIF consta a l'avís legal."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Quan només visites la web",
+      "paragraphs": [
+        "La web és allotjada a GitHub Pages (GitHub, Inc.), i el domini es gestiona amb [Per confirmar: SW Hosting o Arsys, segons l'estat del trasllat el dia de publicar]. El servidor rep la teva adreça IP i dades bàsiques del navegador per poder mostrar-te les pàgines. No les fem servir per identificar-te. Aquesta web no té formularis, no fa servir galetes ni eines d'analítica i no desa informació al teu dispositiu. Les tipografies es serveixen des de la mateixa web."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Quan ens escrius",
+      "paragraphs": [
+        "Pots escriure'ns a esperanza.activa@elarasocial.com (el correu és de Google). Fem servir el teu nom, el teu correu i el teu missatge només per respondre't, perquè ens ho demanes (article 6.1.b del RGPD). No cal que ens expliquis dades de salut. Si ho fas, només les fem servir per respondre't i no les copiem en cap llista ni document. Guardem la conversa el temps necessari per respondre't i, com a màxim, un any després de l'últim missatge."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Enllaços a altres webs",
+      "paragraphs": [
+        "Aquesta web enllaça amb elarasocial.com (tallers, grup regular i acompanyament individual) i pot enllaçar amb altres webs. En fer clic surts d'aquesta web i s'aplica la política de la web a la qual vas."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Qui més hi té accés",
+      "paragraphs": [
+        "Només els serveis que fem servir, en nom nostre: Google (correu), GitHub (allotjament de la web) i el proveïdor del domini. No venem les teves dades ni les cedim a ningú. Alguns d'aquests serveis poden tractar dades fora de la Unió Europea, amb les garanties que demana el RGPD."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Els teus drets",
+      "paragraphs": [
+        "Pots demanar-nos accés a les teves dades, que les corregim o les esborrem, que en limitem l'ús o t'hi oposis, rebre-les en un format que puguis portar a un altre servei i retirar el consentiment que ens hagis donat. Escriu a lespiral@lespiral.cat. Et respondrem en un màxim d'un mes. Només et demanarem un document d'identitat si tenim dubtes raonables que la petició sigui teva. Si creus que no hem tractat bé les teves dades, pots presentar una reclamació a l'Agència Espanyola de Protecció de Dades (www.aepd.es)."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Edat",
+      "paragraphs": [
+        "La web s'adreça a persones adultes."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Canvis en aquesta política",
+      "paragraphs": [
+        "Si la canviem, publicarem la versió nova en aquesta pàgina amb la data d'actualització."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Última actualització",
+      "paragraphs": [
+        "[Per confirmar: dia] de desembre de 2026"
+      ]
+    }
+  ]
+}
