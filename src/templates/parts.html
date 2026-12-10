@@ -7,7 +7,7 @@
   {% if s.list %}<ul class="ticks">{% for x in s.list %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
 </div></section>
 {% elif s.type == "cards" %}
-<section class="sec sec--tint" id="{{ s.id }}"><div class="wrap">
+<section class="sec{% if not s.plain %} sec--tint{% endif %}" id="{{ s.id }}"><div class="wrap">
   {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
   {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
   <div class="cards">

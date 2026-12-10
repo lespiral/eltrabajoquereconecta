@@ -39,8 +39,8 @@
 4. Primer article i, si l'Aleix els té aprovats, una o dues pràctiques.
 5. SEO tècnic: FET al generador (sitemap només quan publish.index sigui true). DNS i redirecció del .cat només amb OK explícit.
 
-## Idea de l'Aleix (10/12/2026, sense decidir)
-- A la portada, en lloc de la targeta de l'escola (ja treta), potser hi aniran els tallers que s'ofereixen a elarasocial.com o propostes relacionades amb El Treball que Reconnecta, com Camins d'Esperança [Activa] (esperanzaactiva.org). Cal que ho confirmi i que digui quins; els preus, dates i descripcions s'han de prendre d'aquelles webs, sense inventar-ne.
+## Propostes a la portada (decidit per l'Aleix, 10/12/2026)
+- Secció «Propostes per viure-ho en persona» amb 3 targetes que enllacen a Elara Social (castellà i català): taller/cicle d'El Treball que Reconnecta, grup regular i acompanyament individual. Els textos són resums meus (proposta) de les pàgines d'Elara; no hi ha preus ni dates, que es consulten a elarasocial.com. Si Elara canvia aquelles pàgines, cal revisar-ho. Camins d'Esperança [Activa] no hi és (només es van triar aquestes tres).
 
 ## Decisions pendents de l'Aleix
 - Si els 2 articles del mètode d'elarasocial.com es traslladen aquí.
