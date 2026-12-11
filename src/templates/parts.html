@@ -206,19 +206,29 @@
 </div></section>
 {% elif s.type == "offers" %}
 <section class="offers" id="{{ s.id }}"><div class="offers__in">
-  {% call ttl(s.title) %}{% if s.intro %}<p class="sec__intro rs-up">{{ s.intro }}</p>{% endif %}{% endcall %}
-  <ul class="offers__grid" data-rs>
-    {% for c in s["items"] %}{% set im = images[c.image] %}
-    <li class="ocard rs-card"><article>
-      <div class="ocard__img"><img src="{{ aroot }}assets/img/fotos/{{ c.image }}-{{ im.widths[-1] }}.webp" srcset="{% for w in im.widths %}{{ aroot }}assets/img/fotos/{{ c.image }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="(max-width: 700px) 100vw, 400px" alt="" width="{{ im.widths[-1] }}" height="{{ (im.widths[-1] * im.ratio[1] / im.ratio[0])|round|int }}" loading="lazy" decoding="async"><span class="ocard__tag">{{ c.kicker }}</span></div>
-      <div class="ocard__strip" aria-hidden="true"></div>
-      <div class="ocard__body">
-        <h3>{{ c.title }}</h3>
-        {% for p in c.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
-        <p class="ocard__go"><a href="{{ c.href }}" target="_blank" rel="noopener">{{ c.link }}<svg class="ocard__ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span></a></p>
-      </div>
-    </article></li>{% endfor %}
-  </ul>
+  {% call ttl(s.title, s.label) %}{% if s.intro %}<p class="sec__intro rs-up">{{ s.intro }}</p>{% endif %}{% endcall %}
+  {% for g in s.groups %}
+  {% if not loop.first %}<hr class="offers__sep" aria-hidden="true">{% endif %}
+  <div class="ogroup" id="{{ g.id }}">
+    <div class="ogroup__head" data-rs>
+      <p class="ogroup__chip ogroup__chip--{{ g.tone }} rs-kicker">{{ g.chip }}</p>
+      <h3 class="ogroup__title rs-up">{{ g.title }}</h3>
+      <p class="ogroup__text rs-up">{{ g.text }}</p>
+    </div>
+    <ul class="offers__grid offers__grid--{{ g["items"]|length }}" data-rs>
+      {% for c in g["items"] %}{% set im = images[c.image] %}{% set big = im.widths[-1] %}
+      <li class="ocard rs-card"><article>
+        <div class="ocard__img"><img src="{{ aroot }}assets/img/fotos/{{ c.image }}-{{ big }}.webp" srcset="{% for w in im.widths %}{{ aroot }}assets/img/fotos/{{ c.image }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{% if g["items"]|length == 2 %}(max-width: 899px) 100vw, 640px{% else %}(max-width: 700px) 100vw, 400px{% endif %}" alt="" width="{{ big }}" height="{{ (big * im.ratio[1] / im.ratio[0])|round|int }}" loading="lazy" decoding="async"><span class="ocard__tag">{{ c.kicker }}</span></div>
+        <div class="ocard__strip" aria-hidden="true"></div>
+        <div class="ocard__body">
+          <h3>{{ c.title }}</h3>
+          {% for p in c.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+          <p class="ocard__go"><a href="{{ c.href }}" target="_blank" rel="noopener">{{ c.link }}<svg class="ocard__ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span></a></p>
+        </div>
+      </article></li>{% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
 </div></section>
 {% elif s.type == "mirada" %}
 <section class="mirada" id="{{ s.id }}"><div class="mirada__in">

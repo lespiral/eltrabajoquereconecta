@@ -64,41 +64,80 @@
     },
     {
       "type": "offers",
-      "title": "Propuestas para vivirlo en persona",
-      "intro": "Talleres y acompañamientos que ofrece Elara Social. Las fechas y condiciones actualizadas están en su web.",
-      "items": [
+      "id": "propuestas",
+      "label": "Propuestas de Elara Social",
+      "title": "Propuestas para vivirlo acompañado",
+      "intro": "Elara Social acompaña a personas y también a equipos, colectivos y comunidades. Las fechas y condiciones actualizadas están en su web.",
+      "groups": [
         {
-          "kicker": "Una sesión o varias",
-          "title": "Taller o ciclo en grupo",
-          "paragraphs": [
-            "Un espacio en grupo para reconectar con la vida, dar sitio a lo que duele y encontrar pequeños pasos para actuar juntas y juntos. Se ofrece como taller de una sesión o como ciclo de encuentros. No requiere experiencia previa y no es terapia."
-          ],
-          "href": "https://elarasocial.com/es/el-trabajo-que-reconecta/",
-          "link": "Ver el taller y el ciclo en Elara Social",
-          "image": "offer-taller"
+          "id": "personas",
+          "chip": "Para personas",
+          "tone": "teal",
+          "title": "Si quieres vivirlo por ti",
+          "text": "Espacios individuales y de grupo, de mentoría y acompañamiento, para volver a encontrarte y dar el siguiente paso.",
+          "items": [
+            {
+              "kicker": "Una sesión o varias",
+              "title": "Taller o ciclo en grupo",
+              "paragraphs": [
+                "Un espacio en grupo para reconectar con la vida, dar sitio a lo que duele y encontrar pequeños pasos para actuar juntas y juntos. Se ofrece como taller de una sesión o como ciclo de encuentros. No requiere experiencia previa y no es terapia."
+              ],
+              "href": "https://elarasocial.com/es/el-trabajo-que-reconecta/",
+              "link": "Ver el taller y el ciclo en Elara Social",
+              "image": "offer-taller"
+            },
+            {
+              "kicker": "En grupo · con continuidad",
+              "title": "Grupo regular",
+              "paragraphs": [
+                "Un grupo que se reúne cada mes o cada quince días para detenernos, reconectar con la vida y sostenernos entre todas y todos, cada cual a su ritmo. No requiere experiencia previa y no es terapia."
+              ],
+              "href": "https://elarasocial.com/es/grupo-regular-de-el-trabajo-que-reconecta/",
+              "link": "Ver el grupo regular en Elara Social",
+              "image": "offer-grupo"
+            },
+            {
+              "kicker": "Individual",
+              "title": "Acompañamiento individual",
+              "paragraphs": [
+                "Una mentoría vivencial, en línea o presencial, para pasar del malestar a una acción con sentido. Tú marcas el ritmo y el proceso es confidencial. No es terapia."
+              ],
+              "href": "https://elarasocial.com/es/acompanamiento-individual/",
+              "link": "Ver el acompañamiento individual en Elara Social",
+              "image": "offer-individual"
+            }
+          ]
         },
         {
-          "kicker": "En grupo · con continuidad",
-          "title": "Grupo regular",
-          "paragraphs": [
-            "Un grupo que se reúne cada mes o cada quince días para detenernos, reconectar con la vida y sostenernos entre todas y todos, cada cual a su ritmo. No requiere experiencia previa y no es terapia."
-          ],
-          "href": "https://elarasocial.com/es/grupo-regular-de-el-trabajo-que-reconecta/",
-          "link": "Ver el grupo regular en Elara Social",
-          "image": "offer-grupo"
-        },
-        {
-          "kicker": "Individual",
-          "title": "Acompañamiento individual",
-          "paragraphs": [
-            "Una mentoría vivencial, en línea o presencial, para pasar del malestar a una acción con sentido. Tú marcas el ritmo y el proceso es confidencial. No es terapia."
-          ],
-          "href": "https://elarasocial.com/es/acompanamiento-individual/",
-          "link": "Ver el acompañamiento individual en Elara Social",
-          "image": "offer-individual"
+          "id": "equipos",
+          "chip": "Para equipos, colectivos y comunidades",
+          "tone": "navy",
+          "title": "Si queréis vivirlo en vuestro espacio",
+          "text": "Acompañamiento a entidades, cooperativas y colectivos que quieren poner el cuidado y el bien común en el centro.",
+          "items": [
+            {
+              "kicker": "Taller, ciclo o intensivo · desde 2 h",
+              "title": "El Trabajo que Reconecta para equipos, colectivos y comunidades",
+              "paragraphs": [
+                "Un camino en grupo para recorrer la Espiral, adaptado a vuestro grupo. Presencial, en línea o híbrido, a convenir. Cada propuesta se ajusta a vuestra entidad."
+              ],
+              "href": "https://elarasocial.com/es/entidades/#propuestas",
+              "link": "Ver las propuestas para entidades en Elara Social",
+              "image": "offer-equipos"
+            },
+            {
+              "kicker": "Gratuito para las personas",
+              "title": "Caminos de Esperanza para las personas que atendéis",
+              "paragraphs": [
+                "Cursos en línea y caminatas que salen de vuestro espacio. Vosotros solo orientáis; cada persona lo hace a su ritmo."
+              ],
+              "href": "https://elarasocial.com/es/entidades/caminos/",
+              "link": "Ver cómo funciona en Elara Social",
+              "image": "offer-caminos"
+            }
+          ]
         }
-      ],
-      "id": "propuestas"
+      ]
     },
     {
       "type": "note",

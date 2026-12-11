@@ -64,41 +64,80 @@
     },
     {
       "type": "offers",
-      "title": "Propostes per viure-ho en persona",
-      "intro": "Tallers i acompanyaments que ofereix Elara Social. Les dates i condicions actualitzades són a la seva web.",
-      "items": [
+      "id": "propostes",
+      "label": "Propostes d'Elara Social",
+      "title": "Propostes per viure-ho acompanyat",
+      "intro": "Elara Social acompanya persones i també equips, col·lectius i comunitats. Les dates i condicions actualitzades són a la seva web.",
+      "groups": [
         {
-          "kicker": "Una sessió o diverses",
-          "title": "Taller o cicle en grup",
-          "paragraphs": [
-            "Un espai en grup per reconnectar amb la vida, fer lloc al que fa mal i trobar petits passos per actuar plegats. S'ofereix com a taller d'una sessió o com a cicle de trobades. No cal experiència prèvia i no és teràpia."
-          ],
-          "href": "https://elarasocial.com/el-treball-que-reconnecta/",
-          "link": "Veure el taller i el cicle a Elara Social",
-          "image": "offer-taller"
+          "id": "persones",
+          "chip": "Per a persones",
+          "tone": "teal",
+          "title": "Si ho vols viure per tu",
+          "text": "Espais individuals i de grup, de mentoria i acompanyament, per tornar a trobar-te i fer el pas següent.",
+          "items": [
+            {
+              "kicker": "Una sessió o diverses",
+              "title": "Taller o cicle en grup",
+              "paragraphs": [
+                "Un espai en grup per reconnectar amb la vida, fer lloc al que fa mal i trobar petits passos per actuar plegats. S'ofereix com a taller d'una sessió o com a cicle de trobades. No cal experiència prèvia i no és teràpia."
+              ],
+              "href": "https://elarasocial.com/el-treball-que-reconnecta/",
+              "link": "Veure el taller i el cicle a Elara Social",
+              "image": "offer-taller"
+            },
+            {
+              "kicker": "En grup · amb continuïtat",
+              "title": "Grup regular",
+              "paragraphs": [
+                "Un grup que es troba cada mes o cada quinze dies per aturar-nos, reconnectar amb la vida i sostenir-nos entre tots i totes, cadascú al seu ritme. No cal experiència prèvia i no és teràpia."
+              ],
+              "href": "https://elarasocial.com/grup-regular-de-el-treball-que-reconnecta/",
+              "link": "Veure el grup regular a Elara Social",
+              "image": "offer-grupo"
+            },
+            {
+              "kicker": "Individual",
+              "title": "Acompanyament individual",
+              "paragraphs": [
+                "Una mentoria vivencial, en línia o presencial, per passar del malestar a una acció amb sentit. Tu marques el ritme i el procés és confidencial. No és teràpia."
+              ],
+              "href": "https://elarasocial.com/acompanyament-individual/",
+              "link": "Veure l'acompanyament individual a Elara Social",
+              "image": "offer-individual"
+            }
+          ]
         },
         {
-          "kicker": "En grup · amb continuïtat",
-          "title": "Grup regular",
-          "paragraphs": [
-            "Un grup que es troba cada mes o cada quinze dies per aturar-nos, reconnectar amb la vida i sostenir-nos entre tots i totes, cadascú al seu ritme. No cal experiència prèvia i no és teràpia."
-          ],
-          "href": "https://elarasocial.com/grup-regular-de-el-treball-que-reconnecta/",
-          "link": "Veure el grup regular a Elara Social",
-          "image": "offer-grupo"
-        },
-        {
-          "kicker": "Individual",
-          "title": "Acompanyament individual",
-          "paragraphs": [
-            "Una mentoria vivencial, en línia o presencial, per passar del malestar a una acció amb sentit. Tu marques el ritme i el procés és confidencial. No és teràpia."
-          ],
-          "href": "https://elarasocial.com/acompanyament-individual/",
-          "link": "Veure l'acompanyament individual a Elara Social",
-          "image": "offer-individual"
+          "id": "equips",
+          "chip": "Per a equips, col·lectius i comunitats",
+          "tone": "navy",
+          "title": "Si ho voleu viure al vostre espai",
+          "text": "Acompanyament a entitats, cooperatives i col·lectius que volen posar la cura i el bé comú al centre.",
+          "items": [
+            {
+              "kicker": "Taller, cicle o intensiu · des de 2 h",
+              "title": "El Treball que Reconnecta per a equips, col·lectius i comunitats",
+              "paragraphs": [
+                "Un camí en grup per recórrer l'Espiral, adaptat al vostre grup. Presencial, en línia o híbrid, a convenir. Cada proposta s'ajusta a la vostra entitat."
+              ],
+              "href": "https://elarasocial.com/entitats/#propostes",
+              "link": "Veure les propostes per a entitats a Elara Social",
+              "image": "offer-equipos"
+            },
+            {
+              "kicker": "Gratuït per a les persones",
+              "title": "Camins d'Esperança per a les persones que ateneu",
+              "paragraphs": [
+                "Cursos en línia i caminades que surten del vostre espai. Vosaltres només orienteu; cada persona ho fa al seu ritme."
+              ],
+              "href": "https://elarasocial.com/entitats/camins/",
+              "link": "Veure com funciona a Elara Social",
+              "image": "offer-caminos"
+            }
+          ]
         }
-      ],
-      "id": "propostes"
+      ]
     },
     {
       "type": "note",

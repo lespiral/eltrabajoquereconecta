@@ -306,7 +306,7 @@ for lang in LANGS:
             errors.append(f"{p['file']}: foto desconeguda de capçalera ({ph.get('file')!r})")
         for sec in p.get("sections", []):
             if sec.get("type") == "offers":
-                for c in sec.get("items", []):
+                for c in [c for g in sec.get("groups", []) for c in g.get("items", [])] + sec.get("items", []):
                     if c.get("image") not in IMAGES:
                         errors.append(f"{p['file']}: imatge desconeguda a les propostes ({c.get('image')!r})")
     home_articles = [{"a": a, "path": url_path(lang, "articles", a) + "/"} for a in sorted(items.get("articles", {}).values(), key=lambda x: x.get("date", ""), reverse=True)]
