@@ -237,3 +237,10 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - PROPOSTA de textos (Aleix ha de revisar-los): descripcions de /esperanza-activa/ (155/148 car.) i /quien-soy/ (147/148); títol de pestanya curt dels articles «El arte de sostener el mundo» (`tab_title`).
 - No inclòs: alt dels textos decoratius de la home i Recursos; sameAs de l'Aleix (cal que confirmi quins perfils); política de bots d'IA a robots.txt (ara tot permès).
 - Per publicar: fusionar `seo-ia` a main (build final ja fet a la branca).
+
+## Còpia de seguretat i Protocol d'emergència (11/12/2026, xat de còpies) — només documents a Drive, res canviat a la web
+- Còpia feta del commit `23cc8d2` de main (docs/ idèntic a la web publicada: 93 fitxers comparats amb SHA-256 des del navegador). Regenerar amb `python3 build.py` dona el mateix; 849 enllaços interns, 0 trencats.
+- ZIP `web-eltrabajoquereconecta.com-2026-12-11.zip` (13 MB): `publicable/`, `codi/`, `repositori.bundle` (tot l'historial, 8 branques), `dns.txt`, `redireccions.csv`, `externs.txt`, `LLEGEIX-ME.txt`, `RECUPERACIO.md`, `SHA256SUMS.txt`. MD5 del ZIP: 777c99e9a9745f4e0595ff013ac664ed.
+- Drive: «Claude IA - Web d'El Trabajo que Reconecta» › «Còpies de seguretat web» (carpeta nova): Google Doc «Protocol d'emergència - eltrabajoquereconecta.com (11-12-2026)». El ZIP (13 MB) supera el límit de ~7 MB de la connexió a Drive: es va deixar a Descàrregues de l'ordinador de l'Aleix perquè l'arrossegui a la carpeta (Per confirmar que ho ha fet).
+- Truc: main el toquen altres xats mentre es fa la còpia; fixar la còpia a un commit i tornar a comparar amb la web abans d'acabar.
+- Pendents que surten del protocol: copiar la zona DNS directament del panell de SWPanel; el .cat (eltreballquereconnecta.cat) encara té l'autorenovació activada al panell (caducitat 14/02/2028) tot i que l'Aleix va decidir deixar-lo caducar (10/12): cal el seu OK per desmarcar-la; Bing Webmaster Tools; actualitzar el README (diu «repositori acabat de crear»); correu d'accés a SWPanel/GitHub i on és la contrasenya (Mapa digital).
