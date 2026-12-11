@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>El Trabajo que Reconecta</title><link>https://eltrabajoquereconecta.com/</link><description>Artículos sobre el Trabajo que Reconecta, el método de Joanna Macy para atravesar en compañía lo que nos duele del mundo.</description><language>es</language>
+    <atom:link href="https://eltrabajoquereconecta.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item><title>El arte de sostener el mundo: la Esperanza Activa y el Trabajo que Reconecta</title><link>https://eltrabajoquereconecta.com/articulos/el-arte-de-sostener-el-mundo-la-esperanza-activa-y-el-trabajo-que-reconecta/</link><guid isPermaLink="true">https://eltrabajoquereconecta.com/articulos/el-arte-de-sostener-el-mundo-la-esperanza-activa-y-el-trabajo-que-reconecta/</guid><pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate><description>Cómo responder a un mundo que nos desborda sin quemarnos: la Esperanza Activa de Joanna Macy y un recorrido por las cuatro etapas de la Espiral.</description></item>
+    <item><title>¿Por qué facilito el Trabajo que Reconecta?</title><link>https://eltrabajoquereconecta.com/articulos/por-que-facilito-el-trabajo-que-reconecta/</link><guid isPermaLink="true">https://eltrabajoquereconecta.com/articulos/por-que-facilito-el-trabajo-que-reconecta/</guid><pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate><description>Los límites de una psicología que solo adapta, y cómo el Trabajo que Reconecta me llevó a unir lo personal, lo social y lo ecológico.</description></item>
+  </channel>
+</rss>

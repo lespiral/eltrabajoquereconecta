@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>El Treball que Reconnecta</title><link>https://eltrabajoquereconecta.com/ca/</link><description>Articles sobre el Treball que Reconnecta, el mètode de Joanna Macy per travessar en companyia allò que ens fa mal del món.</description><language>ca</language>
+    <atom:link href="https://eltrabajoquereconecta.com/ca/feed.xml" rel="self" type="application/rss+xml"/>
+    <item><title>L’art de sostenir el món: L’Esperança Activa i el Treball que Reconnecta</title><link>https://eltrabajoquereconecta.com/ca/articles/lart-de-sostenir-el-mon-lesperanca-activa-i-el-treball-que-reconnecta/</link><guid isPermaLink="true">https://eltrabajoquereconecta.com/ca/articles/lart-de-sostenir-el-mon-lesperanca-activa-i-el-treball-que-reconnecta/</guid><pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate><description>Com respondre a un món que ens desborda sense cremar-nos: l’Esperança Activa de Joanna Macy i un recorregut per les quatre etapes de l’Espiral.</description></item>
+    <item><title>Per què facilito el Treball que Reconnecta?</title><link>https://eltrabajoquereconecta.com/ca/articles/per-que-facilito-el-treball-que-reconnecta/</link><guid isPermaLink="true">https://eltrabajoquereconecta.com/ca/articles/per-que-facilito-el-treball-que-reconnecta/</guid><pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate><description>Els límits d’una psicologia que només adapta, i com el Treball que Reconnecta em va portar a unir el personal, el social i l’ecològic.</description></item>
+  </channel>
+</rss>

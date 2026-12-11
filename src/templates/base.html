@@ -7,7 +7,8 @@
   <title>{{ page_title }}</title>
   <meta name="description" content="{{ page_description }}">
   {% if noindex or (page and page.noindex) %}<meta name="robots" content="noindex">{% endif %}
-  {% if canonical %}<link rel="canonical" href="{{ canonical }}">
+  {% if canonical %}<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ feed_url }}">
+  <link rel="canonical" href="{{ canonical }}">
   <meta property="og:url" content="{{ canonical }}">{% endif %}
   <meta property="og:title" content="{{ page_title }}">
   <meta property="og:description" content="{{ page_description }}">
