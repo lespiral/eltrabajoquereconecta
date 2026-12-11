@@ -25,7 +25,7 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 DATA, SRC, OUT = ROOT / "data", ROOT / "src", ROOT / "docs"
 PENDENT = re.compile(r"\[(?:PENDENT|Per confirmar)[^\]]*\]")
-SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "stages", "loop", "origin", "compare", "quote", "moves", "elara", "caminos", "resources", "resgrid"}
+SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "stages", "loop", "origin", "compare", "quote", "moves", "elara", "caminos", "resources", "resgrid", "offers"}
 COLLECTIONS = {"articles": "article", "practices": "practice"}
 errors, warnings = [], []
 
@@ -304,6 +304,11 @@ for lang in LANGS:
         ph = p.get("photo")
         if ph and ph.get("file") not in IMAGES:
             errors.append(f"{p['file']}: foto desconeguda de capçalera ({ph.get('file')!r})")
+        for sec in p.get("sections", []):
+            if sec.get("type") == "offers":
+                for c in sec.get("items", []):
+                    if c.get("image") not in IMAGES:
+                        errors.append(f"{p['file']}: imatge desconeguda a les propostes ({c.get('image')!r})")
     home_articles = [{"a": a, "path": url_path(lang, "articles", a) + "/"} for a in sorted(items.get("articles", {}).values(), key=lambda x: x.get("date", ""), reverse=True)]
     for p in pages.values():
         path = url_path(lang, "pages", p)

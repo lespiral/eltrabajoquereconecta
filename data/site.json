@@ -156,7 +156,10 @@
           "text": "Pasamos a la acción con un paso a nuestra medida. Pequeño, concreto y realista.",
           "q": "¿Qué acción pequeña, concreta y realista puedo hacer ahora?"
         }
-      ]
+      ],
+      "pause": "Pausar animación",
+      "resume": "Reanudar animación",
+      "status": "Paso {n} de 7 · {name}"
     }
   },
   "resources": {

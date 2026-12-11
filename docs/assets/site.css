@@ -89,9 +89,6 @@ blockquote footer { font-size: .9rem; font-style: normal; color: var(--muted); }
 .card { background: var(--paper); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); border-top: 4px solid var(--agua); }
 .card h3 a { color: var(--blau-900); text-decoration: none; } .card h3 a:hover { color: var(--agua-fosc); text-decoration: underline; }
 .more { font: 700 .92rem var(--font-head); }
-.steps { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; counter-reset: s; }
-.step { background: var(--paper); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); border-top: 4px solid var(--verd); }
-.step__n { display: inline-grid; place-items: center; width: 2.1em; height: 2.1em; border-radius: 50%; background: var(--blau-900); color: #fff; font: 700 .95rem var(--font-head); margin-bottom: .8em; }
 .note { border-radius: var(--radius); padding: 22px 26px; border: 1px solid var(--line); background: var(--paper); }
 .note--care { background: var(--care); border-color: var(--care-line); color: var(--care-ink); }
 .note--care .note__t { color: var(--care-ink); }
@@ -131,18 +128,7 @@ blockquote footer { font-size: .9rem; font-style: normal; color: var(--muted); }
 .sec--tight { padding: 0 0 clamp(16px, 3vw, 28px); }
 
 /* La Espiral: quatre etapes amb icona */
-.stages { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: 1fr; }
-@media (min-width: 640px) { .stages { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1040px) { .stages { grid-template-columns: repeat(4, 1fr); } }
-.stage { background: var(--paper); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); border-top: 4px solid var(--verd); display: flex; flex-direction: column; }
-.stage__top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
-.stage__n { font: 800 3.2rem/1 var(--font-head); color: var(--verd-clar); }
-.stage__icon, .compare__icon, .loop__icon { color: var(--agua); display: inline-flex; }
-.stage__icon { width: 96px; height: 96px; border-radius: 50%; background: var(--agua-100); align-items: center; justify-content: center; flex: none; }
-.stage__icon .icon { width: 52px; height: 52px; }
-.stage h3 { margin-bottom: .5em; }
-.stage p { margin: 0 0 .8em; }
-.stage__q { margin-top: auto !important; padding-top: .8em; border-top: 1px solid var(--line); font: 700 .98rem/1.5 var(--font-head); color: var(--agua-fosc); }
+.compare__icon, .loop__icon { color: var(--agua); display: inline-flex; }
 .loop { display: flex; gap: 16px; align-items: center; background: var(--agua-100); border: 1px solid var(--agua-200); border-radius: var(--radius); padding: 18px 22px; max-width: 760px; }
 .loop .icon { width: 44px; height: 44px; flex: none; }
 .loop p { margin: 0; font-weight: 700; color: var(--agua-fosc); }
@@ -172,7 +158,7 @@ blockquote footer { font-size: .9rem; font-style: normal; color: var(--muted); }
 .btn--ghost { background: transparent; color: var(--agua-fosc); box-shadow: inset 0 0 0 2px var(--agua); } .btn--ghost:hover { background: var(--agua-100); color: var(--agua-fosc); }
 
 /* Targetes: franja superior de 6 px, vora de 2 px, radi 16 (doc 89) */
-.card:not(.card--img), .step, .stage, .move, .compare__col { border: 2px solid var(--line); border-top: 6px solid var(--agua); border-radius: var(--radius); }
+.card:not(.card--img), .move, .compare__col { border: 2px solid var(--line); border-top: 6px solid var(--agua); border-radius: var(--radius); }
 .compare__col--on { border: 2px solid var(--agua); border-top: 6px solid var(--agua); }
 .compare__k { font: 700 .875rem/1.3 var(--font-head); letter-spacing: .06em; text-transform: uppercase; color: var(--agua-fosc); margin: .8em 0 0; }
 .compare__col h3 { margin-top: .2em; }
@@ -224,17 +210,17 @@ blockquote footer { font-size: .9rem; font-style: normal; color: var(--muted); }
 /* Infografia clicable: camí en S, 7 nodes-botó, camí recorregut, caminant i núvol explicatiu */
 .cam { position: relative; width: 100%; max-width: 600px; aspect-ratio: 600 / 750; margin-inline: auto; }
 .cam__svg { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; overflow: visible; }
-.cam__done { transition: stroke-dashoffset .8s ease; }
-.cam__walker { transition: transform .8s ease; }
 .cam-node { position: absolute; top: calc(var(--y) - 23px); display: flex; align-items: center; gap: 8px; padding: 0; border: 0; background: none; color: #165a63; font: inherit; cursor: pointer; z-index: 2; border-radius: 30px; }
 .cam-node--l { left: calc(var(--x) - 23px); }
 .cam-node--r { right: calc(100% - var(--x) - 23px); flex-direction: row-reverse; }
-.cam-node__c { position: relative; flex: none; width: 46px; height: 46px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 2px 8px rgba(0,0,0,.3); transition: box-shadow .2s ease; }
+.cam-node__c { position: relative; flex: none; width: 46px; height: 46px; box-sizing: border-box; border: 3px solid rgba(255,255,255,.55); border-radius: 50%; background: #e1e9f1; color: #165a63; display: grid; place-items: center; box-shadow: 0 2px 8px rgba(0,0,0,.3); transition: background-color .5s var(--d, 0s), color .5s var(--d, 0s), border-color .5s var(--d, 0s), box-shadow .3s var(--d, 0s); }
 .cam-icon { width: 24px; height: 24px; }
 .cam-node__n { position: absolute; top: -7px; right: -7px; width: 21px; height: 21px; display: grid; place-items: center; box-sizing: border-box; border-radius: 50%; background: var(--sol); color: var(--blau-900); border: 2px solid var(--blau-900); font: 800 11px/1 var(--font-head); }
-.cam-node__l { max-width: 150px; padding: 6px 10px; border-radius: 10px; background: rgba(255,255,255,.9); color: var(--blau-900); font: 700 15px/1.25 var(--font-body); text-align: left; }
+.cam-node__l { max-width: 150px; padding: 6px 10px; border-radius: 10px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.3); color: #e1e9f1; font: 700 15px/1.25 var(--font-body); text-align: left; transition: background-color .5s var(--d, 0s), color .5s var(--d, 0s), border-color .5s var(--d, 0s); }
 .cam-node--r .cam-node__l { text-align: right; }
-.cam-node[aria-pressed="true"] .cam-node__c { box-shadow: 0 0 0 9px rgba(226,198,104,.6), 0 2px 8px rgba(0,0,0,.3); }
+.cam-node.is-on .cam-node__c { background: var(--c); color: var(--ic); border-color: #fff; }
+.cam-node.is-on .cam-node__l { background: #fff; border-color: #fff; color: var(--blau-900); }
+.cam-node.is-cur .cam-node__c { box-shadow: 0 0 0 9px rgba(226,198,104,.55), 0 2px 8px rgba(0,0,0,.3); }
 .cam-node:focus-visible { outline: 3px solid var(--sol); outline-offset: 4px; }
 .cam-pop { position: absolute; inset: 0; z-index: 5; pointer-events: none; }
 .cam-pop > * { pointer-events: auto; }
@@ -260,7 +246,6 @@ blockquote footer { font-size: .9rem; font-style: normal; color: var(--muted); }
 .js .cam-list { display: none; }
 html:not(.js) .cam__hint--js, html:not(.js) .cam-node, html:not(.js) .cam-pop { display: none; }
 html:not(.js) .cam { display: none; }
-@media (prefers-reduced-motion: reduce) { .cam__done, .cam__walker, .cam-node__c { transition: none; } }
 
 /* Recursos: carrusels (portada) i graelles (pàgina Recursos) */
 .res { background: #fff; padding: clamp(44px, 6vw, 80px) clamp(20px, 5vw, 72px); }
@@ -323,3 +308,85 @@ html:not(.js) .cam { display: none; }
 .elara__btn:hover { background: var(--blau-700); color: #fff; }
 .elara__ext { flex: none; }
 .elara__card :focus-visible { outline-color: var(--agua); }
+
+/* ===== Doc 91 ===== */
+/* Serp sota els títols de secció (adaptació de la tècnica d'elarasocial.com): ona que es desplega amb un punt daurat; el títol puja en entrar. */
+.rs { margin: 0 0 clamp(14px, 2vw, 22px); }
+.rs .rs-title { margin-bottom: 0; }
+.rs .rs-kicker { margin-bottom: .8em; }
+.snake { display: block; width: 210px; height: 22px; margin-top: 14px; overflow: visible; }
+.snake path { fill: none; stroke: #557e4c; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+.snake--dark path { stroke: #b9d4ad; }
+.snake circle { fill: #e2c668; transform: translate(228px, 11px); }
+@media (prefers-reduced-motion: no-preference) {
+  .js .snake path { stroke-dasharray: 100; stroke-dashoffset: 100; transition: stroke-dashoffset 1.6s cubic-bezier(.6,0,.2,1) .45s; }
+  @supports (offset-path: path("M0 0")) {
+    .js .snake circle { transform: none; opacity: 0; offset-path: path("M4 12C16 4 30 4 42 11S66 19 80 12 104 4 118 11 142 19 156 12 180 4 194 11 216 18 228 11"); offset-rotate: 0deg; offset-distance: 0%; transition: offset-distance 1.6s cubic-bezier(.6,0,.2,1) .45s, opacity .2s .45s; }
+    .js .is-in .snake circle { opacity: 1; offset-distance: 100%; }
+  }
+  .js .is-in .snake path { stroke-dashoffset: 0; }
+  .js .rs-kicker, .js .rs-title, .js .rs-up, .js .rs-card { opacity: 0; transform: translateY(24px); transition: opacity .7s, transform .9s cubic-bezier(.2,.7,.2,1); }
+  .js .rs-title { transition-delay: .12s; }
+  .js .rs-up { transition-delay: .3s; }
+  .js .is-in .rs-kicker, .js .is-in .rs-title, .js .is-in .rs-up, .js .is-in .rs-card { opacity: 1; transform: none; }
+  .js .is-in .rs-card:nth-child(2) { transition-delay: .2s; }
+  .js .is-in .rs-card:nth-child(3) { transition-delay: .4s; }
+}
+
+/* Etapes de la Espiral: franja blava amb número i icona, títol en blanc (portada i /espiral/) */
+.scards { list-style: none; margin: clamp(22px, 3vw, 32px) 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.scard { display: flex; flex-direction: column; overflow: hidden; background: #fff; border: 1px solid #d5dde5; border-radius: 16px; transition: box-shadow .25s; }
+.scard__top { padding: 18px 22px 22px; background: linear-gradient(135deg, #01315b, #1a4a75); color: #fff; }
+.scard__row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.scard__n { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--sol); color: var(--blau-900); font: 800 19px/1 var(--font-head); }
+.scard__ic { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35); color: #fff; }
+.scard h3 { margin: 0; color: #fff; font: 700 21px/1.25 var(--font-head); }
+@media (min-width: 640px) { .scard h3 { min-height: 2.5em; } }
+.scard__body { flex: 1; display: flex; flex-direction: column; padding: 22px 22px 26px; font: 16.5px/1.6 var(--font-body); color: #1f2a33; }
+.scard__body p { margin: 0 0 .8em; }
+.scard__q { margin-top: auto !important; padding-top: .8em; border-top: 1px solid var(--line); font: 700 .98rem/1.5 var(--font-head); color: var(--agua-fosc); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .scard { transition: transform .25s, box-shadow .25s; } .scard:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,36,69,.14); } }
+@media (hover: hover) and (prefers-reduced-motion: reduce) { .scard:hover { box-shadow: 0 12px 28px rgba(0,36,69,.14); } }
+
+/* Infografia animada: bola que recorre el camí, passos que s'encenen amb el seu color */
+.cam__done { transition: stroke-dashoffset 1.7s cubic-bezier(.5,0,.3,1); }
+.cam__ball { offset-rotate: 0deg; offset-distance: 0%; transition: offset-distance 1.7s cubic-bezier(.5,0,.3,1); pointer-events: none; }
+.cam__dot { transition: fill 1.7s cubic-bezier(.5,0,.3,1); }
+.cam--reset, .cam--reset * { transition: none !important; }
+.cam--noball .cam__ball { display: none; }
+.cam--static .cam__ball { display: none; }
+.cam--static .cam-node__c, .cam--static .cam-node__l, .cam--static .cam__done { transition: none !important; }
+.cam--static .cam-node__c { box-shadow: 0 2px 8px rgba(0,0,0,.3); }
+.cam__ctl { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 16px; margin: 14px 0 0; }
+.cam__pause { min-height: 44px; padding: .4em 1.3em; border: 2px solid rgba(255,255,255,.7); border-radius: 999px; background: transparent; color: #fff; font: 700 .92rem var(--font-head); cursor: pointer; }
+.cam__pause:hover { background: rgba(255,255,255,.14); }
+.cam__pause:focus-visible { outline: 3px solid var(--sol); outline-offset: 3px; }
+.cam__status { margin: 0; font: 700 15px/1.4 var(--font-body); color: #e1e9f1; }
+.cam--static ~ .cam__ctl { display: none; }
+html:not(.js) .cam__ctl--js { display: none; }
+.cam__hint { margin-top: 8px; }
+
+/* Propostes en persona: targetes amb imatge */
+.offers { background: var(--cream); padding: clamp(44px, 6vw, 80px) clamp(20px, 5vw, 72px); }
+.offers__in { max-width: 1296px; margin-inline: auto; }
+.offers__grid { list-style: none; margin: clamp(24px, 4vw, 36px) 0 0; padding: 0; display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.ocard { display: flex; }
+.ocard article { transition: box-shadow .25s; display: flex; flex-direction: column; width: 100%; overflow: hidden; background: #fff; border: 1px solid #d5dde5; border-radius: 20px; }
+.ocard__img { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--blau-100); }
+.ocard__img img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.ocard__img::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(rgba(0,36,69,0), rgba(0,36,69,.62)); }
+.ocard__tag { position: absolute; left: 16px; bottom: 14px; z-index: 1; padding: .35em 1em; border-radius: 999px; background: var(--sol); color: var(--blau-900); font: 700 13px/1.3 var(--font-head); }
+.ocard__strip { height: 5px; background: var(--blau-800); }
+.ocard__body { flex: 1; display: flex; flex-direction: column; padding: 22px 24px 24px; font: 16.5px/1.6 var(--font-body); }
+.ocard__body h3 { margin: 0 0 .5em; font: 700 22px/1.25 var(--font-head); color: var(--blau-900); }
+.ocard__body p { margin: 0 0 1em; }
+.ocard__go { margin: auto 0 0 !important; }
+.ocard__go a { color: var(--agua-fosc); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.ocard__ext { display: inline-block; vertical-align: -2px; margin-left: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  .js .ocard.rs-card { transition: opacity .7s, transform .9s cubic-bezier(.2,.7,.2,1), box-shadow .25s; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .js .is-in .ocard.rs-card:hover { transform: translateY(-4px); transition-delay: 0s; }
+  .js .is-in .ocard.rs-card:hover article { box-shadow: 0 14px 30px rgba(0,36,69,.16); }
+}

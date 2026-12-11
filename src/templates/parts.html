@@ -1,3 +1,4 @@
+{% from "_title.html" import ttl %}
 {# Icones pròpies (traç net, 48×48). Decoratives: aria-hidden; el títol que les acompanya ja ho diu. #}
 {% macro icon(n) %}<svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
 {% if n == "sprout" %}<path d="M24 41V22"/><path d="M24 27C24 17 14 14 8 16c0 9 7 12 16 11z"/><path d="M24 22c0-9 8-13 16-12 0 9-7 13-16 12z"/><path d="M13 41h22"/>
@@ -47,11 +48,30 @@
   <p class="car__more"><a class="more" href="{{ aroot }}{{ pp.recursos }}#{{ grp.anchor }}">{{ grp.more }}</a></p>
 </div>
 {% endmacro %}
+{# Targeta d'etapa amb franja blava (doc 91, secció 4): cercle groc amb número + cercle amb icona + títol en blanc; cos blanc #}
+{% macro sicon(k) %}<svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+{% if k == 1 %}<path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/>
+{% elif k == 2 %}<path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/>
+{% elif k == 3 %}<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>
+{% else %}<path d="M5 12h14M13 6l6 6-6 6"/>
+{% endif %}</svg>{% endmacro %}
+{% macro scard(n, title, paras, quote=None) %}
+<li class="scard">
+  <div class="scard__top">
+    <div class="scard__row"><span class="scard__n" aria-hidden="true">{{ n }}</span><span class="scard__ic" aria-hidden="true">{{ sicon(n) }}</span></div>
+    <h3>{{ title }}</h3>
+  </div>
+  <div class="scard__body">
+    {% for p in paras %}<p>{{ p }}</p>{% endfor %}
+    {% if quote %}<p class="scard__q">{{ quote }}</p>{% endif %}
+  </div>
+</li>
+{% endmacro %}
 {# Seccions de les pàgines (build.py: SECTION_TYPES) #}
 {% macro section(s, aroot='', arts=[]) %}
 {% if s.type == "text" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap wrap--text">
-  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% if s.title %}{{ ttl(s.title) }}{% endif %}
   {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
   {% if s.list %}<ul class="ticks">{% for x in s.list %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
   {% if s.more %}<p><a href="{{ aroot }}{{ s.more.path or pp[s.more.page] }}">{{ s.more.label }}</a></p>{% endif %}
@@ -60,14 +80,14 @@
 <section class="sec" id="{{ s.id }}"><div class="wrap"><div class="profile">
   <figure class="profile__photo"><img src="{{ aroot }}assets/img/quien-soy/{{ s.image.file }}-600.webp" srcset="{{ aroot }}assets/img/quien-soy/{{ s.image.file }}-400.webp 400w, {{ aroot }}assets/img/quien-soy/{{ s.image.file }}-600.webp 600w" sizes="(max-width: 760px) 220px, 300px" alt="{{ s.image.alt }}" width="600" height="750" decoding="async"></figure>
   <div class="profile__text">
-    {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+    {% if s.title %}{{ ttl(s.title) }}{% endif %}
     {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
     {% if s.more %}<p><a class="more" href="{{ aroot }}{{ s.more.path or pp[s.more.page] }}">{{ s.more.label }}</a></p>{% endif %}
   </div>
 </div></div></section>
 {% elif s.type == "cards" %}
 <section class="sec{% if not s.plain %} sec--tint{% endif %}" id="{{ s.id }}"><div class="wrap">
-  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% if s.title %}{{ ttl(s.title) }}{% endif %}
   {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
   <div class="cards">
     {% for c in s["items"] %}<article class="card">
@@ -81,7 +101,7 @@
 </div></section>
 {% elif s.type == "articles" and arts %}
 <section class="sec{% if not s.plain %} sec--tint{% endif %}" id="{{ s.id }}"><div class="wrap">
-  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% if s.title %}{{ ttl(s.title) }}{% endif %}
   {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
   <div class="cards">
     {% for it in arts %}<article class="card{% if it.a.image %} card--img{% endif %}">
@@ -94,15 +114,10 @@
 </div></section>
 {% elif s.type == "stages" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">
-  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% if s.title %}{{ ttl(s.title) }}{% endif %}
   {% if s.lead %}<p class="sec__lead">{{ s.lead }}</p>{% endif %}
-  <ol class="stages">
-    {% for c in s["items"] %}<li class="stage">
-      <div class="stage__top"><span class="stage__n" aria-hidden="true">{{ loop.index }}</span><span class="stage__icon">{{ icon(c.icon) }}</span></div>
-      <h3>{{ c.title }}</h3>
-      <p>{{ c.text }}</p>
-      <p class="stage__q">{{ c.quote }}</p>
-    </li>{% endfor %}
+  <ol class="scards">
+    {% for c in s["items"] %}{{ scard(loop.index, c.title, [c.text], c.quote) }}{% endfor %}
   </ol>
 </div></section>
 {% elif s.type == "loop" %}
@@ -114,14 +129,13 @@
 <section class="sec" id="{{ s.id }}"><div class="wrap"><div class="origin">
   <figure class="origin__photo"><img src="{{ aroot }}assets/img/espiral/{{ s.image.file }}-447.webp" srcset="{{ aroot }}assets/img/espiral/{{ s.image.file }}-340.webp 340w, {{ aroot }}assets/img/espiral/{{ s.image.file }}-447.webp 447w" sizes="(max-width: 760px) 340px, 340px" alt="{{ s.image.alt }}" width="447" height="399" decoding="async">{% if s.image.caption %}<figcaption>{{ s.image.caption }}</figcaption>{% endif %}</figure>
   <div class="origin__text">
-    {% if s.label %}<p class="sec__k">{{ s.label }}</p>{% endif %}
-    <h2>{{ s.title }}</h2>
+    {{ ttl(s.title, s.label) }}
     {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
   </div>
 </div></div></section>
 {% elif s.type == "compare" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">
-  <div class="wrap--text">{% if s.label %}<p class="sec__k">{{ s.label }}</p>{% endif %}<h2>{{ s.title }}</h2>
+  <div class="wrap--text">{{ ttl(s.title, s.label) }}
   {% for p in s.paragraphs or [] %}<p class="sec__lead">{{ p }}</p>{% endfor %}</div>
   <div class="compare">
     {% for c in [s.left, s.right] %}<div class="compare__col{% if loop.last %} compare__col--on{% endif %}">
@@ -139,8 +153,7 @@
 </div></section>
 {% elif s.type == "moves" %}
 <section class="sec sec--tint" id="{{ s.id }}"><div class="wrap">
-  {% if s.label %}<p class="sec__k">{{ s.label }}</p>{% endif %}
-  <h2>{{ s.title }}</h2>
+  {{ ttl(s.title, s.label) }}
   {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
   <ol class="moves">
     {% for c in s["items"] %}<li class="move">
@@ -155,7 +168,7 @@
 {% elif s.type == "elara" %}
 <section class="elara" id="{{ s.id }}"><div class="wrap">
   <p class="elara__pill">{{ s.label }}</p>
-  <h2>{{ s.title }}</h2>
+  {{ ttl(s.title, dark=True) }}
   <p class="elara__lead">{{ s.lead }}</p>
   <ul class="elara__cards">
     {% for c in s["items"] %}<li class="elara__card"><h3>{{ c.title }}</h3><p>{{ c.text }}</p><p class="elara__go"><a class="elara__btn" href="{{ c.href }}" target="_blank" rel="noopener">{{ c.link }}<svg class="elara__ext" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span></a></p></li>{% endfor %}
@@ -165,8 +178,7 @@
 {% set band = site.bands.caminos %}
 <section class="cband" id="{{ s.id }}"><div class="cband__in">
   <div class="cband__text">
-    <p class="cband__k">{{ band.kicker }}</p>
-    <h2>{{ band.title|rich }}</h2>
+    {{ ttl(band.title|rich, band.kicker, dark=True, kcls='cband__k') }}
     <p class="cband__lead">{{ band.text|rich }}</p>
     <h3 class="cband__h">{{ band.legend_title }}</h3>
     <ul class="cband__legend">
@@ -180,7 +192,7 @@
 {% elif s.type == "resources" %}
 <section class="res" id="{{ s.id }}"><div class="res__in">
   <div class="res__head">
-    <div class="res__intro"><p class="sec__k">{{ s.label }}</p><h2>{{ s.title }}</h2><p class="res__lead">{{ s.lead }}</p></div>
+    <div class="res__intro">{{ ttl(s.title, s.label) }}<p class="res__lead">{{ s.lead }}</p></div>
     <p class="res__btn"><a class="btn" href="{{ aroot }}{{ pp.recursos }}">{{ s.button }}</a></p>
   </div>
   {{ carousel("practices", aroot) }}
@@ -188,33 +200,44 @@
 </div></section>
 {% elif s.type == "resgrid" %}
 <section class="rsec{% if s.plain %} rsec--white{% endif %}" id="{{ s.id }}"><div class="res__in">
-  <p class="sec__k">{{ s.label }}</p>
-  <h2>{{ s.title }}</h2>
+  {{ ttl(s.title, s.label) }}
   <p class="res__lead">{{ s.lead }}</p>
   <ul class="rgrid">{% for c in site.resources[s.group]["items"] %}<li>{{ rcard(c, aroot, 'h3', '(max-width: 700px) 100vw, 360px') }}</li>{% endfor %}</ul>
 </div></section>
+{% elif s.type == "offers" %}
+<section class="offers" id="{{ s.id }}"><div class="offers__in">
+  {% call ttl(s.title) %}{% if s.intro %}<p class="sec__intro rs-up">{{ s.intro }}</p>{% endif %}{% endcall %}
+  <ul class="offers__grid" data-rs>
+    {% for c in s["items"] %}{% set im = images[c.image] %}
+    <li class="ocard rs-card"><article>
+      <div class="ocard__img"><img src="{{ aroot }}assets/img/fotos/{{ c.image }}-900.webp" srcset="{% for w in im.widths %}{{ aroot }}assets/img/fotos/{{ c.image }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="(max-width: 700px) 100vw, 400px" alt="" width="900" height="{{ (900 * im.ratio[1] / im.ratio[0])|round|int }}" loading="lazy" decoding="async"><span class="ocard__tag">{{ c.kicker }}</span></div>
+      <div class="ocard__strip" aria-hidden="true"></div>
+      <div class="ocard__body">
+        <h3>{{ c.title }}</h3>
+        {% for p in c.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+        <p class="ocard__go"><a href="{{ c.href }}" target="_blank" rel="noopener">{{ c.link }}<svg class="ocard__ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span></a></p>
+      </div>
+    </article></li>{% endfor %}
+  </ul>
+</div></section>
 {% elif s.type == "steps" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">
-  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% if s.title %}{{ ttl(s.title) }}{% endif %}
   {% if s.intro %}<p class="sec__intro">{{ s.intro }}</p>{% endif %}
-  <ol class="steps">
-    {% for c in s["items"] %}<li class="step">
-      <span class="step__n" aria-hidden="true">{{ loop.index }}</span>
-      <h3>{{ c.title }}</h3>
-      {% for p in c.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
-    </li>{% endfor %}
+  <ol class="scards">
+    {% for c in s["items"] %}{{ scard(loop.index, c.title, c.paragraphs or []) }}{% endfor %}
   </ol>
 </div></section>
 {% elif s.type == "note" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap wrap--text">
   <aside class="note note--{{ s.style or 'info' }}">
-    {% if s.title %}<h2 class="note__t">{{ s.title }}</h2>{% endif %}
+    {% if s.title %}{{ ttl(s.title, hcls="note__t") }}{% endif %}
     {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
   </aside>
 </div></section>
 {% elif s.type == "cta" %}
 <section class="sec sec--cta" id="{{ s.id }}"><div class="wrap wrap--text">
-  {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}
+  {% if s.title %}{{ ttl(s.title) }}{% endif %}
   {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
   <p><a class="btn" href="{{ s.href or (aroot ~ s.path) }}">{{ s.button }}</a></p>
 </div></section>

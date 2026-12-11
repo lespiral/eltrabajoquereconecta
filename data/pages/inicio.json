@@ -15,7 +15,7 @@
       "type": "text",
       "title": "Qué es",
       "paragraphs": [
-        "El Trabajo que Reconecta es un método que desarrolló Joanna Macy, junto con otras personas, para ayudarnos a convertir la desesperanza y el agotamiento ante las crisis sociales y ecológicas en ganas y capacidad de actuar.",
+        "El Trabajo que Reconecta es un método que desarrolló Joanna Macy, junto con otras personas, ==para ayudarnos a convertir la desesperanza y el agotamiento ante las crisis sociales y ecológicas en ganas y capacidad de actuar.==",
         "No pide ser optimista a la fuerza. Parte de algo más sencillo: sentir lo que nos pasa, hacerlo con otras personas y descubrir desde ahí qué queremos hacer."
       ]
     },
@@ -63,8 +63,7 @@
       "button": "Ir a Recursos"
     },
     {
-      "type": "cards",
-      "plain": true,
+      "type": "offers",
       "title": "Propuestas para vivirlo en persona",
       "intro": "Talleres y acompañamientos que ofrece Elara Social. Las fechas y condiciones actualizadas están en su web.",
       "items": [
@@ -75,7 +74,8 @@
             "Un espacio en grupo para reconectar con la vida, dar sitio a lo que duele y encontrar pequeños pasos para actuar juntas y juntos. Se ofrece como taller de una sesión o como ciclo de encuentros. No requiere experiencia previa y no es terapia."
           ],
           "href": "https://elarasocial.com/es/el-trabajo-que-reconecta/",
-          "link": "Ver el taller y el ciclo en Elara Social"
+          "link": "Ver el taller y el ciclo en Elara Social",
+          "image": "offer-room"
         },
         {
           "kicker": "En grupo · con continuidad",
@@ -84,7 +84,8 @@
             "Un grupo que se reúne cada mes o cada quince días para detenernos, reconectar con la vida y sostenernos entre todas y todos, cada cual a su ritmo. No requiere experiencia previa y no es terapia."
           ],
           "href": "https://elarasocial.com/es/grupo-regular-de-el-trabajo-que-reconecta/",
-          "link": "Ver el grupo regular en Elara Social"
+          "link": "Ver el grupo regular en Elara Social",
+          "image": "offer-coffee"
         },
         {
           "kicker": "Individual",
@@ -93,9 +94,11 @@
             "Una mentoría vivencial, en línea o presencial, para pasar del malestar a una acción con sentido. Tú marcas el ritmo y el proceso es confidencial. No es terapia."
           ],
           "href": "https://elarasocial.com/es/acompanamiento-individual/",
-          "link": "Ver el acompañamiento individual en Elara Social"
+          "link": "Ver el acompañamiento individual en Elara Social",
+          "image": "offer-talk"
         }
-      ]
+      ],
+      "id": "propuestas"
     },
     {
       "type": "note",
@@ -124,23 +127,5 @@
     "file": "park-path",
     "pos": "center 40%",
     "alt": "Una persona sola, de espaldas, en un camino de un parque con niebla"
-  },
-  "pills": [
-    {
-      "n": 1,
-      "text": "Gratitud"
-    },
-    {
-      "n": 2,
-      "text": "Honrar el dolor"
-    },
-    {
-      "n": 3,
-      "text": "Ojos nuevos"
-    },
-    {
-      "n": 4,
-      "text": "Seguir adelante"
-    }
-  ]
+  }
 }

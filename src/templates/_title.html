@@ -1,0 +1,11 @@
+{# Component únic de títol de secció (doc 91, secció 3): etiqueta opcional + h2 que «puja» + serp (ona que es desplega amb un punt daurat).
+   Ús: {{ ttl(text, kicker, dark=False, kcls='sec__k', hcls='', cls='') }}  o  {% call ttl(...) %}contingut que puja amb el títol{% endcall %}
+   El JS de site.js afegeix .is-in a .rs[data-rs] quan entra a la pantalla; sense JS o amb «reduir moviment» tot es veu ja. #}
+{% macro ttl(text, kicker=None, dark=False, kcls='sec__k', hcls='', cls='') %}
+<div class="rs{% if cls %} {{ cls }}{% endif %}" data-rs>
+  {% if kicker %}<p class="{{ kcls }} rs-kicker">{{ kicker }}</p>{% endif %}
+  <h2 class="rs-title{% if hcls %} {{ hcls }}{% endif %}">{{ text }}</h2>
+  <svg class="snake{% if dark %} snake--dark{% endif %}" viewBox="0 0 240 24" aria-hidden="true" focusable="false"><path d="M4 12C16 4 30 4 42 11S66 19 80 12 104 4 118 11 142 19 156 12 180 4 194 11 216 18 228 11" pathLength="100"/><circle r="5.5"/></svg>
+  {% if caller %}{{ caller() }}{% endif %}
+</div>
+{% endmacro %}

@@ -1,4 +1,4 @@
-{# Infografia clicable de la banda de Caminos (doc 90, secció 3). Generada per la plantilla a partir de site.bands.caminos: ES i CA comparteixen estructura. Necessita `band`. #}
+{# Infografia animada i clicable de la banda de Caminos (doc 91, secció 5; substitueix la del doc 90). Generada per la plantilla a partir de site.bands.caminos: ES i CA comparteixen estructura. Necessita `band`. #}
 {% macro camicon(n) %}<svg class="cam-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 {% if n == 1 %}<path d="M12 21s-7.5-4.6-9.5-9.2C1.3 8.5 3.2 5 6.6 5c2 0 3.6 1.1 5.4 3.2C13.8 6.1 15.4 5 17.4 5c3.4 0 5.3 3.5 4.1 6.8C19.5 16.4 12 21 12 21z"/>
 {% elif n == 2 %}<circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/>
@@ -13,17 +13,21 @@
 {% for k in range(1, 7) %}{% set px = 120 if (k - 1) % 2 == 0 else 480 %}{% set x = 120 if k % 2 == 0 else 480 %}{% set py = 60 + 105 * (k - 1) %}{% set y = 60 + 105 * k %}
 {% set ns.d = ns.d ~ " C " ~ px ~ " " ~ (py + 57.75) ~ " " ~ x ~ " " ~ (y - 57.75) ~ " " ~ x ~ " " ~ y %}
 {% endfor %}
+{% set cols = ["#1d6f7a", "#30746b", "#42795b", "#557e4c", "#849655", "#b3ae5f", "#e2c668"] %}
 <div class="cam" data-cam role="group" aria-label="{{ band.alt }}">
   <svg class="cam__svg" viewBox="0 0 600 750" aria-hidden="true" focusable="false">
-    <defs><radialGradient id="cam-glow"><stop offset="0" stop-color="#f1e3b0" stop-opacity=".9"/><stop offset="1" stop-color="#f1e3b0" stop-opacity="0"/></radialGradient></defs>
-    <path d="{{ ns.d }}" fill="none" stroke="#b9d4ad" stroke-opacity=".5" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 10"/>
-    <path class="cam__done" d="{{ ns.d }}" pathLength="1" fill="none" stroke="#e2c668" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 2" stroke-dashoffset="1"/>
-    <g class="cam__walker" style="transform: translate(120px, 60px)"><circle r="40" fill="url(#cam-glow)"/><circle r="13" fill="#e2c668" opacity=".35"/><circle r="7" fill="#e2c668" stroke="#fff" stroke-width="3"/></g>
+    <defs>
+      <radialGradient id="cam-glow"><stop offset="0" stop-color="#f1e3b0" stop-opacity=".9"/><stop offset="1" stop-color="#f1e3b0" stop-opacity="0"/></radialGradient>
+      <linearGradient id="cam-grad" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="690">{% for c in cols %}<stop offset="{{ (loop.index0 / 6)|round(4) }}" stop-color="{{ c }}"/>{% endfor %}</linearGradient>
+    </defs>
+    <path d="{{ ns.d }}" fill="none" stroke="#b9d4ad" stroke-opacity=".55" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 11"/>
+    <path class="cam__done" d="{{ ns.d }}" pathLength="1000" fill="none" stroke="url(#cam-grad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="1000" stroke-dashoffset="1000"/>
+    <g class="cam__ball" style="offset-path: path('{{ ns.d }}')"><circle r="36" fill="url(#cam-glow)"/><circle class="cam__dot" r="7" fill="#1d6f7a" stroke="#fff" stroke-width="3"/></g>
   </svg>
   {% for st in band.steps %}
   {% set k = loop.index0 %}{% set left = (k % 2 == 0) %}
   {% set xp = ((120 if left else 480) / 6)|round(2) %}{% set yp = ((60 + 105 * k) / 7.5)|round(2) %}
-  <button type="button" class="cam-node cam-node--{{ 'l' if left else 'r' }}" style="--x: {{ xp }}%; --y: {{ yp }}%" data-i="{{ k }}" aria-pressed="false" aria-controls="cam-pop-{{ k }}" aria-label="{{ band.aria_step.replace('{n}', (k + 1)|string) }}: {{ st.name }}. {{ st.q }}"><span class="cam-node__c">{{ camicon(k + 1) }}<span class="cam-node__n" aria-hidden="true">{{ k + 1 }}</span></span><span class="cam-node__l" aria-hidden="true">{{ st.name }}</span></button>
+  <button type="button" class="cam-node cam-node--{{ 'l' if left else 'r' }}{% if k == 0 %} is-on is-cur{% endif %}" style="--x: {{ xp }}%; --y: {{ yp }}%; --c: {{ cols[k] }}; --ic: {{ '#fff' if k < 4 else '#002445' }}" data-i="{{ k }}" data-c="{{ cols[k] }}" aria-pressed="false" aria-controls="cam-pop-{{ k }}" aria-label="{{ band.aria_step.replace('{n}', (k + 1)|string) }}: {{ st.name }}. {{ st.q }}"><span class="cam-node__c">{{ camicon(k + 1) }}<span class="cam-node__n" aria-hidden="true">{{ k + 1 }}</span></span><span class="cam-node__l" aria-hidden="true">{{ st.name }}</span></button>
   <div class="cam-pop cam-pop--{{ 'below' if yp < 55 else 'above' }}" id="cam-pop-{{ k }}" style="--x: {{ xp }}%; --y: {{ yp }}%" hidden>
     <span class="cam-pop__tail" aria-hidden="true"></span>
     <div class="cam-cloud" role="dialog" aria-label="{{ st.name }}">
@@ -40,5 +44,9 @@
   </div>
   {% endfor %}
 </div>
+<div class="cam__ctl cam__ctl--js">
+  <button type="button" class="cam__pause" aria-pressed="false" data-pause="{{ band.pause }}" data-resume="{{ band.resume }}">{{ band.pause }}</button>
+  <p class="cam__status" role="status" aria-live="off" data-fmt="{{ band.status }}">{{ band.status.replace('{n}', '1').replace('{name}', band.steps[0].name) }}</p>
+</div>
 <p class="cam__hint cam__hint--js">{{ band.hint }}</p>
-<ol class="cam-list">{% for st in band.steps %}<li><strong>{{ st.name }}.</strong> {{ st.q }}</li>{% endfor %}</ol>
+<ol class="cam-list">{% for st in band.steps %}<li><strong>{{ st.name }}.</strong> {{ st.text }} <em>{{ st.q }}</em></li>{% endfor %}</ol>

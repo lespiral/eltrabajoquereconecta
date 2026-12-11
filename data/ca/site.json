@@ -143,7 +143,10 @@
           "text": "Passem a l'acció amb un pas a la nostra mida. Petit, concret i realista.",
           "q": "Quina acció petita, concreta i realista puc fer ara?"
         }
-      ]
+      ],
+      "pause": "Pausa l'animació",
+      "resume": "Reprèn l'animació",
+      "status": "Pas {n} de 7 · {name}"
     }
   },
   "resources": {
