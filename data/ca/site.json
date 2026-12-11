@@ -12,7 +12,7 @@
       "page": "esperanza-activa"
     },
     {
-      "library": true
+      "page": "recursos"
     },
     {
       "page": "quien-soy"
@@ -22,9 +22,8 @@
     }
   ],
   "library": {
-    "slug": "biblioteca",
-    "title": "Biblioteca",
-    "description": "Articles del Treball que Reconnecta. Les pràctiques guiades estan en preparació."
+    "slug": "recursos",
+    "title": "Recursos"
   },
   "collections": {
     "articles": {
@@ -68,23 +67,14 @@
     "next_step": "Pas següent",
     "404_title": "Pàgina no trobada",
     "404_text": "Aquesta adreça no existeix o ha canviat. Pots tornar a l'inici i seguir des d'allà.",
-    "404_back": "Torna a l'inici"
+    "404_back": "Torna a l'inici",
+    "new_tab": "(s'obre en una altra pestanya)"
   },
   "bands": {
     "caminos": {
       "kicker": "Camins d'Esperança [Activa]",
       "title": "Set passos per caminar l'Espiral, ==gratis==",
-      "text": "Camins d'Esperança [Activa] adapta l'Espiral en ==set passos senzills==, amb ==pràctiques guiades== que es fan caminant. Pots fer-ho en 7 dies o ==al teu ritme==, i ==no cal experiència prèvia==.",
-      "alt": "Una espiral de set passos que es va recorrent: el que estimo, el que em sosté, el que em preocupa, el que m'inspira, l'esperança, el meu paper i el següent pas possible",
-      "steps": [
-        "El que estimo",
-        "El que em|sosté",
-        "El que em|preocupa",
-        "El que|m'inspira",
-        "L'esperança",
-        "El meu paper",
-        "El següent|pas possible"
-      ],
+      "text": "Camins d'Esperança [Activa] adapta l'Espiral en ==set passos senzills==, amb ==pràctiques guiades== que es fan caminant. Pots fer-ho en 7 dies o ==al teu ritme==.",
       "legend_title": "Cada pas, tres moments",
       "legend": [
         {
@@ -103,7 +93,128 @@
       "button": {
         "label": "Conèixer Camins d'Esperança",
         "href": "https://xn--esperanaactiva-mjb.cat"
-      }
+      },
+      "alt": "Infografia interactiva de set passos per caminar l'Espiral. Toca un pas per veure'n la pregunta.",
+      "hint": "Toca un pas per veure'n la pregunta.",
+      "pills": [
+        "Gratis",
+        "7 dies o al teu ritme",
+        "No cal experiència prèvia"
+      ],
+      "step_word": "Pas",
+      "of_word": "de",
+      "aria_step": "Pas {n} de 7",
+      "prev": "Anterior",
+      "next": "Següent",
+      "close": "Tanca",
+      "steps": [
+        {
+          "name": "El que estimo",
+          "text": "Comencem per l'agraïment: el que estimem és el terra ferm des d'on es pot mirar allò difícil.",
+          "q": "Què té valor per a mi? Què vull cuidar?"
+        },
+        {
+          "name": "El que em sosté",
+          "text": "Abans de mirar el que fa mal, reconeixem en què i en qui ens recolzem.",
+          "q": "Quines persones, llocs o recursos m'ajuden?"
+        },
+        {
+          "name": "El que em preocupa",
+          "text": "Fem lloc al dolor, la por i la ràbia. Si el món fa mal, no és debilitat: és estar viu i connectat.",
+          "q": "Què em pesa? Què necessita ser escoltat?"
+        },
+        {
+          "name": "El que m'inspira",
+          "text": "Canviem la mirada: ens acostem a persones, idees i exemples que mostren que es pot fer d'una altra manera.",
+          "q": "Qui o què em recorda que altres camins són possibles?"
+        },
+        {
+          "name": "L'esperança",
+          "text": "No és optimisme: és triar una direcció que importa i posar-se en marxa cap a ella.",
+          "q": "Quina direcció m'agradaria ajudar a fer possible?"
+        },
+        {
+          "name": "El meu paper",
+          "text": "No es tracta de fer-ho tot, sinó de trobar la nostra part en el canvi, amb altres persones.",
+          "q": "Quin lloc puc ocupar jo dins d'aquesta història?"
+        },
+        {
+          "name": "El següent pas possible",
+          "text": "Passem a l'acció amb un pas a la nostra mida. Petit, concret i realista.",
+          "q": "Quina acció petita, concreta i realista puc fer ara?"
+        }
+      ]
+    }
+  },
+  "resources": {
+    "soon": "Properament",
+    "prev": "Anterior",
+    "next": "Següent",
+    "read": "Llegeix l'article",
+    "practices": {
+      "title": "Pràctiques guiades",
+      "anchor": "practiques",
+      "more": "Veure totes les pràctiques",
+      "items": [
+        {
+          "label": "Etapa 1 · L'Espiral",
+          "title": "Partir de l'agraïment",
+          "text": "Comencem per allò que estimem i agraïm. És el refugi des d'on es pot mirar allò difícil.",
+          "image": "farm-track"
+        },
+        {
+          "label": "Etapa 2 · L'Espiral",
+          "title": "Honorar el nostre dolor pel món",
+          "text": "Fem lloc a la tristesa, la ràbia i la por. Compartit i acompanyat, el dolor deixa d'aïllar-nos.",
+          "image": "river-bench"
+        },
+        {
+          "label": "Etapa 3 · L'Espiral",
+          "title": "Veure amb ulls nous",
+          "text": "Canviem la mirada: ens sabem part d'una xarxa de vida més àmplia.",
+          "image": "women-walking"
+        }
+      ]
+    },
+    "articles": {
+      "title": "Articles",
+      "anchor": "articles",
+      "more": "Veure tots els articles",
+      "items": [
+        {
+          "article": "el-arte-de-sostener-el-mundo",
+          "label": "Article",
+          "text": "Com respondre a un món que ens desborda sense cremar-nos, amb un recorregut per les quatre etapes de l'Espiral.",
+          "image": "article-sostenir"
+        },
+        {
+          "article": "por-que-facilito",
+          "label": "Article",
+          "text": "Els límits d'una psicologia que només adapta, i com el Treball que Reconnecta em va portar a unir el personal, el social i l'ecològic.",
+          "image": "article-facilito"
+        },
+        {
+          "soon": true,
+          "label": "Article",
+          "title": "Article en preparació",
+          "text": "Aviat trobaràs aquí un text nou.",
+          "image": "cafe-terrace"
+        },
+        {
+          "soon": true,
+          "label": "Article",
+          "title": "Article en preparació",
+          "text": "Aviat trobaràs aquí un text nou.",
+          "image": "bus-stop"
+        },
+        {
+          "soon": true,
+          "label": "Article",
+          "title": "Article en preparació",
+          "text": "Aviat trobaràs aquí un text nou.",
+          "image": "park-path"
+        }
+      ]
     }
   }
 }

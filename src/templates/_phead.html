@@ -1,0 +1,15 @@
+{# Capçalera amb foto (doc 90): foto a tota la secció, capa blava, contingut i ona al peu. Necessita `page` (photo, kicker, h1, lead, cta/cta2, pills o anchors). #}
+{% set ph = page.photo %}
+{% set im = images[ph.file] %}
+<header class="phead">
+  <img class="phead__img" src="{{ aroot }}assets/img/fotos/{{ ph.file }}-960.webp" srcset="{% for w in im.widths %}{{ aroot }}assets/img/fotos/{{ ph.file }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="100vw" alt="{{ ph.alt }}" width="960" height="{{ (960 * im.ratio[1] / im.ratio[0])|round|int }}" style="object-position: {{ ph.pos }}" fetchpriority="high" decoding="async">
+  <div class="wrap phead__in">
+    {% if page.kicker %}<p class="phead__k">{{ page.kicker }}</p>{% endif %}
+    <h1>{{ page.h1 or page.title or site.name }}</h1>
+    {% if page.lead %}<p class="phead__lead">{{ page.lead }}</p>{% endif %}
+    {% if page.cta %}<p class="phead__cta"><a class="btn btn--light" href="{{ aroot }}{{ page.cta.path }}">{{ page.cta.label }}</a>{% if page.cta2 %} <a class="btn btn--outline-light" href="{{ aroot }}{{ page.cta2.path }}">{{ page.cta2.label }}</a>{% endif %}</p>{% endif %}
+    {% if page.pills %}<ol class="phead__pills">{% for x in page.pills %}<li><span class="phead__n" aria-hidden="true">{{ x.n }}</span>{{ x.text }}</li>{% endfor %}</ol>{% endif %}
+    {% if page.anchors %}<ul class="phead__pills phead__pills--a">{% for x in page.anchors %}<li><a href="#{{ x.anchor }}">{{ x.label }}</a></li>{% endfor %}</ul>{% endif %}
+  </div>
+  <svg class="phead__wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 26C180 58 360 6 600 22s420 40 600 6c90-17 180-12 240-4V60H0z" fill="#f6f7f4"/></svg>
+</header>

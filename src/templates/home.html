@@ -1,24 +1,6 @@
 {% extends "base.html" %}
 {% from "parts.html" import section %}
 {% block content %}
-<header class="hero"><div class="wrap hero__in">
-  <div class="hero__text">
-    {% if page.kicker %}<p class="kicker kicker--light">{{ page.kicker }}</p>{% endif %}
-    <h1>{{ page.h1 or site.name }}</h1>
-    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
-    {% if page.cta %}<p class="hero__cta"><a class="btn btn--light" href="{{ aroot }}{{ page.cta.path }}">{{ page.cta.label }}</a>{% if page.cta2 %} <a class="btn btn--outline-light" href="{{ aroot }}{{ page.cta2.path }}">{{ page.cta2.label }}</a>{% endif %}</p>{% endif %}
-  </div>
-  {% set info = page.infographic %}
-  {% set stp = (page.sections | selectattr("type", "equalto", "steps") | list | first) %}
-  <figure class="hero__fig">
-    {% include "_infografia.html" %}
-    <figcaption>
-      <ol class="ig-legend">
-        {% for c in stp["items"] %}<li><span class="ig-legend__n" aria-hidden="true">{{ loop.index }}</span><span>{{ c.title }}</span></li>{% endfor %}
-      </ol>
-      <p class="ig-return"><span aria-hidden="true">&#8599;</span> {{ info.back }}</p>
-    </figcaption>
-  </figure>
-</div></header>
+{% include "_phead.html" %}
 {% for s in page.sections %}{{ section(s, aroot, home_articles) }}{% endfor %}
 {% endblock %}

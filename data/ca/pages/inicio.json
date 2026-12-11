@@ -55,35 +55,12 @@
       "id": "camins"
     },
     {
-      "type": "cards",
-      "title": "Què hi trobaràs",
-      "items": [
-        {
-          "title": "Pràctiques guiades",
-          "paragraphs": [
-            "Exercicis per fer sol o en grup, cadascun amb la seva font, la seva durada i la seva etapa de l'Espiral."
-          ],
-          "kicker": "En preparació"
-        },
-        {
-          "title": "Articles",
-          "paragraphs": [
-            "Reflexions i explicacions del mètode, escrites amb paraules pròpies i amb les fonts a la vista."
-          ],
-          "path": "ca/biblioteca/",
-          "link": "Llegeix els articles"
-        }
-      ],
-      "plain": true
-    },
-    {
-      "type": "articles",
-      "title": "Per llegir",
-      "intro": "Dos textos per entrar al mètode amb calma.",
-      "more": {
-        "path": "ca/biblioteca/",
-        "label": "Veure tots els articles"
-      }
+      "type": "resources",
+      "id": "recursos",
+      "label": "Recursos",
+      "title": "Per practicar i per ==llegir==",
+      "lead": "Pràctiques guiades per fer sol o en grup, i articles per entrar al mètode amb calma.",
+      "button": "Anar a Recursos"
     },
     {
       "type": "cards",
@@ -143,8 +120,27 @@
     "label": "Què és l'Esperança Activa",
     "path": "ca/esperanca-activa/"
   },
-  "infographic": {
-    "alt": "Un fil embullat es desembulla i entra en una espiral de quatre passos. Del centre surt una fletxa que torna a l'acció. Els quatre passos són llistats a sota.",
-    "back": "Tornar a l'acció"
-  }
+  "photo": {
+    "file": "park-path",
+    "pos": "center 40%",
+    "alt": "Una persona sola, d'esquena, en un camí d'un parc amb boira"
+  },
+  "pills": [
+    {
+      "n": 1,
+      "text": "Agraïment"
+    },
+    {
+      "n": 2,
+      "text": "Honorar el dolor"
+    },
+    {
+      "n": 3,
+      "text": "Ulls nous"
+    },
+    {
+      "n": 4,
+      "text": "Seguir endavant"
+    }
+  ]
 }

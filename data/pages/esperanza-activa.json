@@ -1,12 +1,11 @@
 {
   "title": "Esperanza Activa",
   "nav_title": "Esperanza Activa",
-  "head": "blue",
   "redirect_from": [
     "metodo"
   ],
   "kicker": "Esperanza Activa",
-  "description": "Qué es la Esperanza Activa: una práctica para mirar de frente lo que nos preocupa y elegir un paso. Tres movimientos y tres niveles: persona, grupo y comunidad.",
+  "description": "Qué es la Esperanza Activa: una práctica para mirar de frente lo que nos preocupa y elegir un paso. Los tres pasos de la Esperanza Activa y propuestas de Elara Social para vivirlo acompañado.",
   "h1": "Mirar de frente lo que nos preocupa y elegir un paso",
   "lead": "La Esperanza Activa no es optimismo ni un estado de ánimo: es una práctica que se construye con pasos reales.",
   "sections": [
@@ -71,24 +70,18 @@
       "id": "elara-social",
       "label": "Propuestas de Elara Social",
       "title": "Si quieres vivirlo acompañado: espacios con Elara Social",
-      "lead": "Elara Social acompaña a personas, equipos y comunidades con la Espiral. Son ==propuestas de acompañamiento y espacios de grupo== para dar el siguiente paso desde lo que es importante para ti.",
+      "lead": "Elara Social acompaña a personas y a entidades con la Espiral. Son ==propuestas de acompañamiento y espacios de grupo== para dar el siguiente paso desde lo que es importante para ti.",
       "items": [
         {
-          "title": "Para personas y grupos",
+          "title": "Para personas",
           "text": "Espacios individuales y de grupo, de mentoría y acompañamiento, para volver a encontrarte y dar el siguiente paso.",
-          "link": "Ver propuestas para personas",
+          "link": "Cómo te acompañamos",
           "href": "https://elarasocial.com/es/personas/"
         },
         {
-          "title": "Para equipos y organizaciones",
-          "text": "Acompañamiento a colectivos que quieren cuidar la salud relacional sin renunciar a su misión.",
-          "link": "Ver propuestas para equipos",
-          "href": "https://elarasocial.com/es/entidades/"
-        },
-        {
-          "title": "Para la comunidad",
-          "text": "Espacios de encuentro donde compartir recursos, conocimientos y apoyo mutuo ante los retos sociales y ecológicos.",
-          "link": "Ver propuestas para la comunidad",
+          "title": "Para entidades y comunidades",
+          "text": "Acompañamiento a entidades, cooperativas y colectivos que quieren poner el cuidado y el bien común en el centro.",
+          "link": "Qué podemos hacer en vuestro espacio",
           "href": "https://elarasocial.com/es/entidades/"
         }
       ]
@@ -101,5 +94,10 @@
         "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja de hacer cualquier práctica que te desborde. No sustituye a la psicoterapia ni al acompañamiento profesional."
       ]
     }
-  ]
+  ],
+  "photo": {
+    "file": "women-walking",
+    "pos": "center 40%",
+    "alt": "Un grupo de mujeres caminando juntas por una plaza"
+  }
 }

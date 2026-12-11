@@ -2,12 +2,11 @@
   "slug": "esperanca-activa",
   "title": "Esperança Activa",
   "nav_title": "Esperança Activa",
-  "head": "blue",
   "redirect_from": [
     "metode"
   ],
   "kicker": "Esperança Activa",
-  "description": "Què és l'Esperança Activa: una pràctica per mirar de front el que ens preocupa i triar un pas. Tres moviments i tres nivells: persona, grup i comunitat.",
+  "description": "Què és l'Esperança Activa: una pràctica per mirar de front el que ens preocupa i triar un pas. Els tres passos de l'Esperança Activa i propostes d'Elara Social per viure-ho acompanyat.",
   "h1": "Mirar de front el que ens preocupa i triar un pas",
   "lead": "L'Esperança Activa no és optimisme ni un estat d'ànim: és una pràctica que es construeix amb passos reals.",
   "sections": [
@@ -72,24 +71,18 @@
       "id": "elara-social",
       "label": "Propostes d'Elara Social",
       "title": "Si vols viure-ho acompanyat: espais amb Elara Social",
-      "lead": "Elara Social acompanya persones, equips i comunitats amb l'Espiral. Són ==propostes d'acompanyament i espais de grup== per fer el següent pas des d'allò que és important per a tu.",
+      "lead": "Elara Social acompanya persones i entitats amb l'Espiral. Són ==propostes d'acompanyament i espais de grup== per fer el pas següent des d'allò que és important per a tu.",
       "items": [
         {
-          "title": "Per a persones i grups",
-          "text": "Espais individuals i de grup, de mentoria i acompanyament, per tornar a trobar-te i fer el següent pas.",
-          "link": "Veure propostes per a persones",
+          "title": "Per a persones",
+          "text": "Espais individuals i de grup, de mentoria i acompanyament, per tornar a trobar-te i fer el pas següent.",
+          "link": "Com t'acompanyem",
           "href": "https://elarasocial.com/persones/"
         },
         {
-          "title": "Per a equips i organitzacions",
-          "text": "Acompanyament a col·lectius que volen cuidar la salut relacional sense renunciar a la seva missió.",
-          "link": "Veure propostes per a equips",
-          "href": "https://elarasocial.com/entitats/"
-        },
-        {
-          "title": "Per a la comunitat",
-          "text": "Espais de trobada on compartir recursos, coneixements i suport mutu davant dels reptes socials i ecològics.",
-          "link": "Veure propostes per a la comunitat",
+          "title": "Per a entitats i comunitats",
+          "text": "Acompanyament a entitats, cooperatives i col·lectius que volen posar la cura i el bé comú al centre.",
+          "link": "Què podem fer al vostre espai",
           "href": "https://elarasocial.com/entitats/"
         }
       ]
@@ -102,5 +95,10 @@
         "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional."
       ]
     }
-  ]
+  ],
+  "photo": {
+    "file": "women-walking",
+    "pos": "center 40%",
+    "alt": "Un grup de dones caminant juntes per una plaça"
+  }
 }

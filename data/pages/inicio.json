@@ -55,35 +55,12 @@
       "id": "caminos"
     },
     {
-      "type": "cards",
-      "title": "Qué vas a encontrar aquí",
-      "items": [
-        {
-          "title": "Prácticas guiadas",
-          "paragraphs": [
-            "Ejercicios para hacer a solas o en grupo, cada uno con su fuente, su duración y su etapa de la Espiral."
-          ],
-          "kicker": "En preparación"
-        },
-        {
-          "title": "Artículos",
-          "paragraphs": [
-            "Reflexiones y explicaciones del método, escritas con palabras propias y con las fuentes a la vista."
-          ],
-          "path": "biblioteca/",
-          "link": "Leer los artículos"
-        }
-      ],
-      "plain": true
-    },
-    {
-      "type": "articles",
-      "title": "Para leer",
-      "intro": "Dos textos para entrar en el método con calma.",
-      "more": {
-        "path": "biblioteca/",
-        "label": "Ver todos los artículos"
-      }
+      "type": "resources",
+      "id": "recursos",
+      "label": "Recursos",
+      "title": "Para practicar y para ==leer==",
+      "lead": "Prácticas guiadas para hacer a solas o en grupo, y artículos para entrar en el método con calma.",
+      "button": "Ir a Recursos"
     },
     {
       "type": "cards",
@@ -143,8 +120,27 @@
     "label": "Qué es la Esperanza Activa",
     "path": "esperanza-activa/"
   },
-  "infographic": {
-    "alt": "Un hilo enredado se desenreda y entra en una espiral de cuatro pasos. Del centro sale una flecha que vuelve a la acción. Los cuatro pasos están listados debajo.",
-    "back": "Volver a la acción"
-  }
+  "photo": {
+    "file": "park-path",
+    "pos": "center 40%",
+    "alt": "Una persona sola, de espaldas, en un camino de un parque con niebla"
+  },
+  "pills": [
+    {
+      "n": 1,
+      "text": "Gratitud"
+    },
+    {
+      "n": 2,
+      "text": "Honrar el dolor"
+    },
+    {
+      "n": 3,
+      "text": "Ojos nuevos"
+    },
+    {
+      "n": 4,
+      "text": "Seguir adelante"
+    }
+  ]
 }

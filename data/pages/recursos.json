@@ -1,0 +1,53 @@
+{
+  "title": "Recursos",
+  "nav_title": "Recursos",
+  "redirect_from": [
+    "biblioteca"
+  ],
+  "kicker": "Recursos",
+  "description": "Recursos del Trabajo que Reconecta: prácticas guiadas, en preparación, y artículos para entrar en el método con calma.",
+  "h1": "Recursos para practicar y para leer",
+  "lead": "Prácticas guiadas y artículos del Trabajo que Reconecta, a tu ritmo.",
+  "photo": {
+    "file": "park-bench",
+    "pos": "center 55%",
+    "alt": "Una mujer sentada en un banco en un parque en otoño"
+  },
+  "anchors": [
+    {
+      "label": "Prácticas guiadas",
+      "anchor": "practicas"
+    },
+    {
+      "label": "Artículos",
+      "anchor": "articulos"
+    }
+  ],
+  "sections": [
+    {
+      "type": "resgrid",
+      "id": "practicas",
+      "group": "practices",
+      "label": "Recursos",
+      "title": "Prácticas guiadas",
+      "lead": "Las prácticas guiadas están en preparación."
+    },
+    {
+      "type": "resgrid",
+      "id": "articulos",
+      "group": "articles",
+      "plain": true,
+      "label": "Recursos",
+      "title": "Artículos",
+      "lead": "Reflexiones y explicaciones del método, escritas con palabras propias y con las fuentes a la vista."
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "title": "Cuidar el ritmo",
+      "paragraphs": [
+        "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja de hacer cualquier práctica que te desborde. No sustituye a la psicoterapia ni al acompañamiento profesional."
+      ]
+    }
+  ]
+}

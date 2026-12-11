@@ -64,5 +64,9 @@
       "label": "Origen"
     }
   ],
-  "head": "blue"
+  "photo": {
+    "file": "river-bench",
+    "pos": "center 45%",
+    "alt": "Un hombre sentado en un banco frente a un río, con una chimenea de fábrica al fondo"
+  }
 }

@@ -25,7 +25,7 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 DATA, SRC, OUT = ROOT / "data", ROOT / "src", ROOT / "docs"
 PENDENT = re.compile(r"\[(?:PENDENT|Per confirmar)[^\]]*\]")
-SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "stages", "loop", "origin", "compare", "quote", "moves", "elara", "caminos"}
+SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "stages", "loop", "origin", "compare", "quote", "moves", "elara", "caminos", "resources", "resgrid"}
 COLLECTIONS = {"articles": "article", "practices": "practice"}
 errors, warnings = [], []
 
@@ -155,6 +155,7 @@ def validate_item(a):
     a["words"] = sum(len(b.split()) for b in a["body"] if isinstance(b, str))
 
 
+IMAGES = read(DATA / "images.json")   # fotos (tools/prepara-fotos.py): amplades disponibles i proporció
 raw = {lang: load_lang(lang) for lang in LANGS}
 if errors:
     print("No s'ha generat la web. Cal arreglar:", *("- " + e for e in errors), sep="\n")
@@ -174,20 +175,13 @@ def library_path(lang):
     return (LANGS[lang]["prefix"] + raw[lang][0]["library"]["slug"]).strip("/")
 
 
-def has_library(lang):
-    return any(raw[lang][2][c] for c in COLLECTIONS)
-
-
 def alternates(lang, kind, stem):
     out = []
     for l, L in LANGS.items():
-        if kind == "library":
-            ok, path = has_library(l), library_path(l)
-        else:
-            coll = "pages" if kind in ("pages", "home") else kind
-            src = raw[l][1] if coll == "pages" else raw[l][2][coll]
-            ok = stem in src
-            path = url_path(l, coll, src[stem]) if ok else ""
+        coll = "pages" if kind in ("pages", "home") else kind
+        src = raw[l][1] if coll == "pages" else raw[l][2][coll]
+        ok = stem in src
+        path = url_path(l, coll, src[stem]) if ok else ""
         out.append({"lang": l, "short": L["short"], "name": L["name"], "current": l == lang, "missing": not ok, "path": path + "/" if path else ""})
     return out
 
@@ -203,6 +197,8 @@ def make_env(lang):
 
 
 ENVS = {l: make_env(l) for l in LANGS}
+# Enllaços als articles reals (per a les targetes de Recursos): stem → títol i adreça
+ART_LINKS = {l: {} for l in LANGS}
 PAGES = []          # (url, {lang: url}) per al sitemap
 SEEN = {}           # (lang, title) i (lang, description) → fitxer, per detectar duplicats
 OUT_PAGES = []      # per a llms.txt
@@ -214,10 +210,7 @@ def nav_for(lang):
     site, pages, items = raw[lang]
     nav = []
     for n in site["nav"]:
-        if n.get("library"):
-            if has_library(lang):
-                nav.append({"title": site["library"]["title"], "path": library_path(lang) + "/", "key": "library"})
-        elif n["page"] in pages:
+        if n["page"] in pages:
             p = pages[n["page"]]
             path = url_path(lang, "pages", p)
             nav.append({"title": p.get("nav_title") or p["title"], "path": path + "/" if path else "", "key": n["page"]})
@@ -270,7 +263,7 @@ def render(lang, template, path, kind, stem, title, description, obj=None, **ctx
     ld_json = [Markup(json.dumps(x, ensure_ascii=False).replace("</", "<\\/")) for x in ld]
     full_title = (obj or {}).get("tab_title") or (f"{title} · {site['name']}" if title != site["name"] else site["name"])
     env = ENVS[lang]
-    env.globals.update(site=site, lang=lang, locale=LANGS[lang]["locale"], noindex=NOINDEX, version=str(int(time.time())), nav=nav_for(lang), legal=legal_for(lang), pp=pagepaths(lang), library_on=has_library(lang))
+    env.globals.update(site=site, lang=lang, locale=LANGS[lang]["locale"], noindex=NOINDEX, version=str(int(time.time())), nav=nav_for(lang), legal=legal_for(lang), pp=pagepaths(lang), art_links=ART_LINKS[lang], images=IMAGES)
     out = env.get_template(template).render(root=root, aroot=aroot, canonical=canonical, alts=alts, default_alt=default, page_title=full_title,
                                             page_description=description, ld=ld_json, section_key=ctx.pop("section_key", None), kind=kind,
                                             library_href=library_path(lang) + "/", og=((SITE_URL + f"assets/img/articles/{obj['image']['file']}.jpg") if (obj or {}).get("image") else (SITE_URL + f"assets/img/og-{lang}.jpg")) if canonical else None,
@@ -299,6 +292,18 @@ OUT.mkdir()
 
 for lang in LANGS:
     site, pages, items = raw[lang]
+    for a in items.get("articles", {}).values():
+        ART_LINKS[lang][a["stem"]] = {"title": a["title"], "path": url_path(lang, "articles", a) + "/"}
+    for grp in ("practices", "articles"):
+        for c in site.get("resources", {}).get(grp, {}).get("items", []):
+            if c.get("article") and c["article"] not in ART_LINKS[lang]:
+                errors.append(f"data/{LANGS[lang]['prefix']}site.json: la targeta de Recursos apunta a un article que no existeix o no està aprovat ({c['article']!r})")
+            if c.get("image") not in IMAGES:
+                errors.append(f"data/{LANGS[lang]['prefix']}site.json: imatge desconeguda a Recursos ({c.get('image')!r}); les disponibles són {', '.join(IMAGES)}")
+    for p in pages.values():
+        ph = p.get("photo")
+        if ph and ph.get("file") not in IMAGES:
+            errors.append(f"{p['file']}: foto desconeguda de capçalera ({ph.get('file')!r})")
     home_articles = [{"a": a, "path": url_path(lang, "articles", a) + "/"} for a in sorted(items.get("articles", {}).values(), key=lambda x: x.get("date", ""), reverse=True)]
     for p in pages.values():
         path = url_path(lang, "pages", p)
@@ -327,18 +332,12 @@ for lang in LANGS:
             REDIRECTS.append((old_path, new_path))
     for c, coll in items.items():
         for a in sorted(coll.values(), key=lambda x: x.get("date", ""), reverse=True):
-            render(lang, "item.html", url_path(lang, c, a), c, a["stem"], a["title"], a["description"], a, item=a, section_key="library",
+            render(lang, "item.html", url_path(lang, c, a), c, a["stem"], a["title"], a["description"], a, item=a, section_key="recursos",
                    date_text=fecha_larga(a["date"], lang) if a.get("date") else None)
-    if has_library(lang):
-        render(lang, "library.html", library_path(lang), "library", "library", site["library"]["title"], site["library"]["description"],
-               {"file": f"data/{LANGS[lang]['prefix']}site.json (library)"}, section_key="library",
-               groups=[{"coll": c, "title": site["collections"][c]["title"],
-                        "items": [{"a": a, "path": url_path(lang, c, a) + "/"} for a in sorted(coll.values(), key=lambda x: x.get("date", ""), reverse=True)]}
-                       for c, coll in items.items() if coll])
 
 # 404 (castellà, a l'arrel; GitHub Pages el serveix a qualsevol adreça que no existeix)
 env = ENVS[BASE_LANG]
-env.globals.update(site=raw[BASE_LANG][0], lang=BASE_LANG, locale="es_ES", noindex=True, version=str(int(time.time())), nav=nav_for(BASE_LANG), legal=legal_for(BASE_LANG), pp=pagepaths(BASE_LANG), library_on=has_library(BASE_LANG))
+env.globals.update(site=raw[BASE_LANG][0], lang=BASE_LANG, locale="es_ES", noindex=True, version=str(int(time.time())), nav=nav_for(BASE_LANG), legal=legal_for(BASE_LANG), pp=pagepaths(BASE_LANG), art_links=ART_LINKS[BASE_LANG], images=IMAGES)
 (OUT / "404.html").write_text(env.get_template("404.html").render(root=BASE, aroot=BASE, canonical=None, alts=[], default_alt=None, page_title=raw[BASE_LANG][0]["ui"]["404_title"],
                               page_description=raw[BASE_LANG][0]["ui"]["404_title"], ld=[], section_key=None, kind="404", og=None, library_href=""), encoding="utf-8")
 

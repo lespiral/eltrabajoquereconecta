@@ -65,5 +65,9 @@
       "label": "Origen"
     }
   ],
-  "head": "blue"
+  "photo": {
+    "file": "river-bench",
+    "pos": "center 45%",
+    "alt": "Un home assegut en un banc davant d'un riu, amb una xemeneia de fàbrica al fons"
+  }
 }

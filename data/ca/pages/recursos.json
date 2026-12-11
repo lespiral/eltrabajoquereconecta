@@ -1,0 +1,53 @@
+{
+  "title": "Recursos",
+  "nav_title": "Recursos",
+  "redirect_from": [
+    "biblioteca"
+  ],
+  "kicker": "Recursos",
+  "description": "Recursos del Treball que Reconnecta: pràctiques guiades, en preparació, i articles per entrar al mètode amb calma.",
+  "h1": "Recursos per practicar i per llegir",
+  "lead": "Pràctiques guiades i articles del Treball que Reconnecta, al teu ritme.",
+  "photo": {
+    "file": "park-bench",
+    "pos": "center 55%",
+    "alt": "Una dona asseguda en un banc en un parc a la tardor"
+  },
+  "anchors": [
+    {
+      "label": "Pràctiques guiades",
+      "anchor": "practiques"
+    },
+    {
+      "label": "Articles",
+      "anchor": "articles"
+    }
+  ],
+  "sections": [
+    {
+      "type": "resgrid",
+      "id": "practiques",
+      "group": "practices",
+      "label": "Recursos",
+      "title": "Pràctiques guiades",
+      "lead": "Les pràctiques guiades estan en preparació."
+    },
+    {
+      "type": "resgrid",
+      "id": "articles",
+      "group": "articles",
+      "plain": true,
+      "label": "Recursos",
+      "title": "Articles",
+      "lead": "Reflexions i explicacions del mètode, escrites amb paraules pròpies i amb les fonts a la vista."
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "title": "Cuidar el ritme",
+      "paragraphs": [
+        "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional."
+      ]
+    }
+  ]
+}

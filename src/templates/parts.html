@@ -11,6 +11,42 @@
 {% elif n == "community" %}<circle cx="24" cy="9" r="4.5"/><circle cx="8" cy="35" r="4.5"/><circle cx="40" cy="35" r="4.5"/><circle cx="24" cy="26" r="4.5"/><path d="M24 13.5v8M20 29l-8 3.5M28 29l8 3.5M12 35h24M10.5 31 21.5 12.5M37.5 31 26.5 12.5"/>
 {% endif %}
 </svg>{% endmacro %}
+{# Targeta de Recursos (doc 90): imatge 16/9, etiqueta, títol, text i peu. Sense article real = «Próximamente» (no és enllaç). #}
+{% macro rcard(c, aroot, hl='h3', sizes='(max-width: 760px) 290px, 440px') %}
+{% set im = images[c.image] %}
+{% set real = c.article and art_links[c.article] %}
+{% set ttl = c.title or (real and real.title) %}
+<article class="rcard__a{% if not real %} rcard__a--soon{% endif %}">
+  <div class="rcard__img">
+    <img src="{{ aroot }}assets/img/fotos/{{ c.image }}-720.webp" srcset="{% for w in im.widths if w <= 720 %}{{ aroot }}assets/img/fotos/{{ c.image }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}" alt="" width="720" height="{{ (720 * im.ratio[1] / im.ratio[0])|round|int }}" loading="lazy" decoding="async">
+    {% if not real %}<span class="rcard__veil" aria-hidden="true"><span class="rcard__badge">{{ site.resources.soon }}</span></span>{% endif %}
+  </div>
+  <div class="rcard__body">
+    <p class="rcard__k">{{ c.label }}</p>
+    <{{ hl }} class="rcard__t">{{ ttl }}</{{ hl }}>
+    <p class="rcard__p">{{ c.text }}</p>
+    {% if real %}<p class="rcard__f"><a class="rcard__more" href="{{ aroot }}{{ real.path }}">{{ site.resources.read }}<span class="sr-only">: {{ ttl }}</span></a></p>
+    {% else %}<p class="rcard__f rcard__f--soon">{{ site.resources.soon }}</p>{% endif %}
+  </div>
+</article>
+{% endmacro %}
+{# Carrusel (prácticas / artículos): pista desplaçable; amb JavaScript, fletxes que avancen una targeta #}
+{% macro carousel(g, aroot) %}
+{% set grp = site.resources[g] %}
+<div class="car" data-car>
+  <div class="car__bar">
+    <h3>{{ grp.title }}</h3>
+    <div class="car__btns">
+      <button type="button" class="car__btn car__prev" aria-label="{{ site.resources.prev }}: {{ grp.title }}" disabled><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="car__btn car__next" aria-label="{{ site.resources.next }}: {{ grp.title }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+  <div class="car__view" tabindex="0" role="region" aria-label="{{ grp.title }}">
+    <ul class="car__track">{% for c in grp["items"] %}<li class="rcard">{{ rcard(c, aroot, 'h4') }}</li>{% endfor %}</ul>
+  </div>
+  <p class="car__more"><a class="more" href="{{ aroot }}{{ pp.recursos }}#{{ grp.anchor }}">{{ grp.more }}</a></p>
+</div>
+{% endmacro %}
 {# Seccions de les pàgines (build.py: SECTION_TYPES) #}
 {% macro section(s, aroot='', arts=[]) %}
 {% if s.type == "text" %}
@@ -117,32 +153,46 @@
   {% if s.more %}<p class="moves__more"><a class="btn btn--ghost" href="{{ aroot }}{{ s.more.path }}">{{ s.more.label }}</a></p>{% endif %}
 </div></section>
 {% elif s.type == "elara" %}
-<section class="sec elara" id="{{ s.id }}"><div class="wrap">
+<section class="elara" id="{{ s.id }}"><div class="wrap">
   <p class="elara__pill">{{ s.label }}</p>
   <h2>{{ s.title }}</h2>
-  <p class="sec__lead">{{ s.lead }}</p>
+  <p class="elara__lead">{{ s.lead }}</p>
   <ul class="elara__cards">
-    {% for c in s["items"] %}<li class="elara__card"><h3>{{ c.title }}</h3><p>{{ c.text }}</p><p class="elara__link"><a href="{{ c.href }}">{{ c.link }}</a></p></li>{% endfor %}
+    {% for c in s["items"] %}<li class="elara__card"><h3>{{ c.title }}</h3><p>{{ c.text }}</p><p class="elara__go"><a class="elara__btn" href="{{ c.href }}" target="_blank" rel="noopener">{{ c.link }}<svg class="elara__ext" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span></a></p></li>{% endfor %}
   </ul>
 </div></section>
 {% elif s.type == "caminos" %}
 {% set band = site.bands.caminos %}
-<section class="sec band" id="{{ s.id }}"><div class="wrap"><div class="band__in">
-  <div class="band__text">
-    <p class="band__k">{{ band.kicker }}</p>
+<section class="cband" id="{{ s.id }}"><div class="cband__in">
+  <div class="cband__text">
+    <p class="cband__k">{{ band.kicker }}</p>
     <h2>{{ band.title|rich }}</h2>
-    <p class="sec__lead">{{ band.text|rich }}</p>
-    <h3 class="band__h">{{ band.legend_title }}</h3>
-    <ul class="band__legend">
-      {% for x in band.legend %}<li><strong>{{ x.name }}</strong> <span>{{ x.text }}</span></li>{% endfor %}
+    <p class="cband__lead">{{ band.text|rich }}</p>
+    <h3 class="cband__h">{{ band.legend_title }}</h3>
+    <ul class="cband__legend">
+      {% for x in band.legend %}<li class="cband__l{{ loop.index }}"><strong>{{ x.name }}</strong> <span>{{ x.text }}</span></li>{% endfor %}
     </ul>
-    <p class="band__cta"><a class="btn" href="{{ band.button.href }}">{{ band.button.label }}</a></p>
+    <ul class="cband__pills">{% for x in band.pills %}<li>{{ x }}</li>{% endfor %}</ul>
+    <p class="cband__cta"><a class="btn btn--sol" href="{{ band.button.href }}">{{ band.button.label }}</a></p>
   </div>
-  <figure class="band__fig">
-    {% include "_espiral7.html" %}
-    <ol class="ig8-legend">{% for st in band.steps %}<li><span class="ig8-legend__n" aria-hidden="true">{{ loop.index }}</span><span>{{ st.replace("|", " ") }}</span></li>{% endfor %}</ol>
-  </figure>
-</div></div></section>
+  <div class="cband__fig">{% include "_camino.html" %}</div>
+</div></section>
+{% elif s.type == "resources" %}
+<section class="res" id="{{ s.id }}"><div class="res__in">
+  <div class="res__head">
+    <div class="res__intro"><p class="sec__k">{{ s.label }}</p><h2>{{ s.title }}</h2><p class="res__lead">{{ s.lead }}</p></div>
+    <p class="res__btn"><a class="btn" href="{{ aroot }}{{ pp.recursos }}">{{ s.button }}</a></p>
+  </div>
+  {{ carousel("practices", aroot) }}
+  {{ carousel("articles", aroot) }}
+</div></section>
+{% elif s.type == "resgrid" %}
+<section class="rsec{% if s.plain %} rsec--white{% endif %}" id="{{ s.id }}"><div class="res__in">
+  <p class="sec__k">{{ s.label }}</p>
+  <h2>{{ s.title }}</h2>
+  <p class="res__lead">{{ s.lead }}</p>
+  <ul class="rgrid">{% for c in site.resources[s.group]["items"] %}<li>{{ rcard(c, aroot, 'h3', '(max-width: 700px) 100vw, 360px') }}</li>{% endfor %}</ul>
+</div></section>
 {% elif s.type == "steps" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">
   {% if s.title %}<h2>{{ s.title }}</h2>{% endif %}

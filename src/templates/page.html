@@ -1,10 +1,14 @@
 {% extends "base.html" %}
 {% from "parts.html" import section %}
 {% block content %}
-<header class="head{% if page.head == 'blue' %} head--blue{% endif %}"><div class="wrap wrap--text">
+{% if page.photo %}
+{% include "_phead.html" %}
+{% else %}
+<header class="head"><div class="wrap wrap--text">
   {% if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
   <h1>{{ page.h1 or page.title }}</h1>
   {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
 </div></header>
+{% endif %}
 {% for s in page.sections %}{{ section(s, aroot) }}{% endfor %}
 {% endblock %}

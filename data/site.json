@@ -20,7 +20,7 @@
       "page": "esperanza-activa"
     },
     {
-      "library": true
+      "page": "recursos"
     },
     {
       "page": "quien-soy"
@@ -30,9 +30,8 @@
     }
   ],
   "library": {
-    "slug": "biblioteca",
-    "title": "Biblioteca",
-    "description": "Artículos del Trabajo que Reconecta. Las prácticas guiadas están en preparación."
+    "slug": "recursos",
+    "title": "Recursos"
   },
   "collections": {
     "articles": {
@@ -81,23 +80,14 @@
     "next_step": "Siguiente paso",
     "404_title": "Página no encontrada",
     "404_text": "Esta dirección no existe o ha cambiado. Puedes volver al inicio y seguir desde ahí.",
-    "404_back": "Volver al inicio"
+    "404_back": "Volver al inicio",
+    "new_tab": "(se abre en otra pestaña)"
   },
   "bands": {
     "caminos": {
       "kicker": "Caminos de Esperanza [Activa]",
       "title": "Siete pasos para caminar la Espiral, ==gratis==",
-      "text": "Caminos de Esperanza [Activa] adapta la Espiral en ==siete pasos sencillos==, con ==prácticas guiadas== que se hacen caminando. Puedes hacerlo en 7 días o ==a tu ritmo==, y ==no hace falta experiencia previa==.",
-      "alt": "Una espiral de siete pasos que se va recorriendo: lo que amo, lo que me sostiene, lo que me preocupa, lo que me inspira, la esperanza, mi papel y el siguiente paso posible",
-      "steps": [
-        "Lo que amo",
-        "Lo que me|sostiene",
-        "Lo que me|preocupa",
-        "Lo que me|inspira",
-        "La esperanza",
-        "Mi papel",
-        "El siguiente|paso posible"
-      ],
+      "text": "Caminos de Esperanza [Activa] adapta la Espiral en ==siete pasos sencillos==, con ==prácticas guiadas== que se hacen caminando. Puedes hacerlo en 7 días o ==a tu ritmo==.",
       "legend_title": "Cada paso, tres momentos",
       "legend": [
         {
@@ -116,7 +106,128 @@
       "button": {
         "label": "Conocer Caminos de Esperanza",
         "href": "https://esperanzaactiva.org"
-      }
+      },
+      "alt": "Infografía interactiva de siete pasos para caminar la Espiral. Toca un paso para ver su pregunta.",
+      "hint": "Toca un paso para ver su pregunta.",
+      "pills": [
+        "Gratis",
+        "7 días o a tu ritmo",
+        "No hace falta experiencia previa"
+      ],
+      "step_word": "Paso",
+      "of_word": "de",
+      "aria_step": "Paso {n} de 7",
+      "prev": "Anterior",
+      "next": "Siguiente",
+      "close": "Cerrar",
+      "steps": [
+        {
+          "name": "Lo que amo",
+          "text": "Empezamos por la gratitud: lo que amamos es el suelo firme desde el que se puede mirar lo difícil.",
+          "q": "¿Qué tiene valor para mí? ¿Qué quiero cuidar?"
+        },
+        {
+          "name": "Lo que me sostiene",
+          "text": "Antes de mirar lo que duele, reconocemos en qué y en quién nos apoyamos.",
+          "q": "¿Qué personas, lugares o recursos me ayudan?"
+        },
+        {
+          "name": "Lo que me preocupa",
+          "text": "Damos espacio al dolor, al miedo y a la rabia. Si el mundo duele, no es debilidad: es estar vivo y conectado.",
+          "q": "¿Qué me pesa? ¿Qué necesita ser escuchado?"
+        },
+        {
+          "name": "Lo que me inspira",
+          "text": "Cambiamos la mirada: nos acercamos a personas, ideas y ejemplos que muestran que se puede hacer de otra manera.",
+          "q": "¿Quién o qué me recuerda que otros caminos son posibles?"
+        },
+        {
+          "name": "La esperanza",
+          "text": "No es optimismo: es elegir una dirección que importa y ponerse en marcha hacia ella.",
+          "q": "¿Qué dirección me gustaría ayudar a hacer posible?"
+        },
+        {
+          "name": "Mi papel",
+          "text": "No se trata de hacerlo todo, sino de encontrar nuestra parte en el cambio, junto a otras personas.",
+          "q": "¿Qué lugar puedo ocupar yo dentro de esta historia?"
+        },
+        {
+          "name": "El siguiente paso posible",
+          "text": "Pasamos a la acción con un paso a nuestra medida. Pequeño, concreto y realista.",
+          "q": "¿Qué acción pequeña, concreta y realista puedo hacer ahora?"
+        }
+      ]
+    }
+  },
+  "resources": {
+    "soon": "Próximamente",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "read": "Leer el artículo",
+    "practices": {
+      "title": "Prácticas guiadas",
+      "anchor": "practicas",
+      "more": "Ver todas las prácticas",
+      "items": [
+        {
+          "label": "Etapa 1 · La Espiral",
+          "title": "Partir de la gratitud",
+          "text": "Empezamos por lo que amamos y agradecemos. Es el refugio desde el que se puede mirar lo difícil.",
+          "image": "farm-track"
+        },
+        {
+          "label": "Etapa 2 · La Espiral",
+          "title": "Honrar nuestro dolor por el mundo",
+          "text": "Damos espacio a la tristeza, la rabia y el miedo. Compartido y acompañado, el dolor deja de aislarnos.",
+          "image": "river-bench"
+        },
+        {
+          "label": "Etapa 3 · La Espiral",
+          "title": "Ver con ojos nuevos",
+          "text": "Cambiamos la mirada: nos sabemos parte de una red de vida más amplia.",
+          "image": "women-walking"
+        }
+      ]
+    },
+    "articles": {
+      "title": "Artículos",
+      "anchor": "articulos",
+      "more": "Ver todos los artículos",
+      "items": [
+        {
+          "article": "el-arte-de-sostener-el-mundo",
+          "label": "Artículo",
+          "text": "Cómo responder a un mundo que nos desborda sin quemarnos, con un recorrido por las cuatro etapas de la Espiral.",
+          "image": "article-sostenir"
+        },
+        {
+          "article": "por-que-facilito",
+          "label": "Artículo",
+          "text": "Los límites de una psicología que solo adapta, y cómo el Trabajo que Reconecta me llevó a unir lo personal, lo social y lo ecológico.",
+          "image": "article-facilito"
+        },
+        {
+          "soon": true,
+          "label": "Artículo",
+          "title": "Artículo en preparación",
+          "text": "Pronto encontrarás aquí un nuevo texto.",
+          "image": "cafe-terrace"
+        },
+        {
+          "soon": true,
+          "label": "Artículo",
+          "title": "Artículo en preparación",
+          "text": "Pronto encontrarás aquí un nuevo texto.",
+          "image": "bus-stop"
+        },
+        {
+          "soon": true,
+          "label": "Artículo",
+          "title": "Artículo en preparación",
+          "text": "Pronto encontrarás aquí un nuevo texto.",
+          "image": "park-path"
+        }
+      ]
     }
   }
 }
