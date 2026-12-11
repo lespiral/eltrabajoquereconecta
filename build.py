@@ -229,12 +229,21 @@ def legal_for(lang):
     return [{"title": pages[k].get("legal_title") or pages[k]["title"], "path": pp[k]} for k in site["footer"].get("legal", []) if k in pages]
 
 
-def jsonld_for(lang, site, kind, obj, canonical, title, description):
-    org = {"@type": "Organization", "name": site["name"], "url": SITE_URL}
-    person = {"@type": "Person", "name": site["author"]}
+def jsonld_for(lang, site, kind, obj, canonical, title, description, stem=None):
+    logo = {"@type": "ImageObject", "url": SITE_URL + "assets/img/logo-icona.png", "width": 320, "height": 320}
+    org = {"@type": "Organization", "@id": SITE_URL + "#organization", "name": site["name"], "url": SITE_URL, "logo": logo}
+    if site.get("contact", {}).get("email"):
+        org["email"] = site["contact"]["email"]
+    # Aleix com a entitat única (mateix @id en castellà i en català); la seva pàgina és «quien-soy»
+    me_id = SITE_URL + pagepaths(BASE_LANG).get("quien-soy", "") + "#aleix"
+    me_url = SITE_URL + pagepaths(lang).get("quien-soy", "")
+    person = {"@type": "Person", "@id": me_id, "name": site["author"], "url": me_url}
+    out = []
     if kind == "home":
-        return [{"@context": "https://schema.org", "@graph": [
-            {"@type": "WebSite", "name": site["name"], "url": SITE_URL, "inLanguage": lang, "description": site["description"]}, org]}]
+        out.append({"@context": "https://schema.org", "@graph": [
+            {"@type": "WebSite", "@id": SITE_URL + "#website", "name": site["name"], "url": SITE_URL, "inLanguage": lang, "description": site["description"],
+             "publisher": {"@id": SITE_URL + "#organization"}}, org]})
+        return out
     if kind in ("articles", "practices"):
         g = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": description, "inLanguage": lang,
              "author": person, "publisher": org, "mainEntityOfPage": canonical}
@@ -242,8 +251,21 @@ def jsonld_for(lang, site, kind, obj, canonical, title, description):
             g["datePublished"] = obj["date"]
         if obj.get("image"):
             g["image"] = SITE_URL + f"assets/img/articles/{obj['image']['file']}.jpg"
-        return [g]
-    return [{"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": description, "inLanguage": lang, "url": canonical, "isPartOf": {"@type": "WebSite", "name": site["name"], "url": SITE_URL}}]
+        out.append(g)
+    elif stem == "quien-soy":
+        out.append({"@context": "https://schema.org", "@type": "ProfilePage", "name": title, "description": description, "inLanguage": lang, "url": canonical,
+                    "isPartOf": {"@id": SITE_URL + "#website"},
+                    "mainEntity": {"@type": "Person", "@id": me_id, "name": site["author"], "url": canonical, "description": description}})
+    else:
+        out.append({"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": description, "inLanguage": lang, "url": canonical, "isPartOf": {"@type": "WebSite", "name": site["name"], "url": SITE_URL}})
+    # Ruta de navegació: Inici › (Recursos ›) pàgina
+    crumbs = [(site["name"], SITE_URL + LANGS[lang]["prefix"])]
+    if kind in ("articles", "practices"):
+        crumbs.append((site["library"]["title"], SITE_URL + library_path(lang) + "/"))
+    crumbs.append((title, canonical))
+    out.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]})
+    return out
 
 
 def render(lang, template, path, kind, stem, title, description, obj=None, **ctx):
@@ -259,13 +281,13 @@ def render(lang, template, path, kind, stem, title, description, obj=None, **ctx
         a["url"] = SITE_URL + a["path"]
         a["href"] = aroot + a["path"]
     default = next((a for a in alts if a["lang"] == BASE_LANG and not a["missing"]), None)
-    ld = jsonld_for(lang, site, kind, obj or {}, canonical, title, description) if canonical else []
+    ld = jsonld_for(lang, site, kind, obj or {}, canonical, title, description, stem) if canonical else []
     ld_json = [Markup(json.dumps(x, ensure_ascii=False).replace("</", "<\\/")) for x in ld]
     full_title = (obj or {}).get("tab_title") or (f"{title} · {site['name']}" if title != site["name"] else site["name"])
     env = ENVS[lang]
     env.globals.update(site=site, lang=lang, locale=LANGS[lang]["locale"], noindex=NOINDEX, version=str(int(time.time())), nav=nav_for(lang), legal=legal_for(lang), pp=pagepaths(lang), art_links=ART_LINKS[lang], images=IMAGES)
     out = env.get_template(template).render(root=root, aroot=aroot, canonical=canonical, alts=alts, default_alt=default, page_title=full_title,
-                                            page_description=description, ld=ld_json, section_key=ctx.pop("section_key", None), kind=kind,
+                                            page_description=description, ld=ld_json, feed_url=SITE_URL + LANGS[lang]["prefix"] + "feed.xml", section_key=ctx.pop("section_key", None), kind=kind,
                                             library_href=library_path(lang) + "/", og=((SITE_URL + f"assets/img/articles/{obj['image']['file']}.jpg") if (obj or {}).get("image") else (SITE_URL + f"assets/img/og-{lang}.jpg")) if canonical else None,
                                             og_h=675 if (obj or {}).get("image") else 630, **ctx)
     where = (obj or {}).get("file", path)
@@ -378,6 +400,26 @@ else:
             links += f'<xhtml:link rel="alternate" hreflang="x-default" href="{xesc(alt[BASE_LANG])}"/>'
         rows.append(f"  <url><loc>{xesc(u)}</loc><lastmod>{today}</lastmod>{links}</url>\n")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "".join(rows) + "</urlset>\n", encoding="utf-8")
+# Feed RSS dels articles (un per llengua: /feed.xml i /ca/feed.xml)
+if not NOINDEX:
+    import datetime as _dt
+    from email.utils import format_datetime as _fd
+    for lang in LANGS:
+        site, pages, items = raw[lang]
+        pre = LANGS[lang]["prefix"]
+        arts = sorted(items.get("articles", {}).values(), key=lambda x: x.get("date", ""), reverse=True)
+        rows = []
+        for a in arts:
+            link = SITE_URL + url_path(lang, "articles", a) + "/"
+            pub = ""
+            if a.get("date"):
+                pub = "<pubDate>" + _fd(_dt.datetime.strptime(a["date"], "%Y-%m-%d").replace(tzinfo=_dt.timezone.utc)) + "</pubDate>"
+            rows.append(f"    <item><title>{xesc(a['title'])}</title><link>{xesc(link)}</link><guid isPermaLink=\"true\">{xesc(link)}</guid>{pub}<description>{xesc(a['description'])}</description></item>\n")
+        feed_url = SITE_URL + pre + "feed.xml"
+        (OUT / (pre + "feed.xml")).parent.mkdir(parents=True, exist_ok=True)
+        (OUT / (pre + "feed.xml")).write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n  <channel>\n'
+            f'    <title>{xesc(site["name"])}</title><link>{xesc(SITE_URL + pre)}</link><description>{xesc(site["description"])}</description><language>{lang}</language>\n'
+            f'    <atom:link href="{xesc(feed_url)}" rel="self" type="application/rss+xml"/>\n' + "".join(rows) + "  </channel>\n</rss>\n", encoding="utf-8")
 s0 = raw[BASE_LANG][0]
 llms = [f"# {s0['name']}", "", f"> {s0['description']}", ""]
 for lang in LANGS:
