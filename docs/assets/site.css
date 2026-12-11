@@ -166,7 +166,8 @@ blockquote footer { font-size: .9rem; font-style: normal; color: var(--muted); }
 .pullquote { margin: 0; background: var(--blau-900); color: #fff; border: 0; border-radius: var(--radius); padding: clamp(24px, 4vw, 40px); font-style: normal; }
 .pullquote p { margin: 0; font: 700 clamp(1.25rem, 2.6vw, 1.6rem)/1.4 var(--font-head); color: #fff; }
 .src { margin: 12px 0 0; font-size: .9rem; color: var(--muted); }
-.moves + .src, .moves__more { margin-top: 16px; }
+.moves + .src { margin-top: 16px; }
+.moves__more { margin-top: 28px; }
 
 
 /* Capçalera amb foto (doc 90): foto a tota la secció, capa blava, ona al peu. El fons de la secció següent ha de ser crema (#f6f7f4). */

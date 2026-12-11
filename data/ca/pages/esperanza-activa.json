@@ -34,8 +34,7 @@
     {
       "type": "quote",
       "id": "cita",
-      "text": "L'Esperança Activa és una pràctica: ==alguna cosa que fem, no alguna cosa que tenim==.",
-      "source": "Basat en la definició de Joanna Macy i Chris Johnstone, *Esperanza activa* (*Active Hope*, 2012)."
+      "text": "L'Esperança Activa és una pràctica: ==alguna cosa que fem, no alguna cosa que tenim==."
     },
     {
       "type": "moves",
@@ -56,7 +55,6 @@
           "text": "Actuem per moure'ns nosaltres o la situació cap allà. Cada pas compta."
         }
       ],
-      "source": "Font: Joanna Macy i Chris Johnstone, *Esperanza activa* (*Active Hope*, 2012).",
       "more": {
         "path": "ca/espiral/",
         "label": "Veure les quatre etapes de l'Espiral"

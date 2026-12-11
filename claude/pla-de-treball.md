@@ -175,3 +175,6 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - **Verificat:** 1440 i 390 ES i CA, amb «reduir moviment» activat i desactivat; teclat (Intro en un pas); 839 referències, 0 trencades; sense «Próximamente» a la banda.
 - **Pendent:** revisió de l'Aleix dels textos catalans nous de la infografia («Pausa l'animació», «Reprèn l'animació», «Pas {n} de 7 · {nom}»). `aviso-legal` encara diu «una biblioteca de artículos» (no tocat). Foto Macy i HTTPS, com abans.
 - **Truc:** `tools/prepara-fotos.py` regenera `data/images.json` complet (cal tenir tots els originals a la carpeta d'entrada; els JPG baixats de Drive es copien amb el nom original).
+
+## Treure les línies de font a /esperanza-activa/ (11/12/2026, 11:4x) — branca `doc91`, PUBLICADA a main (petició de l'Aleix)
+- Eliminades les dues línies `source` (`<p class="src">`) de les seccions #cita i #pasos, a ES i CA («Basado en…/Basat en…», «Fuente:/Font:»). No n'hi havia cap altra al lloc. La menció de Joanna Macy a «Qué es» i «Quién soy» es manté. Espai entre les targetes i el botó «Ver las cuatro etapas de La Espiral» ajustat (28 px).
