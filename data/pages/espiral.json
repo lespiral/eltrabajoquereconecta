@@ -45,8 +45,19 @@
       "style": "care",
       "title": "Cuidar el ritmo",
       "paragraphs": [
-        "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja de hacer cualquier práctica que te desborde. No sustituye a la psicoterapia ni al acompañamiento profesional."
-      ]
+        "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja de hacer cualquier práctica que te desborde. No sustituye a la psicoterapia ni al acompañamiento profesional. Si necesitas un apoyo más terapéutico, en L'Espiral —psicólogos y terapeutas— podemos acompañarte."
+      ],
+      "contact": {
+        "site": {
+          "label": "www.lespiral.cat",
+          "href": "https://www.lespiral.cat"
+        },
+        "email": "lespiral@lespiral.cat",
+        "phone": {
+          "label": "626 627 124",
+          "href": "tel:+34626627124"
+        }
+      }
     },
     {
       "type": "origin",

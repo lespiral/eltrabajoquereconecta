@@ -67,6 +67,8 @@
   </div>
 </li>
 {% endmacro %}
+{# Botons de contacte (doc 95): mailto, WhatsApp (extern, amb icona i text només per a lectors de pantalla) #}
+{% macro cbtns(buttons) %}<p class="cbtns">{% for b in buttons %}<a class="btn{% if b.style %} btn--{{ b.style }}{% endif %}" href="{{ b.href }}"{% if b.external %} target="_blank" rel="noopener"{% endif %}>{{ b.label }}{% if b.external %}<svg class="ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span>{% endif %}</a>{% endfor %}</p>{% endmacro %}
 {# Seccions de les pàgines (build.py: SECTION_TYPES) #}
 {% macro section(s, aroot='', arts=[]) %}
 {% if s.type == "text" %}
@@ -267,13 +269,22 @@
   <aside class="note note--{{ s.style or 'info' }}">
     {% if s.title %}{{ ttl(s.title, hcls="note__t") }}{% endif %}
     {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+    {% if s.contact %}<p class="note__contact"><a href="{{ s.contact.site.href }}" target="_blank" rel="noopener">{{ s.contact.site.label }}<svg class="ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span></a> · <a href="mailto:{{ s.contact.email }}">{{ s.contact.email }}</a> · <a href="{{ s.contact.phone.href }}">{{ s.contact.phone.label }}</a></p>{% endif %}
   </aside>
 </div></section>
 {% elif s.type == "cta" %}
 <section class="sec sec--cta" id="{{ s.id }}"><div class="wrap wrap--text">
   {% if s.title %}{{ ttl(s.title) }}{% endif %}
   {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
-  <p><a class="btn" href="{{ s.href or (aroot ~ s.path) }}">{{ s.button }}</a></p>
+  {% if s.buttons %}{{ cbtns(s.buttons) }}{% if s.more %}<p class="cta__more"><a class="more" href="{{ aroot }}{{ s.more.path }}">{{ s.more.label }}</a></p>{% endif %}
+  {% else %}<p><a class="btn" href="{{ s.href or (aroot ~ s.path) }}">{{ s.button }}</a></p>{% endif %}
+</div></section>
+{% elif s.type == "contact" %}
+<section class="sec sec--contact" id="{{ s.id }}"><div class="wrap wrap--text">
+  {% for p in s.paragraphs or [] %}<p class="contact__p">{{ p }}</p>{% endfor %}
+  {{ cbtns(s.buttons) }}
+  {% if s.phone %}<p class="contact__line">{{ s.phone.before }}<a href="{{ s.phone.href }}">{{ s.phone.label }}</a>{{ s.phone.after }}</p>{% endif %}
+  {% if s.email %}<p class="contact__line">{{ s.email.before }}<a href="mailto:{{ s.email.address }}">{{ s.email.address }}</a></p>{% endif %}
 </div></section>
 {% endif %}
 {% endmacro %}

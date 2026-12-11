@@ -1,17 +1,54 @@
 {
   "title": "Contacto",
-  "kicker": "Escríbeme",
-  "description": "Cómo contactar con El Trabajo que Reconecta: por correo electrónico, para saber más o proponer una colaboración.",
-  "lead": "Si quieres saber más, comentarme algo sobre una práctica o proponer una colaboración, escríbeme.",
+  "kicker": "Hablemos",
+  "description": "Cómo contactar con El Trabajo que Reconecta: por correo electrónico, teléfono o WhatsApp, sin ningún compromiso.",
+  "lead": "Hablemos sin ningún compromiso. Cuéntanos qué necesitas, ya sea para ti o para tu equipo, colectivo o comunidad.",
   "sections": [
     {
-      "type": "cta",
-      "title": "Correo electrónico",
+      "type": "contact",
       "paragraphs": [
-        "Esta es la dirección de contacto de la web."
+        "Tanto si tienes clara tu necesidad como si solo quieres hacernos una consulta previa, escríbenos o llámanos."
       ],
-      "href": "mailto:esperanza.activa@elarasocial.com",
-      "button": "esperanza.activa@elarasocial.com"
+      "buttons": [
+        {
+          "label": "Escríbenos",
+          "href": "mailto:esperanza.activa@elarasocial.com"
+        },
+        {
+          "label": "WhatsApp",
+          "href": "https://wa.me/34672863202",
+          "external": true,
+          "style": "ghost"
+        }
+      ],
+      "phone": {
+        "before": "O llámanos al ",
+        "label": "672 86 32 02",
+        "href": "tel:+34672863202",
+        "after": "."
+      },
+      "email": {
+        "before": "Correo electrónico: ",
+        "address": "esperanza.activa@elarasocial.com"
+      }
+    },
+    {
+      "type": "cards",
+      "plain": true,
+      "items": [
+        {
+          "title": "Nuestro espacio (físico y virtual)",
+          "paragraphs": [
+            "Nos encontrarás en la C/ Jaume Casanovas 177, Local 2 (El Prat de Llobregat). También trabajamos en línea."
+          ]
+        },
+        {
+          "title": "Nuestros ritmos",
+          "paragraphs": [
+            "Estamos a tu disposición de lunes a viernes, de 9 h a 17 h. Las reuniones presenciales, siempre a horas convenidas."
+          ]
+        }
+      ]
     },
     {
       "type": "text",

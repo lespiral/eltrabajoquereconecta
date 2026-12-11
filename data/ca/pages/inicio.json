@@ -4,7 +4,7 @@
   "title": "El Treball que Reconnecta",
   "kicker": "El Treball que Reconnecta",
   "description": "Articles sobre el Treball que Reconnecta, el mètode de Joanna Macy per travessar en companyia allò que ens fa mal del món.",
-  "h1": "Del dolor pel món a l'acció amb esperança",
+  "h1": "Del dolor pel món a l'acció, amb Esperança Activa",
   "lead": "Un camí en quatre passos per transformar el malestar davant la crisi ecològica i social en energia per actuar, amb altres persones.",
   "cta": {
     "label": "Recórrer l'Espiral",
@@ -15,8 +15,8 @@
       "type": "text",
       "title": "Què és",
       "paragraphs": [
-        "El Treball que Reconnecta és un mètode que va desenvolupar Joanna Macy, amb altres persones, ==per ajudar-nos a convertir la desesperança i l'esgotament davant de les crisis socials i ecològiques en ganes i capacitat d'actuar.==",
-        "No demana ser optimista a la força. Parteix d'una cosa més senzilla: sentir el que ens passa, fer-ho amb altres persones i descobrir des d'aquí què volem fer."
+        "El Treball que Reconnecta és un mètode que va desenvolupar Joanna Macy ==per ajudar-nos a convertir la desesperança i l'esgotament davant de les crisis socials i ecològiques en ganes i capacitat d'actuar.==",
+        "Es tracta de sentir el que ens passa, connectar amb el col·lectiu i descobrir, des d'aquí, què volem fer."
       ]
     },
     {
@@ -27,19 +27,19 @@
         {
           "title": "Partir de l'agraïment",
           "paragraphs": [
-            "Comencem per allò que sosté la vida: el que agraïm i el que ens dona força. Des d'aquí és més fàcil mirar allò difícil."
+            "Comencem per allò que ens sosté: el que agraïm i el que ens dona força. Des d'aquí és més fàcil mirar allò difícil."
           ]
         },
         {
           "title": "Honorar el nostre dolor pel món",
           "paragraphs": [
-            "Fem lloc al dolor, la ràbia, la por i la tristesa que sentim davant del que li passa al món. Compartit i acompanyat, aquest dolor deixa d'aïllar-nos."
+            "Fem lloc al dolor, la ràbia, la por i la tristesa que sentim davant del que li passa. Compartit i acompanyat, aquest dolor deixa d'aïllar-nos."
           ]
         },
         {
           "title": "Veure amb ulls nous",
           "paragraphs": [
-            "Canviem la mirada: ens sabem part d'una xarxa de vida més àmplia i descobrim que no estem sols ni soles."
+            "Canviem la mirada: ens sabem part d'una xarxa més àmplia i descobrim que no estem sols ni soles."
           ]
         },
         {
@@ -59,7 +59,7 @@
       "id": "recursos",
       "label": "Recursos",
       "title": "Per practicar i per ==llegir==",
-      "lead": "Pràctiques guiades per fer sol o en grup, i articles per entrar al mètode amb calma.",
+      "lead": "Pràctiques guiades per fer sol o en grup, i articles per conèixer i experimentar El Treball que Reconnecta.",
       "button": "Anar a Recursos"
     },
     {
@@ -67,7 +67,7 @@
       "id": "propostes",
       "label": "Propostes d'Elara Social",
       "title": "Propostes per viure-ho acompanyat",
-      "intro": "Elara Social acompanya persones i també equips, col·lectius i comunitats. Les dates i condicions actualitzades són a la seva web.",
+      "intro": "Des d'Elara Social acompanyem persones i també equips, col·lectius i comunitats.",
       "groups": [
         {
           "id": "persones",
@@ -80,7 +80,7 @@
               "kicker": "Una sessió o diverses",
               "title": "Taller o cicle en grup",
               "paragraphs": [
-                "Un espai en grup per reconnectar amb la vida, fer lloc al que fa mal i trobar petits passos per actuar plegats. S'ofereix com a taller d'una sessió o com a cicle de trobades. No cal experiència prèvia i no és teràpia."
+                "Un espai en grup per reconnectar amb la vida, fer lloc al que fa mal i trobar petits passos per actuar plegats. S'ofereix com a taller d'una sessió o com a cicle de trobades."
               ],
               "href": "https://elarasocial.com/el-treball-que-reconnecta/",
               "link": "Veure el taller i el cicle a Elara Social",
@@ -90,7 +90,7 @@
               "kicker": "En grup · amb continuïtat",
               "title": "Grup regular",
               "paragraphs": [
-                "Un grup que es troba cada mes o cada quinze dies per aturar-nos, reconnectar amb la vida i sostenir-nos entre tots i totes, cadascú al seu ritme. No cal experiència prèvia i no és teràpia."
+                "Un grup que es troba cada mes o cada quinze dies per aturar-nos, reconnectar amb la vida i sostenir-nos entre tots i totes, cadascú al seu ritme."
               ],
               "href": "https://elarasocial.com/grup-regular-de-el-treball-que-reconnecta/",
               "link": "Veure el grup regular a Elara Social",
@@ -100,7 +100,7 @@
               "kicker": "Individual",
               "title": "Acompanyament individual",
               "paragraphs": [
-                "Una mentoria vivencial, en línia o presencial, per passar del malestar a una acció amb sentit. Tu marques el ritme i el procés és confidencial. No és teràpia."
+                "Una mentoria vivencial, en línia o presencial, per passar del malestar a una acció amb sentit. Tu marques el ritme i el procés és confidencial."
               ],
               "href": "https://elarasocial.com/acompanyament-individual/",
               "link": "Veure l'acompanyament individual a Elara Social",
@@ -144,17 +144,42 @@
       "style": "care",
       "title": "Cuidar el ritme",
       "paragraphs": [
-        "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional."
-      ]
+        "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional. Si necessites un suport més terapèutic, a L'Espiral —psicòlegs i terapeutes— podem acompanyar-te."
+      ],
+      "contact": {
+        "site": {
+          "label": "www.lespiral.cat",
+          "href": "https://www.lespiral.cat"
+        },
+        "email": "lespiral@lespiral.cat",
+        "phone": {
+          "label": "626 627 124",
+          "href": "tel:+34626627124"
+        }
+      }
     },
     {
       "type": "cta",
       "title": "Parlem?",
       "paragraphs": [
-        "Si vols saber-ne més o proposar una col·laboració, escriu-me."
+        "Parlem sense compromís."
       ],
-      "path": "ca/contacte/",
-      "button": "Escriu-me"
+      "buttons": [
+        {
+          "label": "Escriu-nos",
+          "href": "mailto:esperanza.activa@elarasocial.com"
+        },
+        {
+          "label": "WhatsApp",
+          "href": "https://wa.me/34672863202",
+          "external": true,
+          "style": "ghost"
+        }
+      ],
+      "more": {
+        "label": "Veure totes les dades de contacte",
+        "path": "ca/contacte/"
+      }
     }
   ],
   "tab_title": "El Treball que Reconnecta · el mètode de Joanna Macy en català",

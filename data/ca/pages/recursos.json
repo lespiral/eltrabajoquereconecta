@@ -46,8 +46,19 @@
       "style": "care",
       "title": "Cuidar el ritme",
       "paragraphs": [
-        "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional."
-      ]
+        "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. No substitueix la psicoteràpia ni l'acompanyament professional. Si necessites un suport més terapèutic, a L'Espiral —psicòlegs i terapeutes— podem acompanyar-te."
+      ],
+      "contact": {
+        "site": {
+          "label": "www.lespiral.cat",
+          "href": "https://www.lespiral.cat"
+        },
+        "email": "lespiral@lespiral.cat",
+        "phone": {
+          "label": "626 627 124",
+          "href": "tel:+34626627124"
+        }
+      }
     }
   ]
 }

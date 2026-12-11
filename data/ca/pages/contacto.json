@@ -1,18 +1,55 @@
 {
   "slug": "contacte",
   "title": "Contacte",
-  "kicker": "Escriu-me",
-  "description": "Com contactar amb El Treball que Reconnecta: per correu electrònic, per saber-ne més o proposar una col·laboració.",
-  "lead": "Si vols saber-ne més, comentar-me alguna cosa sobre una pràctica o proposar una col·laboració, escriu-me.",
+  "kicker": "Parlem",
+  "description": "Com contactar amb El Treball que Reconnecta: per correu electrònic, telèfon o WhatsApp, sense cap compromís.",
+  "lead": "Parlem sense cap compromís. Explica'ns què necessites, ja sigui per a tu o per al teu equip, col·lectiu o comunitat.",
   "sections": [
     {
-      "type": "cta",
-      "title": "Correu electrònic",
+      "type": "contact",
       "paragraphs": [
-        "Aquesta és l'adreça de contacte de la web."
+        "Tant si tens clara la teva necessitat com si només vols fer-nos una consulta prèvia, escriu-nos o truca'ns."
       ],
-      "href": "mailto:esperanza.activa@elarasocial.com",
-      "button": "esperanza.activa@elarasocial.com"
+      "buttons": [
+        {
+          "label": "Escriu-nos",
+          "href": "mailto:esperanza.activa@elarasocial.com"
+        },
+        {
+          "label": "WhatsApp",
+          "href": "https://wa.me/34672863202",
+          "external": true,
+          "style": "ghost"
+        }
+      ],
+      "phone": {
+        "before": "O truca'ns al ",
+        "label": "672 86 32 02",
+        "href": "tel:+34672863202",
+        "after": "."
+      },
+      "email": {
+        "before": "Correu electrònic: ",
+        "address": "esperanza.activa@elarasocial.com"
+      }
+    },
+    {
+      "type": "cards",
+      "plain": true,
+      "items": [
+        {
+          "title": "El nostre espai (físic i virtual)",
+          "paragraphs": [
+            "Ens trobaràs al C/ Jaume Casanovas 177, Local 2 (El Prat de Llobregat). També treballem en línia."
+          ]
+        },
+        {
+          "title": "Els nostres ritmes",
+          "paragraphs": [
+            "Som a la teva disposició de dilluns a divendres, de 9 h a 17 h. Les reunions presencials, sempre a hores convingudes."
+          ]
+        }
+      ]
     },
     {
       "type": "text",
