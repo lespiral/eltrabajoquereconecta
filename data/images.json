@@ -97,34 +97,34 @@
       1536
     ]
   },
-  "offer-room": {
+  "offer-taller": {
     "widths": [
-      480,
-      900
+      640,
+      1280
     ],
     "ratio": [
-      2752,
-      1536
+      2720,
+      1530
     ]
   },
-  "offer-coffee": {
+  "offer-grupo": {
     "widths": [
-      480,
-      900
+      640,
+      1280
     ],
     "ratio": [
-      2752,
-      1536
+      2720,
+      1530
     ]
   },
-  "offer-talk": {
+  "offer-individual": {
     "widths": [
-      480,
-      900
+      640,
+      1280
     ],
     "ratio": [
-      2752,
-      1536
+      2720,
+      1530
     ]
   }
 }

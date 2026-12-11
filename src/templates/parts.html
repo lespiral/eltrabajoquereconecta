@@ -210,7 +210,7 @@
   <ul class="offers__grid" data-rs>
     {% for c in s["items"] %}{% set im = images[c.image] %}
     <li class="ocard rs-card"><article>
-      <div class="ocard__img"><img src="{{ aroot }}assets/img/fotos/{{ c.image }}-900.webp" srcset="{% for w in im.widths %}{{ aroot }}assets/img/fotos/{{ c.image }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="(max-width: 700px) 100vw, 400px" alt="" width="900" height="{{ (900 * im.ratio[1] / im.ratio[0])|round|int }}" loading="lazy" decoding="async"><span class="ocard__tag">{{ c.kicker }}</span></div>
+      <div class="ocard__img"><img src="{{ aroot }}assets/img/fotos/{{ c.image }}-{{ im.widths[-1] }}.webp" srcset="{% for w in im.widths %}{{ aroot }}assets/img/fotos/{{ c.image }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="(max-width: 700px) 100vw, 400px" alt="" width="{{ im.widths[-1] }}" height="{{ (im.widths[-1] * im.ratio[1] / im.ratio[0])|round|int }}" loading="lazy" decoding="async"><span class="ocard__tag">{{ c.kicker }}</span></div>
       <div class="ocard__strip" aria-hidden="true"></div>
       <div class="ocard__body">
         <h3>{{ c.title }}</h3>

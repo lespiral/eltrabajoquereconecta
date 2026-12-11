@@ -10,7 +10,7 @@ OUT = ROOT / "src" / "img" / "fotos"
 # nom net → (fitxer original del Drive, amplades)
 HEAD = [480, 720, 960, 1600]
 CARD = [480, 720]
-OFFER = [480, 900]  # doc 91: targetes de «Propuestas» (≈900 px, ≤120 KB)
+OFFER = [640, 1280]  # doc 93: targetes de «Propuestas» (640 i 1280 px)
 NOMS = {
     "park-path": ("Person_standing_at_park_path_427aa0ee_2K.jpg", HEAD),
     "river-bench": ("Person_sitting_by_river_d7b19248_2K.jpg", HEAD),
@@ -21,9 +21,9 @@ NOMS = {
     "article-facilito": ("elara-articles-facilito-tqr.jpg", CARD),
     "cafe-terrace": ("Person_sitting_at_café_terrace_c238e7c7_2K.jpg", CARD),
     "bus-stop": ("People_waiting_at_bus_stop_c9566236_2K.jpg", CARD),
-    "offer-room": ("People_sitting_in_community_room_56dc123b_2K.jpg", OFFER),
-    "offer-coffee": ("Four_people_having_coffee_break_ce716df7_2K.jpg", OFFER),
-    "offer-talk": ("People_having_serious_conversation_7e57b461_2K.jpg", OFFER),
+    "offer-taller": ("Adults_sitting_in_community_room_75786065.jpg", OFFER),
+    "offer-grupo": ("Adults_attending_therapy_group_m…_ec98c734.jpg", OFFER),  # el nom del Drive porta el punt suspensiu literal
+    "offer-individual": ("Two_adults_sitting_in_therapy_94dd84c7.jpg", OFFER),
 }
 src = Path(sys.argv[1])
 OUT.mkdir(parents=True, exist_ok=True)

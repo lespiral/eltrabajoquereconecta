@@ -75,7 +75,7 @@
           ],
           "href": "https://elarasocial.com/el-treball-que-reconnecta/",
           "link": "Veure el taller i el cicle a Elara Social",
-          "image": "offer-room"
+          "image": "offer-taller"
         },
         {
           "kicker": "En grup · amb continuïtat",
@@ -85,7 +85,7 @@
           ],
           "href": "https://elarasocial.com/grup-regular-de-el-treball-que-reconnecta/",
           "link": "Veure el grup regular a Elara Social",
-          "image": "offer-coffee"
+          "image": "offer-grupo"
         },
         {
           "kicker": "Individual",
@@ -95,7 +95,7 @@
           ],
           "href": "https://elarasocial.com/acompanyament-individual/",
           "link": "Veure l'acompanyament individual a Elara Social",
-          "image": "offer-talk"
+          "image": "offer-individual"
         }
       ],
       "id": "propostes"
