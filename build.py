@@ -25,7 +25,7 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 DATA, SRC, OUT = ROOT / "data", ROOT / "src", ROOT / "docs"
 PENDENT = re.compile(r"\[(?:PENDENT|Per confirmar)[^\]]*\]")
-SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "stages", "loop", "origin", "compare", "quote", "moves", "elara", "caminos", "resources", "resgrid", "offers"}
+SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "stages", "loop", "origin", "compare", "quote", "moves", "elara", "caminos", "resources", "resgrid", "offers", "mirada", "team"}
 COLLECTIONS = {"articles": "article", "practices": "practice"}
 errors, warnings = [], []
 

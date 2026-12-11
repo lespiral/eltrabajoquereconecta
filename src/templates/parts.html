@@ -220,6 +220,30 @@
     </article></li>{% endfor %}
   </ul>
 </div></section>
+{% elif s.type == "mirada" %}
+<section class="mirada" id="{{ s.id }}"><div class="mirada__in">
+  <div class="mirada__text">
+    {% call ttl(s.title, s.label) %}{% for p in s.paragraphs %}<p class="mirada__p rs-up">{{ p }}</p>{% endfor %}{% endcall %}
+  </div>
+  <div class="mirada__vis" aria-hidden="true">
+    <ul class="mirada__pills">{% for x in s.pills %}<li class="mp{{ loop.index }}">{{ x }}</li>{% endfor %}</ul>
+    {% include "_braid.html" %}
+    <p class="mirada__cap">{{ s.caption }}</p>
+  </div>
+</div></section>
+{% elif s.type == "team" %}
+<section class="team" id="{{ s.id }}"><div class="team__in">
+  {% call ttl(s.title, s.label) %}<p class="team__intro rs-up">{{ s.intro }}</p>{% endcall %}
+  <ul class="team__grid" data-rs>
+    {% for c in s["items"] %}
+    <li class="tcard rs-card"><article>
+      <img class="tcard__img" src="{{ aroot }}assets/img/equipo/{{ c.photo }}-320.webp" alt="{{ c.alt }}" width="320" height="320" loading="lazy" decoding="async">
+      <div class="tcard__strip" aria-hidden="true"></div>
+      <div class="tcard__body"><h3>{{ c.name }}</h3><p class="tcard__role">{{ c.role }}</p><p>{{ c.bio }}</p></div>
+    </article></li>{% endfor %}
+  </ul>
+  <p class="team__btn"><a class="pill" href="{{ s.button.href }}" target="_blank" rel="noopener">{{ s.button.label }}<svg class="pill__ext" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span></a></p>
+</div></section>
 {% elif s.type == "steps" %}
 <section class="sec" id="{{ s.id }}"><div class="wrap">
   {% if s.title %}{{ ttl(s.title) }}{% endif %}

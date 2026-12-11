@@ -21,6 +21,64 @@
         "path": "articulos/por-que-facilito-el-trabajo-que-reconecta/",
         "label": "Léelo en ¿Por qué facilito el Trabajo que Reconecta?"
       }
+    },
+    {
+      "type": "mirada",
+      "id": "mirada",
+      "label": "Mi mirada",
+      "title": "Una mirada que entrelaza varios caminos",
+      "paragraphs": [
+        "Mi mirada sobre El Trabajo que Reconecta está atravesada por mi trabajo y mis conocimientos en ==mindfulness, Gestalt, IFS y Movimiento Auténtico==.",
+        "Estos campos están presentes y se entrelazan con las prácticas que Joanna Macy nos dejó."
+      ],
+      "pills": [
+        "Mindfulness",
+        "Gestalt",
+        "IFS",
+        "Movimiento Auténtico"
+      ],
+      "caption": "…entrelazados con las prácticas de Joanna Macy"
+    },
+    {
+      "type": "team",
+      "id": "equipo",
+      "label": "Elara Social",
+      "title": "Un equipo que acompaña conmigo",
+      "intro": "Estas personas también forman parte de Elara Social y pueden acompañar algunos de los talleres y espacios que ofrecemos, tanto a nivel individual como en propuestas de grupo.",
+      "button": {
+        "label": "Conocer al equipo en Elara Social",
+        "href": "https://elarasocial.com/es/sobre-nosotros/#equipo"
+      },
+      "items": [
+        {
+          "photo": "anna-vinas",
+          "name": "Anna Viñas",
+          "role": "Cofundadora de L’Espiral.",
+          "bio": "Terapeuta Gestalt (miembro adherente de la AETG), con formación en Psicoterapia Integrativa (programa SAT) y en psicología y psicopatología del posparto. Formada también en Yoga y Meditación para el Embarazo y el Posparto. Licenciada en Humanidades y Periodismo.",
+          "alt": "Retrato de Anna Viñas"
+        },
+        {
+          "photo": "montse-molina",
+          "name": "Montse Molina",
+          "role": "Psicopedagoga y terapeuta Gestalt y corporal integrativa.",
+          "bio": "Máster en Psicología Infanto-juvenil, y formada en Terapia Gestalt aplicada a la Infancia y la Adolescencia, en Terapia Sistémica Relacional y en Psicoterapia Integrativa (programa SAT). Formadora en el ámbito de la educación humanista.",
+          "alt": "Retrato de Montse Molina"
+        },
+        {
+          "photo": "elvira-abad",
+          "name": "Elvira Abad",
+          "role": "Psicóloga sanitaria (col. 13460) y terapeuta Gestalt.",
+          "bio": "Máster en Psicogerontología y Neurociencias Aplicadas. Coordinadora del Grupo de Trabajo de Personas Mayores del COPC (Área de Intervención Social) y docente de Atención a la Dependencia (SAD). Formada también en Risoterapia y Acompañamiento a la Muerte.",
+          "alt": "Retrato de Elvira Abad"
+        },
+        {
+          "photo": "cecilia-cristaldi",
+          "name": "Cecilia Cristaldi",
+          "role": "Psicóloga formada en terapia sistémica, Gestalt y coaching.",
+          "bio": "Combina psicología y coaching, en sesiones individuales y en grupo, y acompaña a las personas para que reconozcan su potencial y avancen hacia sus objetivos.",
+          "alt": "Retrato de Cecilia Cristaldi"
+        }
+      ]
     }
   ]
 }
