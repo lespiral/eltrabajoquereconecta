@@ -245,3 +245,6 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Truc: main el toquen altres xats mentre es fa la còpia; fixar la còpia a un commit i tornar a comparar amb la web abans d'acabar.
 - Pendents que surten del protocol: copiar la zona DNS directament del panell de SWPanel; comprovar en viu que el .cat redirigeix a /ca/ (el .cat es MANTÉ i es renova, decisió de l'Aleix l'11/12/2026, confirmada de nou en aquest xat: NO desmarcar l'autorenovació); Bing Webmaster Tools; actualitzar el README (diu «repositori acabat de crear»); correu d'accés a SWPanel/GitHub i on és la contrasenya (Mapa digital).
 - El ZIP es va refer a les 20:27 (MD5 4d409d27fb8eec18be57ffce33a9c1a9, 13.214.288 bytes) per corregir el .cat; el Google Doc del protocol també es va tornar a crear (la primera versió, amb el .cat «a caducar», és a la paperera de Drive).
+
+## SEO/IA PUBLICAT (11/12/2026 ~20:50)
+- Aleix va dir «publica»: `seo-ia` fusionada a main (0a9e737), desplegat i verificat en directe (/feed.xml, /ca/feed.xml, JSON-LD a /quien-soy/). Pendent: Bing Webmaster Tools, política de bots d'IA, sameAs, alt d'imatges decoratives, recomprovar el sitemap a Search Console.
