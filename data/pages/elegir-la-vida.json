@@ -1,0 +1,338 @@
+{
+  "title": "Elegir la vida cuando el mundo tiembla",
+  "h1": "Elegir la vida cuando el mundo tiembla",
+  "slug": "recursos/elegir-la-vida-cuando-el-mundo-tiembla",
+  "template": "practica.html",
+  "section": "recursos",
+  "jsonld": "practice",
+  "og_type": "article",
+  "tab_title": "Elegir la vida cuando el mundo tiembla: práctica guiada de 3 pasos | El Trabajo que Reconecta",
+  "description": "Ejercicio breve de presencia en 3 pasos y 1 minuto para volver al cuerpo cuando las noticias y el cansancio pesan. Con la guía de Aleix Boronat.",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "og": {
+    "file": "practicas/elegir-la-vida-og.jpg",
+    "alt": "Mujer de unos cincuenta años esperando en una parada de autobús, con el móvil en la mano y la mirada baja, en una avenida con plátanos de sombra"
+  },
+  "practice": {
+    "kicker": "Práctica guiada · Para empezar",
+    "lead": "Seguimos contestando mensajes, cogiendo el metro y cumpliendo horarios, pero por debajo hay un cansancio sordo. Esta práctica te ayuda a notarlo y a volver al cuerpo, sin dejarte arrastrar por el desbordamiento.",
+    "by": {
+      "pre": "Por ",
+      "post": ", terapeuta gestalt, facilitador de El Trabajo que Reconecta · Actualizado el "
+    },
+    "buttons": {
+      "start": "Empezar la práctica",
+      "timer": "Pausa de 1 minuto"
+    },
+    "summary": {
+      "label": "En resumen",
+      "text": "Una práctica guiada de tres pasos y una pausa final de un minuto para notar el cansancio y volver al cuerpo. Se puede hacer sentada, de pie o en la parada del autobús, a tu ritmo."
+    },
+    "map": {
+      "label": "Mapa interior",
+      "switch_label": "Estado interior",
+      "what": "Qué pasa aquí:",
+      "states": [
+        {
+          "button": "Piloto automático",
+          "title": "Piloto automático",
+          "outer": "RUIDO Y URGENCIA",
+          "core": "Cuerpo blindado, en piloto automático",
+          "text": "Para protegernos de la incertidumbre y de las malas noticias, levantamos una coraza invisible. Seguimos siendo eficaces, pero perdemos sensibilidad: nos endurecemos, nos aislamos y nos agotamos por dentro."
+        },
+        {
+          "button": "Presencia",
+          "title": "Presencia viva",
+          "outer": "TRAMA VIVA COMPARTIDA",
+          "core": "Cuerpo poroso, arraigado y disponible",
+          "text": "Bajamos la coraza sin perder el eje. Nos dejamos tocar por la realidad y por el vínculo con otras personas, con la respiración amplia y el cuerpo arraigado."
+        }
+      ]
+    },
+    "practice": {
+      "kicker": "La práctica",
+      "title": "Llegar a ti en 3 pasos",
+      "lead": "Hoy basta con empezar a estar presente. Recorre este ejercicio guiado y termina con una pausa cronometrada de un minuto.",
+      "steps": [
+        {
+          "tab": "Paso 1 · El cuerpo",
+          "title": "1. Llegar al peso y a la respiración",
+          "caption": "Paso 1: contacto con el apoyo",
+          "text": "Quédate como estás y nota los puntos de contacto de tu cuerpo con la silla o el suelo. Observa el aire que entra y sale y deja caer un poco los hombros. Estás aquí, y ahora mismo puedes ir despacio."
+        },
+        {
+          "tab": "Paso 2 · El espacio",
+          "title": "2. Imaginar un espacio sencillo y quieto",
+          "caption": "Paso 2: abrir un espacio interior",
+          "text": "Sin esfuerzo, imagina que caminas hacia un claro o un rincón tranquilo. Nota cómo entras: con facilidad, con prudencia o con cierta distancia. Cualquier forma de llegar vale; observa cómo llegas hoy."
+        },
+        {
+          "tab": "Paso 3 · La pregunta",
+          "title": "3. Escuchar la pregunta sin prisa",
+          "caption": "Paso 3: reconocer lo que está vivo",
+          "text": "En el centro de ese espacio hay una pequeña llama, o una calidez, que representa lo que está vivo en ti. Deja que resuene suavemente una pregunta, sin obligarte a responderla con palabras: \"¿Qué significa para mí elegir la vida hoy?\""
+        }
+      ],
+      "prev": "Anterior",
+      "next": "Siguiente paso",
+      "to_timer": "Ir a la pausa de 1 minuto",
+      "note": "Si notar el cuerpo te incomoda, abre los ojos, mira a tu alrededor o apoya los pies con más fuerza. Puedes parar cuando quieras."
+    },
+    "timer": {
+      "label": "El gesto mínimo · 1 minuto",
+      "title": "¿Qué está vivo en mí ahora?",
+      "unit": "segundos",
+      "msgs": [
+        "Pulsa iniciar para regalarte sesenta segundos de pausa amable, sin tener que demostrar nada.",
+        "Nota los pies apoyados en el suelo. Deja que el peso del cuerpo descanse sin esfuerzo.",
+        "Observa la respiración tal como es ahora mismo. No hace falta alargarla, solo notarla.",
+        "Pregúntate con suavidad: ¿qué está vivo en mí ahora? Puede ser calma, cansancio o curiosidad.",
+        "Mueve ligeramente los dedos de las manos. Ya has empezado a llegar.",
+        "Pausa completada. Lleva esta presencia amable al resto de tu día."
+      ],
+      "start": "Iniciar pausa de 1 minuto",
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "again": "Volver a hacer el minuto",
+      "reset": "Reiniciar",
+      "nojs": "Esta pausa necesita JavaScript. Sin él, puedes hacer un minuto de calma a tu ritmo con los mismos pasos."
+    },
+    "start": {
+      "kicker": "El punto de partida",
+      "title": "El cuerpo lo sabe antes de que la mente encuentre las palabras",
+      "lead": "Vivimos en una época profundamente alterada. Aunque no siempre lo digamos, el cuerpo registra a cada momento la fragilidad de lo que nos rodea. Nos importa lo que pasa, y a menudo no sabemos cómo sostenerlo sin endurecernos.",
+      "scene": {
+        "label": "Escena cotidiana · Un martes cualquiera",
+        "title": "La presión bajo la superficie, en el vagón de metro",
+        "text": "Son las ocho de la mañana en la estación. Mientras esperas el metro con el café tibio en la mano, deslizas el dedo por la pantalla: titulares sobre la sequía, conflictos lejanos y la subida del alquiler en el barrio. Llegas a la oficina, saludas con una sonrisa automática y contestas veinte correos seguidos. Aparentemente todo funciona. Pero a media mañana notas los hombros subidos hasta las orejas, una respiración corta que no baja del pecho y una irritación sorda cuando alguien te pregunta \"¿Cómo estás?\". Detrás hay algo más que falta de sueño: el peso mudo de intentar aparentar que todo sigue igual mientras tu cuerpo percibe que el suelo se mueve."
+      },
+      "signs": [
+        {
+          "title": "Cansancio sin nombre",
+          "text": "Un cansancio que no se va durmiendo ocho horas, fruto de gastar energía constantemente en reprimir la inquietud."
+        },
+        {
+          "title": "Tensión muscular crónica",
+          "text": "Mandíbula apretada, nudo en la garganta o presión en el pecho: el cuerpo adopta una postura de defensa permanente."
+        },
+        {
+          "title": "Sentir menos para aguantar",
+          "text": "Al bloquear la tristeza o el miedo por el mundo, también cerramos sin querer la puerta a la alegría y a la ternura."
+        },
+        {
+          "title": "La llamada a elegir la vida",
+          "text": "Elegir la vida es permitirnos sentir lo real sin perder nuestro centro, con los pies en el suelo y sin heroísmos."
+        }
+      ]
+    },
+    "ways": {
+      "kicker": "Cuatro maneras de desconectar",
+      "title": "Cuatro maneras sutiles de no elegir la vida",
+      "lead": "Cuando la realidad pesa demasiado, activamos mecanismos de supervivencia: escudos antiguos que durante mucho tiempo nos han cuidado. Selecciona cada una de las cuatro para reconocerla y descubrir un gesto para probar.",
+      "q_label": "Pregunta brújula para hacerte hoy",
+      "s_label": "Cómo se ve en la calle",
+      "g_label": "Un gesto para probar",
+      "items": [
+        {
+          "tab": "Señal 01",
+          "name": "El cinismo",
+          "short": "Dureza disfrazada de lucidez",
+          "label": "Mecanismo de endurecimiento",
+          "heading": "El cinismo: confundir cerrarse con ser inteligente",
+          "text": "Es esa actitud elegante y desencantada que sentencia que \"nada cambiará nunca\" y que implicarse es de ingenuos. Nos protege de la decepción futura, pero a cambio nos corta el impulso vital y la capacidad de sorprendernos.",
+          "question": "¿Qué esperanza estoy ridiculizando para no arriesgarme a volver a sentir pena si las cosas no salen bien?",
+          "street": "En una cena de viernes, alguien propone montar una cooperativa de consumo en el barrio. Enseguida sueltas un comentario irónico: \"esto acabará como siempre, cuatro trabajando y el resto mirando\", y cierras la conversación antes de que empiece.",
+          "gesture": "Reconoce que tu sarcasmo es una parte cansada que intenta evitarte un desengaño. Prueba a decir \"no sé si funcionará, pero me gusta que lo intentemos\" y observa si se afloja la mandíbula."
+        },
+        {
+          "tab": "Señal 02",
+          "name": "Ir en piloto automático",
+          "short": "Funcionar sin estar",
+          "label": "Mecanismo de desconexión",
+          "heading": "Ir en piloto automático: funcionar sin estar",
+          "text": "Seguimos cumpliendo con todas las obligaciones laborales y familiares, pero como si miráramos nuestra propia vida a través de un cristal empañado. La cabeza va por un lado y el cuerpo queda deshabitado.",
+          "question": "¿En qué momento del día he dejado de notar que tengo pies, espalda y respiración?",
+          "street": "Haces el trayecto de vuelta a casa andando y, al llegar al portal, te das cuenta de que no recuerdas haber cruzado ningún semáforo ni haber visto la luz del atardecer, porque estabas atrapado en una lista mental de tareas.",
+          "gesture": "Detente delante de la puerta de casa antes de meter la llave. Nota el frío del metal en los dedos, deja que el peso del cuerpo baje hacia los talones y suspira largo antes de entrar."
+        },
+        {
+          "tab": "Señal 03",
+          "name": "El desbordamiento",
+          "short": "Parálisis por exceso de impacto",
+          "label": "Mecanismo de saturación",
+          "heading": "El desbordamiento: quedarse paralizado por el impacto",
+          "text": "Absorbemos tanto dolor y tanta información alarmante de golpe que nos sentimos colapsar. Aparece una impotencia pesada que nos impide tanto actuar como ofrecer ternura a nuestro entorno inmediato.",
+          "question": "¿Estoy intentando cargar sobre mis hombros un peso que pertenece a toda la humanidad?",
+          "street": "Un domingo por la tarde encadenas un vídeo tras otro sobre emergencias globales en el sofá. Acabas con un nudo en el estómago y tanta angustia que no tienes fuerzas ni para salir a dar una vuelta o llamar a un amigo.",
+          "gesture": "Cierra la pantalla y apoya las manos donde te resulte cómodo: en el pecho y el vientre, o en las rodillas. Recuerda que sentir pena por el mundo prueba que estás vinculado a él, y que no tienes que resolverlo todo hoy a solas. Elige un solo gesto pequeño y concreto, al alcance de tu mano."
+        },
+        {
+          "tab": "Señal 04",
+          "name": "La prisa constante",
+          "short": "Urgencia para no sentir miedo",
+          "label": "Mecanismo de huida hacia delante",
+          "heading": "La prisa constante: llenarse de urgencia para no sentir",
+          "text": "Nos volcamos en una actividad frenética —trabajar sin parar, apuntarnos a mil frentes o controlarlo todo— porque, si bajamos el ritmo, tememos encontrarnos cara a cara con la vulnerabilidad o el miedo.",
+          "question": "¿De qué emoción silenciosa huyo cada vez que me lleno la agenda hasta arriba?",
+          "street": "El sábado por la mañana, en lugar de descansar, empiezas a limpiar armarios compulsivamente, a contestar mensajes de trabajo y a organizar la semana siguiente con una sensación de alerta constante en el pecho.",
+          "gesture": "Date cinco minutos sentado en una silla, sin hacer nada, para observar el impulso de levantarte y comprobar que no pasa nada grave si paras un rato."
+        }
+      ]
+    },
+    "lab": {
+      "kicker": "Un laboratorio para jugar",
+      "title": "Sostener la realidad sin romperse ni huir",
+      "lead": "Elegir la vida es ampliar nuestro campo de presencia para que quepan el cansancio y el coraje. Experimenta con estos dos modelos interactivos.",
+      "m1": {
+        "kicker": "Modelo 1 · Capacidad de presencia",
+        "title": "El equilibrio entre coraza y disponibilidad",
+        "text": "Desplaza el control para observar cómo cambia lo que sientes cuando pasas de una reacción puramente defensiva a una escucha presente y arraigada.",
+        "label": "Capacidad de presencia",
+        "min": "100% coraza (cerrarse)",
+        "max": "100% presencia viva",
+        "breath": "Estado de la respiración",
+        "response": "Respuesta al mundo",
+        "states": [
+          {
+            "range": "Menos de 30 %",
+            "name": "Mucha defensa",
+            "breath": "Corta y alta, en el pecho",
+            "response": "Aislamiento y alerta",
+            "drawing": "La coraza ocupa casi todo el espacio interior"
+          },
+          {
+            "range": "30 % a 70 %",
+            "name": "Equilibrio dinámico",
+            "breath": "Pausada y observable",
+            "response": "Contacto prudente",
+            "drawing": "Hay espacio para que convivan el miedo y la curiosidad"
+          },
+          {
+            "range": "Más de 70 %",
+            "name": "Presencia arraigada",
+            "breath": "Amplia y abdominal",
+            "response": "Disponibilidad y vínculo",
+            "drawing": "Campo amplio: el dolor se puede sostener sin cerrarse"
+          }
+        ]
+      },
+      "m2": {
+        "kicker": "Modelo 2 · El péndulo",
+        "title": "El péndulo entre protección y apertura",
+        "buttons": [
+          "1. Escuchar la protección",
+          "2. Abrirse al contacto"
+        ],
+        "poles": [
+          "PROTECCIÓN · Límite y prudencia",
+          "APERTURA · Vínculo y escucha"
+        ],
+        "steps": [
+          {
+            "kicker": "Paso 1 · Honrar la resistencia",
+            "title": "La parte que se cierra también cuida",
+            "text": "Cuando notes escepticismo o cansancio, reconoce a la parte que te cuida para que no te quemes (\"veo que tienes miedo de sufrir\"): ya puede aflojar un poco la tensión."
+          },
+          {
+            "kicker": "Paso 2 · Invitar a la disponibilidad",
+            "title": "Abrir una pequeña rendija a lo que está vivo",
+            "text": "Una vez escuchada la protección, puedes notar qué más hay: quizá un poco de ternura, un suspiro honesto o la sensación de pertenecer a este tiempo. Los dos polos forman parte de la presencia."
+          }
+        ]
+      }
+    },
+    "daily": {
+      "kicker": "En el día a día",
+      "title": "Gestos mínimos para volver a pisar tierra",
+      "lead": "Elegir la vida empieza en los pequeños intersticios de la rutina, antes de tragarnos una noticia difícil o de correr hacia la siguiente tarea.",
+      "items": [
+        {
+          "kicker": "Por la mañana",
+          "title": "El cuerpo antes de la pantalla",
+          "text": "Antes de abrir los titulares o mirar los mensajes pendientes en la cama, apoya los pies planos en el suelo durante treinta segundos. Nota la temperatura del suelo y haz una exhalación completa. Recuerda a tu cuerpo que estás aquí, ahora, antes de entrar en el ruido del mundo.",
+          "anchor": "Ancla: sensación de peso y gravedad"
+        },
+        {
+          "kicker": "En movimiento",
+          "title": "Mirar un ser vivo en la calle",
+          "text": "Mientras caminas por tu barrio o esperas el autobús, levanta la vista y busca una forma de vida no humana: un plátano de sombra, un vencejo al atardecer, una planta en el balcón o el aire sobre la piel. Deja que te recuerde que formas parte de una trama más grande que el miedo.",
+          "anchor": "Ancla: pertenencia a la red viva"
+        },
+        {
+          "kicker": "En las relaciones",
+          "title": "Bajar el ritmo ante la otra persona",
+          "text": "En una conversación cotidiana —con quien te vende el pan, una compañera de trabajo o tu pareja—, detén la inercia de responder rápido. Escucha durante tres segundos sin preparar el argumento, reconociendo que esa persona también sostiene sus propias incertidumbres en estos tiempos.",
+          "anchor": "Ancla: humanidad compartida"
+        }
+      ]
+    },
+    "faq": {
+      "title": "Preguntas frecuentes sobre esta práctica",
+      "items": [
+        {
+          "q": "¿Qué es esta práctica guiada?",
+          "a": "Es un ejercicio breve de presencia en tres pasos, con una pausa final de un minuto. Sirve para notar el cansancio que arrastramos y volver al cuerpo cuando las noticias y el ritmo diario pesan."
+        },
+        {
+          "q": "¿Cuánto dura y cómo se hace?",
+          "a": "Lleva unos minutos: lees los tres pasos a tu ritmo y terminas con un minuto cronometrado. Puedes hacerla sentada, de pie o esperando el autobús, a solas o en grupo."
+        },
+        {
+          "q": "¿Qué hago si notar el cuerpo me resulta incómodo?",
+          "a": "Abre los ojos, mira a tu alrededor o apoya los pies con más fuerza. Puedes parar cuando quieras y retomarla otro día."
+        },
+        {
+          "q": "¿Qué relación tiene con El Trabajo que Reconecta?",
+          "a": "El Trabajo que Reconecta es un método que desarrolló Joanna Macy para ayudarnos a sentir lo que nos pasa ante el estado del mundo y a actuar desde ahí. Esta práctica es una puerta de entrada: ayuda a llegar al cuerpo antes de recorrer las etapas de la Espiral.",
+          "links": [
+            {
+              "text": "El Trabajo que Reconecta",
+              "page": "inicio",
+              "anchor": "que-es"
+            },
+            {
+              "text": "Espiral",
+              "page": "espiral"
+            }
+          ]
+        },
+        {
+          "q": "¿Dónde puedo encontrar más apoyo?",
+          "a": "Si necesitas un apoyo más terapéutico, los psicólogos y terapeutas de L'Espiral podemos acompañarte. Escríbenos a lespiral@lespiral.cat o llama al 626 627 124.",
+          "links": [
+            {
+              "text": "lespiral@lespiral.cat",
+              "href": "mailto:lespiral@lespiral.cat"
+            },
+            {
+              "text": "626 627 124",
+              "href": "tel:+34626627124"
+            }
+          ]
+        }
+      ]
+    },
+    "close": {
+      "quote": "Hoy me basta con empezar a estar presente.",
+      "to_spiral": "Seguir con La Espiral",
+      "to_resources": "Volver a Recursos",
+      "more_label": "Para seguir leyendo",
+      "more": [
+        {
+          "page": "inicio",
+          "anchor": "que-es",
+          "label": "Qué es El Trabajo que Reconecta"
+        },
+        {
+          "page": "esperanza-activa",
+          "label": "Esperanza Activa"
+        },
+        {
+          "page": "contacto",
+          "label": "Contacto"
+        }
+      ]
+    }
+  }
+}

@@ -14,19 +14,26 @@
 </svg>{% endmacro %}
 {# Targeta de Recursos (doc 90): imatge 16/9, etiqueta, títol, text i peu. Sense article real = «Próximamente» (no és enllaç). #}
 {% macro rcard(c, aroot, hl='h3', sizes='(max-width: 760px) 290px, 440px') %}
-{% set im = images[c.image] %}
-{% set real = c.article and art_links[c.article] %}
+{% set im = images[c.image] if c.image else none %}
+{% set real = (c.article and art_links[c.article]) or (c.page and {"title": c.title, "path": pp[c.page]}) %}
 {% set ttl = c.title or (real and real.title) %}
 <article class="rcard__a{% if not real %} rcard__a--soon{% endif %}">
+  {% if c.photo %}{# targeta amb foto pròpia (3:2) i alt descriptiu: pràctica guiada del doc 96 #}
+  <div class="rcard__img rcard__img--32">
+    <img src="{{ aroot }}assets/img/{{ c.photo.src }}-{{ c.photo.widths[-1] }}.webp" srcset="{% for w in c.photo.widths %}{{ aroot }}assets/img/{{ c.photo.src }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}" alt="{{ c.photo.alt }}" width="{{ c.photo.widths[-1] }}" height="{{ (c.photo.widths[-1] * 2 / 3)|round|int }}" loading="lazy" decoding="async">
+    {% if c.badge %}<span class="rcard__tag">{{ c.badge }}</span>{% endif %}
+  </div>
+  {% else %}
   <div class="rcard__img">
     <img src="{{ aroot }}assets/img/fotos/{{ c.image }}-720.webp" srcset="{% for w in im.widths if w <= 720 %}{{ aroot }}assets/img/fotos/{{ c.image }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}" alt="" width="720" height="{{ (720 * im.ratio[1] / im.ratio[0])|round|int }}" loading="lazy" decoding="async">
     {% if not real %}<span class="rcard__veil" aria-hidden="true"><span class="rcard__badge">{{ site.resources.soon }}</span></span>{% endif %}
   </div>
+  {% endif %}
   <div class="rcard__body">
     <p class="rcard__k">{{ c.label }}</p>
     <{{ hl }} class="rcard__t">{{ ttl }}</{{ hl }}>
     <p class="rcard__p">{{ c.text }}</p>
-    {% if real %}<p class="rcard__f"><a class="rcard__more" href="{{ aroot }}{{ real.path }}">{{ site.resources.read }}<span class="sr-only">: {{ ttl }}</span></a></p>
+    {% if real %}<p class="rcard__f"><a class="rcard__more" href="{{ aroot }}{{ real.path }}">{{ c.link or site.resources.read }}<span class="sr-only">: {{ ttl }}</span></a></p>
     {% else %}<p class="rcard__f rcard__f--soon">{{ site.resources.soon }}</p>{% endif %}
   </div>
 </article>

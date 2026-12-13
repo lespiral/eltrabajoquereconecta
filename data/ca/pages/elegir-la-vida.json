@@ -1,0 +1,338 @@
+{
+  "title": "Escollir la vida quan el món tremola",
+  "h1": "Escollir la vida quan el món tremola",
+  "slug": "recursos/escollir-la-vida-quan-el-mon-tremola",
+  "template": "practica.html",
+  "section": "recursos",
+  "jsonld": "practice",
+  "og_type": "article",
+  "tab_title": "Escollir la vida quan el món tremola: pràctica guiada de 3 passos | El Treball que Reconnecta",
+  "description": "Exercici breu de presència en 3 passos i 1 minut per tornar al cos quan les notícies i el cansament pesen. Amb la guia d'Aleix Boronat.",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "og": {
+    "file": "practicas/elegir-la-vida-og.jpg",
+    "alt": "Dona d'uns cinquanta anys esperant en una parada d'autobús, amb el mòbil a la mà i la mirada baixa, en una avinguda amb plàtans d'ombra"
+  },
+  "practice": {
+    "kicker": "Pràctica guiada · Per començar",
+    "lead": "Continuem contestant missatges, agafant el metro i complint horaris, però per sota hi ha un cansament sord. Aquesta pràctica t'ajuda a notar-lo i a tornar al cos, sense deixar-te arrossegar pel desbordament.",
+    "by": {
+      "pre": "Per ",
+      "post": ", terapeuta gestalt i facilitador d'El Treball que Reconnecta · Actualitzat el "
+    },
+    "buttons": {
+      "start": "Començar la pràctica",
+      "timer": "Pausa d'1 minut"
+    },
+    "summary": {
+      "label": "En resum",
+      "text": "Una pràctica guiada de tres passos i una pausa final d'un minut per notar el cansament i tornar al cos. Es pot fer asseguda, dempeus o a la parada de l'autobús, al teu ritme."
+    },
+    "map": {
+      "label": "Mapa interior",
+      "switch_label": "Estat interior",
+      "what": "Què passa aquí:",
+      "states": [
+        {
+          "button": "Pilot automàtic",
+          "title": "Pilot automàtic",
+          "outer": "SOROLL I URGÈNCIA",
+          "core": "Cos blindat, en pilot automàtic",
+          "text": "Per protegir-nos de la incertesa i de les males notícies, aixequem una cuirassa invisible. Continuem sent eficaços, però perdem sensibilitat: ens endurim, ens aïllem i ens esgotem per dins."
+        },
+        {
+          "button": "Presència",
+          "title": "Presència viva",
+          "outer": "TRAMA VIVA COMPARTIDA",
+          "core": "Cos porós, arrelat i disponible",
+          "text": "Baixem la cuirassa sense perdre l'eix. Ens deixem tocar per la realitat i pel vincle amb altres persones, amb la respiració àmplia i el cos arrelat."
+        }
+      ]
+    },
+    "practice": {
+      "kicker": "La pràctica",
+      "title": "Arribar a tu en 3 passos",
+      "lead": "Avui n'hi ha prou amb començar a ser-hi present. Recorre aquest exercici guiat i acaba amb una pausa cronometrada d'un minut.",
+      "steps": [
+        {
+          "tab": "Pas 1 · El cos",
+          "title": "1. Arribar al pes i a la respiració",
+          "caption": "Pas 1: contacte amb el suport",
+          "text": "Queda't com estàs i nota els punts de contacte del teu cos amb la cadira o el terra. Observa l'aire que entra i surt i deixa caure una mica les espatlles. Ets aquí, i ara mateix pots anar a poc a poc."
+        },
+        {
+          "tab": "Pas 2 · L'espai",
+          "title": "2. Imaginar un espai senzill i quiet",
+          "caption": "Pas 2: obrir un espai interior",
+          "text": "Sense esforç, imagina que camines cap a un clar o un racó tranquil. Nota com hi entres: amb facilitat, amb prudència o amb una certa distància. Qualsevol manera d'arribar-hi val; observa com hi arribes avui."
+        },
+        {
+          "tab": "Pas 3 · La pregunta",
+          "title": "3. Escoltar la pregunta sense pressa",
+          "caption": "Pas 3: reconèixer el que està viu",
+          "text": "Al centre d'aquest espai hi ha una petita flama, o una escalfor, que representa el que està viu en tu. Deixa que ressoni suaument una pregunta, sense obligar-te a respondre-la amb paraules: \"Què significa per a mi escollir la vida avui?\""
+        }
+      ],
+      "prev": "Anterior",
+      "next": "Següent pas",
+      "to_timer": "Anar a la pausa d'1 minut",
+      "note": "Si notar el cos et resulta incòmode, obre els ulls, mira al teu voltant o recolza els peus amb més força. Pots parar quan vulguis."
+    },
+    "timer": {
+      "label": "El gest mínim · 1 minut",
+      "title": "Què està viu en mi ara?",
+      "unit": "segons",
+      "msgs": [
+        "Prem iniciar per regalar-te seixanta segons de pausa amable, sense haver de demostrar res.",
+        "Nota els peus recolzats a terra. Deixa que el pes del cos descansi sense esforç.",
+        "Observa la respiració tal com és ara mateix. No cal allargar-la, només notar-la.",
+        "Pregunta't amb suavitat: què està viu en mi ara? Pot ser calma, cansament o curiositat.",
+        "Mou lleugerament els dits de les mans. Ja has començat a arribar.",
+        "Pausa completada. Porta aquesta presència amable a la resta del teu dia."
+      ],
+      "start": "Iniciar pausa d'1 minut",
+      "pause": "Pausar",
+      "resume": "Reprendre",
+      "again": "Tornar a fer el minut",
+      "reset": "Reiniciar",
+      "nojs": "Aquesta pausa necessita JavaScript. Sense, pots fer un minut de calma al teu ritme amb els mateixos passos."
+    },
+    "start": {
+      "kicker": "El punt de partida",
+      "title": "El cos ho sap abans que la ment trobi les paraules",
+      "lead": "Vivim en una època profundament alterada. Encara que no sempre ho diguem, el cos registra a cada moment la fragilitat del que ens envolta. Ens importa el que passa, i sovint no sabem com sostenir-ho sense endurir-nos.",
+      "scene": {
+        "label": "Escena quotidiana · Un dimarts qualsevol",
+        "title": "La pressió sota la superfície, al vagó de metro",
+        "text": "Són les vuit del matí a l'estació. Mentre esperes el metro amb el cafè tebi a la mà, llisques el dit per la pantalla: titulars sobre la sequera, conflictes llunyans i la pujada del lloguer al barri. Arribes a l'oficina, saludes amb un somriure automàtic i contestes vint correus seguits. Aparentment tot funciona. Però a mitja matinada notes les espatlles pujades fins a les orelles, una respiració curta que no baixa del pit i una irritació sorda quan algú et pregunta \"Com estàs?\". Hi ha alguna cosa més que manca de son: el pes mut d'intentar aparentar que tot continua igual mentre el teu cos percep que el terra es mou."
+      },
+      "signs": [
+        {
+          "title": "Cansament sense nom",
+          "text": "Un cansament que no se'n va dormint vuit hores, fruit de gastar energia constantment en reprimir la inquietud."
+        },
+        {
+          "title": "Tensió muscular crònica",
+          "text": "Mandíbula serrada, nus a la gola o pressió al pit: el cos adopta una postura de defensa permanent."
+        },
+        {
+          "title": "Sentir menys per aguantar",
+          "text": "En bloquejar la tristesa o la por pel món, també tanquem sense voler la porta a l'alegria i a la tendresa."
+        },
+        {
+          "title": "La crida a escollir la vida",
+          "text": "Escollir la vida és permetre'ns sentir el que és real sense perdre el nostre centre, amb els peus a terra i sense heroismes."
+        }
+      ]
+    },
+    "ways": {
+      "kicker": "Quatre maneres de desconnectar",
+      "title": "Quatre maneres subtils de no escollir la vida",
+      "lead": "Quan la realitat pesa massa, activem mecanismes de supervivència: escuts antics que durant molt de temps ens han cuidat. Selecciona cada una de les quatre per reconèixer-la i descobrir un gest per provar.",
+      "q_label": "Pregunta brúixola per fer-te avui",
+      "s_label": "Com es veu al carrer",
+      "g_label": "Un gest per provar",
+      "items": [
+        {
+          "tab": "Senyal 01",
+          "name": "El cinisme",
+          "short": "Duresa disfressada de lucidesa",
+          "label": "Mecanisme d'enduriment",
+          "heading": "El cinisme: confondre tancar-se amb ser intel·ligent",
+          "text": "És aquesta actitud elegant i desencantada que sentencia que \"res no canviarà mai\" i que implicar-se és cosa d'ingenus. Ens protegeix de la decepció futura, però a canvi ens talla l'impuls vital i la capacitat de sorprendre'ns.",
+          "question": "Quina esperança estic ridiculitzant per no arriscar-me a tornar a sentir pena si les coses no surten bé?",
+          "street": "En un sopar de divendres, algú proposa muntar una cooperativa de consum al barri. A l'instant deixes anar un comentari irònic: \"això acabarà com sempre, quatre treballant i la resta mirant\", i tanques la conversa abans que comenci.",
+          "gesture": "Reconeix que el teu sarcasme és una part cansada que intenta estalviar-te un desengany. Prova de dir \"no sé si funcionarà, però m'agrada que ho intentem\" i observa si s'afluixa la mandíbula."
+        },
+        {
+          "tab": "Senyal 02",
+          "name": "Anar en pilot automàtic",
+          "short": "Funcionar sense ser-hi",
+          "label": "Mecanisme de desconnexió",
+          "heading": "Anar en pilot automàtic: funcionar sense ser-hi",
+          "text": "Continuem complint amb totes les obligacions laborals i familiars, però com si miréssim la nostra vida a través d'un vidre entelat. El cap va per un costat i el cos queda deshabitat.",
+          "question": "En quin moment del dia he deixat de notar que tinc peus, esquena i respiració?",
+          "street": "Tornes a casa caminant i, en arribar al portal, t'adones que no recordes haver creuat cap semàfor ni haver vist la llum de la tarda, perquè estaves atrapat en una llista mental de tasques.",
+          "gesture": "Atura't davant de la porta de casa abans de posar la clau. Nota el fred del metall als dits, deixa que el pes del cos baixi cap als talons i sospira llarg abans d'entrar."
+        },
+        {
+          "tab": "Senyal 03",
+          "name": "El desbordament",
+          "short": "Paràlisi per excés d'impacte",
+          "label": "Mecanisme de saturació",
+          "heading": "El desbordament: quedar-se paralitzat per l'impacte",
+          "text": "Absorbim tant de dolor i tanta informació alarmant de cop que sentim que col·lapsem. Apareix una impotència pesada que ens impedeix tant actuar com oferir tendresa al nostre entorn immediat.",
+          "question": "Estic intentant carregar sobre les meves espatlles un pes que pertany a tota la humanitat?",
+          "street": "Un diumenge a la tarda encadenes un vídeo rere l'altre sobre emergències globals al sofà. Acabes amb un nus a l'estómac i tanta angoixa que no tens forces ni per sortir a fer una volta o trucar a un amic.",
+          "gesture": "Tanca la pantalla i recolza les mans on et resulti còmode: al pit i al ventre, o als genolls. Recorda que sentir pena pel món prova que hi estàs vinculat, i que no has de resoldre-ho tot avui tot sol. Tria un sol gest petit i concret, a l'abast de la teva mà."
+        },
+        {
+          "tab": "Senyal 04",
+          "name": "La pressa constant",
+          "short": "Urgència per no sentir por",
+          "label": "Mecanisme de fugida cap endavant",
+          "heading": "La pressa constant: omplir-se d'urgència per no sentir",
+          "text": "Ens aboquem a una activitat frenètica —treballar sense parar, apuntar-nos a mil fronts o controlar-ho tot— perquè, si baixem el ritme, temem trobar-nos cara a cara amb la vulnerabilitat o la por.",
+          "question": "De quina emoció silenciosa fujo cada vegada que m'omplo l'agenda fins dalt?",
+          "street": "El dissabte al matí, en lloc de descansar, comences a netejar armaris compulsivament, a contestar missatges de feina i a organitzar la setmana següent amb una sensació d'alerta constant al pit.",
+          "gesture": "Dona't cinc minuts assegut en una cadira, sense fer res, per observar l'impuls d'aixecar-te i comprovar que no passa res greu si pares una estona."
+        }
+      ]
+    },
+    "lab": {
+      "kicker": "Un laboratori per jugar",
+      "title": "Sostenir la realitat sense trencar-se ni fugir",
+      "lead": "Escollir la vida és ampliar el nostre camp de presència perquè hi càpiguen el cansament i el coratge. Experimenta amb aquests dos models interactius.",
+      "m1": {
+        "kicker": "Model 1 · Capacitat de presència",
+        "title": "L'equilibri entre cuirassa i disponibilitat",
+        "text": "Desplaça el control per observar com canvia el que sents quan passes d'una reacció purament defensiva a una escolta present i arrelada.",
+        "label": "Capacitat de presència",
+        "min": "100% cuirassa (tancar-se)",
+        "max": "100% presència viva",
+        "breath": "Estat de la respiració",
+        "response": "Resposta al món",
+        "states": [
+          {
+            "range": "Menys del 30 %",
+            "name": "Molta defensa",
+            "breath": "Curta i alta, al pit",
+            "response": "Aïllament i alerta",
+            "drawing": "La cuirassa ocupa gairebé tot l'espai interior"
+          },
+          {
+            "range": "Del 30 % al 70 %",
+            "name": "Equilibri dinàmic",
+            "breath": "Pausada i observable",
+            "response": "Contacte prudent",
+            "drawing": "Hi ha espai perquè hi convisquin la por i la curiositat"
+          },
+          {
+            "range": "Més del 70 %",
+            "name": "Presència arrelada",
+            "breath": "Àmplia i abdominal",
+            "response": "Disponibilitat i vincle",
+            "drawing": "Camp ampli: el dolor es pot sostenir sense tancar-se"
+          }
+        ]
+      },
+      "m2": {
+        "kicker": "Model 2 · El pèndol",
+        "title": "El pèndol entre protecció i obertura",
+        "buttons": [
+          "1. Escoltar la protecció",
+          "2. Obrir-se al contacte"
+        ],
+        "poles": [
+          "PROTECCIÓ · Límit i prudència",
+          "OBERTURA · Vincle i escolta"
+        ],
+        "steps": [
+          {
+            "kicker": "Pas 1 · Honrar la resistència",
+            "title": "La part que es tanca també cuida",
+            "text": "Quan notis escepticisme o cansament, reconeix la part que et cuida perquè no t'esgotis (\"veig que tens por de patir\"): ja pot afluixar una mica la tensió."
+          },
+          {
+            "kicker": "Pas 2 · Convidar a la disponibilitat",
+            "title": "Obrir una petita escletxa al que està viu",
+            "text": "Un cop escoltada la protecció, pots notar què més hi ha: potser una mica de tendresa, un sospir honest o la sensació de pertànyer a aquest temps. Els dos pols formen part de la presència."
+          }
+        ]
+      }
+    },
+    "daily": {
+      "kicker": "En el dia a dia",
+      "title": "Gestos mínims per tornar a trepitjar terra",
+      "lead": "Escollir la vida comença en els petits intersticis de la rutina, abans d'empassar-nos una notícia difícil o de córrer cap a la tasca següent.",
+      "items": [
+        {
+          "kicker": "Pel matí",
+          "title": "El cos abans de la pantalla",
+          "text": "Abans d'obrir els titulars o mirar els missatges pendents al llit, recolza els peus plans a terra durant trenta segons. Nota la temperatura del terra i fes una exhalació completa. Recorda al teu cos que ets aquí, ara, abans d'entrar en el soroll del món.",
+          "anchor": "Àncora: sensació de pes i gravetat"
+        },
+        {
+          "kicker": "En moviment",
+          "title": "Mirar un ésser viu al carrer",
+          "text": "Mentre camines pel teu barri o esperes l'autobús, aixeca la vista i busca una forma de vida no humana: un plàtan d'ombra, un falciot al capvespre, una planta al balcó o l'aire sobre la pell. Deixa que et recordi que formes part d'una trama més gran que la por.",
+          "anchor": "Àncora: pertinença a la xarxa viva"
+        },
+        {
+          "kicker": "En les relacions",
+          "title": "Baixar el ritme davant de l'altra persona",
+          "text": "En una conversa quotidiana —amb qui et ven el pa, una companya de feina o la teva parella—, atura la inèrcia de respondre ràpid. Escolta durant tres segons sense preparar l'argument, reconeixent que aquesta persona també sosté les seves pròpies incerteses en aquests temps.",
+          "anchor": "Àncora: humanitat compartida"
+        }
+      ]
+    },
+    "faq": {
+      "title": "Preguntes freqüents sobre aquesta pràctica",
+      "items": [
+        {
+          "q": "Què és aquesta pràctica guiada?",
+          "a": "És un exercici breu de presència en tres passos, amb una pausa final d'un minut. Serveix per notar el cansament que arrosseguem i tornar al cos quan les notícies i el ritme diari pesen."
+        },
+        {
+          "q": "Quant dura i com es fa?",
+          "a": "Porta uns minuts: llegeixes els tres passos al teu ritme i acabes amb un minut cronometrat. Pots fer-la asseguda, dempeus o esperant l'autobús, sola o en grup."
+        },
+        {
+          "q": "Què faig si notar el cos em resulta incòmode?",
+          "a": "Obre els ulls, mira al teu voltant o recolza els peus amb més força. Pots parar quan vulguis i reprendre-la un altre dia."
+        },
+        {
+          "q": "Quina relació té amb El Treball que Reconnecta?",
+          "a": "El Treball que Reconnecta és un mètode que va desenvolupar Joanna Macy per ajudar-nos a sentir el que ens passa davant de l'estat del món i a actuar des d'aquí. Aquesta pràctica és una porta d'entrada: ajuda a arribar al cos abans de recórrer les etapes de l'Espiral.",
+          "links": [
+            {
+              "text": "El Treball que Reconnecta",
+              "page": "inicio",
+              "anchor": "que-es"
+            },
+            {
+              "text": "Espiral",
+              "page": "espiral"
+            }
+          ]
+        },
+        {
+          "q": "On puc trobar més suport?",
+          "a": "Si necessites un suport més terapèutic, els psicòlegs i terapeutes de L'Espiral podem acompanyar-te. Escriu-nos a lespiral@lespiral.cat o truca al 626 627 124.",
+          "links": [
+            {
+              "text": "lespiral@lespiral.cat",
+              "href": "mailto:lespiral@lespiral.cat"
+            },
+            {
+              "text": "626 627 124",
+              "href": "tel:+34626627124"
+            }
+          ]
+        }
+      ]
+    },
+    "close": {
+      "quote": "Avui em basta començar a ser-hi present.",
+      "to_spiral": "Seguir amb L'Espiral",
+      "to_resources": "Tornar a Recursos",
+      "more_label": "Per continuar llegint",
+      "more": [
+        {
+          "page": "inicio",
+          "anchor": "que-es",
+          "label": "Què és El Treball que Reconnecta"
+        },
+        {
+          "page": "esperanza-activa",
+          "label": "Esperança Activa"
+        },
+        {
+          "page": "contacto",
+          "label": "Contacte"
+        }
+      ]
+    }
+  }
+}

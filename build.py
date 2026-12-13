@@ -193,6 +193,19 @@ class Ctx:
 def make_env(lang):
     env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True)
     env.filters["rich"] = bold
+
+    def linkify(text, links, aroot, pp):
+        """Text pla amb enllaços interns a trossos concrets (FAQ de la pràctica); el text visible no canvia: és el mateix del JSON-LD."""
+        out = str(escape(text))
+        for l in links or []:
+            href = l["href"] if l.get("href") else aroot + (pp[l["page"]] + (("#" + l["anchor"]) if l.get("anchor") else ""))
+            t = str(escape(l["text"]))
+            if t not in out:
+                errors.append(f"linkify: no trobo «{l['text']}» a «{text[:40]}…»")
+                continue
+            out = out.replace(t, f'<a href="{escape(href)}">{t}</a>', 1)
+        return Markup(out)
+    env.filters["linkify"] = linkify
     return env
 
 
@@ -244,6 +257,18 @@ def jsonld_for(lang, site, kind, obj, canonical, title, description, stem=None):
             {"@type": "WebSite", "@id": SITE_URL + "#website", "name": site["name"], "url": SITE_URL, "inLanguage": lang, "description": site["description"],
              "publisher": {"@id": SITE_URL + "#organization"}}, org]})
         return out
+    if obj.get("jsonld") == "practice":
+        # Pràctica guiada (doc 96): Article + BreadcrumbList + FAQPage; només amb el que es veu a la pàgina (la FAQ és la mateixa, paraula per paraula)
+        P = obj["practice"]
+        g = {"@context": "https://schema.org", "@type": "Article", "headline": obj.get("h1") or title, "description": description, "inLanguage": lang,
+             "author": person, "publisher": org, "mainEntityOfPage": canonical, "datePublished": obj["published"], "dateModified": obj["modified"],
+             "image": SITE_URL + "assets/img/" + obj["og"]["file"]}
+        home = raw[lang][1]["inicio"].get("nav_title") or site["name"]
+        crumbs = [(home, SITE_URL + LANGS[lang]["prefix"]), (site["library"]["title"], SITE_URL + library_path(lang) + "/"), (obj.get("h1") or title, canonical)]
+        faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in P["faq"]["items"]]}
+        return [g, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]}, faq]
     if kind in ("articles", "practices"):
         g = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": description, "inLanguage": lang,
              "author": person, "publisher": org, "mainEntityOfPage": canonical}
@@ -286,10 +311,16 @@ def render(lang, template, path, kind, stem, title, description, obj=None, **ctx
     full_title = (obj or {}).get("tab_title") or (f"{title} · {site['name']}" if title != site["name"] else site["name"])
     env = ENVS[lang]
     env.globals.update(site=site, lang=lang, locale=LANGS[lang]["locale"], noindex=NOINDEX, version=str(int(time.time())), nav=nav_for(lang), legal=legal_for(lang), pp=pagepaths(lang), art_links=ART_LINKS[lang], images=IMAGES)
+    o = obj or {}
+    if o.get("og"):      # imatge pròpia de la pàgina (doc 96): 1200x630
+        og_url, og_h, og_alt = SITE_URL + "assets/img/" + o["og"]["file"], 630, o["og"]["alt"]
+    elif o.get("image"):
+        og_url, og_h, og_alt = SITE_URL + f"assets/img/articles/{o['image']['file']}.jpg", 675, o["image"]["alt"]
+    else:
+        og_url, og_h, og_alt = SITE_URL + f"assets/img/og-{lang}.jpg", 630, None
     out = env.get_template(template).render(root=root, aroot=aroot, canonical=canonical, alts=alts, default_alt=default, page_title=full_title,
                                             page_description=description, ld=ld_json, feed_url=SITE_URL + LANGS[lang]["prefix"] + "feed.xml", section_key=ctx.pop("section_key", None), kind=kind,
-                                            library_href=library_path(lang) + "/", og=((SITE_URL + f"assets/img/articles/{obj['image']['file']}.jpg") if (obj or {}).get("image") else (SITE_URL + f"assets/img/og-{lang}.jpg")) if canonical else None,
-                                            og_h=675 if (obj or {}).get("image") else 630, **ctx)
+                                            library_href=library_path(lang) + "/", og=og_url if canonical else None, og_alt=og_alt, og_h=og_h, **ctx)
     where = (obj or {}).get("file", path)
     if out.count("<h1") != 1:
         errors.append(f"{where}: ha de tenir un sol H1 (n'hi ha {out.count('<h1')})")
@@ -320,7 +351,13 @@ for lang in LANGS:
         for c in site.get("resources", {}).get(grp, {}).get("items", []):
             if c.get("article") and c["article"] not in ART_LINKS[lang]:
                 errors.append(f"data/{LANGS[lang]['prefix']}site.json: la targeta de Recursos apunta a un article que no existeix o no està aprovat ({c['article']!r})")
-            if c.get("image") not in IMAGES:
+            if c.get("page"):    # targeta que enllaça a una pàgina (p. ex. la pràctica guiada, doc 96), amb foto pròpia a src/img/
+                if c["page"] not in pages:
+                    errors.append(f"data/{LANGS[lang]['prefix']}site.json: la targeta de Recursos apunta a una pàgina que no existeix ({c['page']!r})")
+                for w in c["photo"]["widths"]:
+                    if not (SRC / "img" / f"{c['photo']['src']}-{w}.webp").exists():
+                        errors.append(f"data/{LANGS[lang]['prefix']}site.json: falta la imatge {c['photo']['src']}-{w}.webp")
+            elif c.get("image") not in IMAGES:
                 errors.append(f"data/{LANGS[lang]['prefix']}site.json: imatge desconeguda a Recursos ({c.get('image')!r}); les disponibles són {', '.join(IMAGES)}")
     for p in pages.values():
         ph = p.get("photo")
@@ -338,8 +375,15 @@ for lang in LANGS:
         if not desc:
             errors.append(f"{p['file']}: falta «description»")
             continue
-        render(lang, "home.html" if p.get("home") else "page.html", path, "home" if p.get("home") else "pages", p["stem"], p["title"] if not p.get("home") else site["name"], desc, p,
-               page=p, section_key=p["stem"], home_articles=home_articles)
+        extra = {}
+        if p.get("practice"):   # pràctica guiada (doc 96): data en text llarg i el bloc «Cuidar el ritme» ja publicat a Recursos, tal qual
+            extra["date_text"] = fecha_larga(p["modified"], lang)
+            extra["care"] = next(s for s in pages["recursos"]["sections"] if s.get("style") == "care")
+            for f in p["practice"]["faq"]["items"]:
+                if "\u00ab" in f["a"] or "\u00bb" in f["a"]:
+                    errors.append(f"{p['file']}: cometes « » a la FAQ (només cometes rectes)")
+        render(lang, p.get("template", "home.html" if p.get("home") else "page.html"), path, "home" if p.get("home") else "pages", p["stem"], p["title"] if not p.get("home") else site["name"], desc, p,
+               page=p, section_key=p.get("section", p["stem"]), home_articles=home_articles, **extra)
     # Redireccions de pàgines que han canviat d'adreça (GitHub Pages no fa 301: meta refresh + canonical + noindex)
     for p in pages.values():
         for old in p.get("redirect_from", []):

@@ -12,14 +12,14 @@
   <meta property="og:url" content="{{ canonical }}">{% endif %}
   <meta property="og:title" content="{{ page_title }}">
   <meta property="og:description" content="{{ page_description }}">
-  <meta property="og:type" content="{{ 'article' if kind in ('articles', 'practices') else 'website' }}">
+  <meta property="og:type" content="{{ 'article' if kind in ('articles', 'practices') or (page and page.og_type == 'article') else 'website' }}">
   <meta property="og:site_name" content="{{ site.name }}">
   <meta property="og:locale" content="{{ locale }}">
   {% if og %}<meta property="og:image" content="{{ og }}">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="{{ og_h }}">
-  <meta property="og:image:alt" content="{{ item.image.alt if item and item.image else site.name }}">
+  <meta property="og:image:alt" content="{{ og_alt or site.name }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="{{ og }}">{% endif %}
   {% for a in alts if not a.missing %}<link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url }}">

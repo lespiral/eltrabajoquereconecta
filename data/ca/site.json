@@ -159,6 +159,22 @@
       "more": "Veure totes les pràctiques",
       "items": [
         {
+          "page": "elegir-la-vida",
+          "label": "Pràctica guiada · 3 passos i 1 minut",
+          "title": "Escollir la vida quan el món tremola",
+          "text": "Un exercici breu per notar el cansament, tornar al cos i no anestesiar-nos ni desbordar-nos.",
+          "badge": "Per començar",
+          "link": "Fer la pràctica",
+          "photo": {
+            "src": "practicas/elegir-la-vida",
+            "widths": [
+              600,
+              1200
+            ],
+            "alt": "Dona d'uns cinquanta anys esperant en una parada d'autobús, amb el mòbil a la mà i la mirada baixa, en una avinguda amb plàtans d'ombra"
+          }
+        },
+        {
           "label": "Etapa 1 · L'Espiral",
           "title": "Partir de l'agraïment",
           "text": "Comencem per allò que estimem i agraïm. És el refugi des d'on es pot mirar allò difícil.",

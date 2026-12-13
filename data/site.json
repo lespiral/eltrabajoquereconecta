@@ -172,6 +172,22 @@
       "more": "Ver todas las prácticas",
       "items": [
         {
+          "page": "elegir-la-vida",
+          "label": "Práctica guiada · 3 pasos y 1 minuto",
+          "title": "Elegir la vida cuando el mundo tiembla",
+          "text": "Un ejercicio breve para notar el cansancio, volver al cuerpo y no anestesiarnos ni desbordarnos.",
+          "badge": "Para empezar",
+          "link": "Hacer la práctica",
+          "photo": {
+            "src": "practicas/elegir-la-vida",
+            "widths": [
+              600,
+              1200
+            ],
+            "alt": "Mujer de unos cincuenta años esperando en una parada de autobús, con el móvil en la mano y la mirada baja, en una avenida con plátanos de sombra"
+          }
+        },
+        {
           "label": "Etapa 1 · La Espiral",
           "title": "Partir de la gratitud",
           "text": "Empezamos por lo que amamos y agradecemos. Es el refugio desde el que se puede mirar lo difícil.",

@@ -142,3 +142,136 @@
     upd();
   });
 })();
+
+/* ===== Pràctica guiada "Elegir la vida cuando el mundo tiembla" (doc 96) =====
+   Tot el contingut ja és al HTML. Aquest codi només mostra un pas / una pestanya / un estat cada cop i fa funcionar el cronòmetre. */
+(function () {
+  function qs(r, s) { return r.querySelector(s); }
+  function qsa(r, s) { return [].slice.call(r.querySelectorAll(s)); }
+
+  /* Mapa interior: interruptor Piloto automático / Presencia */
+  qsa(document, "[data-map]").forEach(function (map) {
+    var btns = qsa(map, ".pg-switch__b"), panels = qsa(map, "[data-panel]");
+    function show(i) {
+      btns.forEach(function (b, k) { b.setAttribute("aria-pressed", k === i ? "true" : "false"); });
+      panels.forEach(function (p, k) { p.hidden = k !== i; });
+    }
+    btns.forEach(function (b, k) { b.addEventListener("click", function () { show(k); }); });
+    show(0);
+  });
+
+  /* Els tres passos: un cada cop (sense JS es veuen els tres seguits) */
+  qsa(document, "[data-stepper]").forEach(function (root) {
+    var steps = qsa(root, ".pg-step"), pills = qsa(root, ".pg-pill"), prev = qs(root, "[data-prev]"), next = qs(root, "[data-next]");
+    var cur = 0;
+    root.classList.add("is-on");
+    function go(i, focus) {
+      cur = Math.max(0, Math.min(steps.length - 1, i));
+      steps.forEach(function (s, k) { s.classList.toggle("is-active", k === cur); });
+      pills.forEach(function (p, k) { if (k === cur) p.setAttribute("aria-current", "step"); else p.removeAttribute("aria-current"); });
+      prev.disabled = cur === 0;
+      next.hidden = cur === steps.length - 1;
+      root.classList.toggle("is-last", cur === steps.length - 1);
+      if (focus) { var h = qs(steps[cur], "h3"); if (h) h.focus({ preventScroll: false }); }
+    }
+    pills.forEach(function (p, k) { p.addEventListener("click", function () { go(k, true); }); });
+    prev.addEventListener("click", function () { go(cur - 1, true); });
+    next.addEventListener("click", function () { go(cur + 1, true); });
+    go(0, false);
+  });
+
+  /* Les quatre maneres: pestanyes accessibles (fletxes, Inici, Final) */
+  qsa(document, "[data-ways]").forEach(function (root) {
+    var list = qs(root, "[data-tabs]"), tabs = qsa(root, ".pg-tab"), panels = qsa(root, ".pg-way");
+    var h = document.querySelector("#cuatro-maneras h2");
+    root.classList.add("is-on");
+    list.setAttribute("role", "tablist");
+    if (h) list.setAttribute("aria-label", h.textContent);
+    tabs.forEach(function (t, k) { t.setAttribute("role", "tab"); panels[k].setAttribute("role", "tabpanel"); panels[k].setAttribute("aria-labelledby", t.id); panels[k].tabIndex = 0; });
+    function sel(i, focus) {
+      tabs.forEach(function (t, k) { t.setAttribute("aria-selected", k === i ? "true" : "false"); t.tabIndex = k === i ? 0 : -1; panels[k].hidden = k !== i; });
+      if (focus) tabs[i].focus();
+    }
+    tabs.forEach(function (t, k) {
+      t.addEventListener("click", function () { sel(k, false); });
+      t.addEventListener("keydown", function (e) {
+        var n = tabs.length, to = null;
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") to = (k + 1) % n;
+        else if (e.key === "ArrowLeft" || e.key === "ArrowUp") to = (k + n - 1) % n;
+        else if (e.key === "Home") to = 0; else if (e.key === "End") to = n - 1;
+        if (to !== null) { e.preventDefault(); sel(to, true); }
+      });
+    });
+    sel(0, false);
+  });
+
+  /* Laboratori, model 1: capacitat de presència */
+  qsa(document, "[data-presence]").forEach(function (root) {
+    var range = qs(root, "[data-range]"), out = qs(root, "[data-out]"), states = qsa(root, ".pg-state");
+    var field = qs(root, ".pg-pres__f"), arm = qs(root, ".pg-pres__a");
+    function upd() {
+      var v = +range.value, i = v < 30 ? 0 : (v <= 70 ? 1 : 2);
+      out.textContent = v + " %";
+      range.setAttribute("aria-valuetext", v + " %, " + states[i].getAttribute("data-name"));
+      states.forEach(function (s, k) { s.hidden = k !== i; });
+      var f = 34 + v * 0.74;
+      field.setAttribute("r", f.toFixed(1));
+      arm.setAttribute("r", (f + 6).toFixed(1));
+      arm.setAttribute("stroke-width", (16 - v * 0.12).toFixed(1));
+      arm.setAttribute("stroke-dasharray", i === 0 ? "none" : (i === 1 ? "10 6" : "4 14"));
+    }
+    range.addEventListener("input", upd);
+    upd();
+  });
+
+  /* Laboratori, model 2: el pèndol */
+  qsa(document, "[data-pendulum]").forEach(function (root) {
+    var btns = qsa(root, ".pg-pb"), steps = qsa(root, ".pg-pstep"), fig = qs(root, "[data-pend-fig]");
+    function show(i) {
+      btns.forEach(function (b, k) { b.setAttribute("aria-pressed", k === i ? "true" : "false"); });
+      steps.forEach(function (s, k) { s.hidden = k !== i; });
+      fig.setAttribute("data-pos", i);
+    }
+    btns.forEach(function (b, k) { b.addEventListener("click", function () { show(k); }); });
+    show(0);
+  });
+
+  /* Cronòmetre d'1 minut: es pot pausar i reiniciar; el missatge només canvia en quatre trams (aria-live); els segons no s'anuncien */
+  qsa(document, "[data-timer]").forEach(function (root) {
+    var TOTAL = 60000, CIRC = 326.7;
+    var secEl = qs(root, "[data-sec]"), msgEl = qs(root, "[data-msg]"), go = qs(root, "[data-go]"), reset = qs(root, "[data-reset]"), bar = qs(root, ".pg-ring__bar");
+    var L = { start: root.dataset.start, pause: root.dataset.pause, resume: root.dataset.resume, again: root.dataset.again };
+    var M = [root.dataset.m0, root.dataset.m1, root.dataset.m2, root.dataset.m3, root.dataset.m4, root.dataset.m5];
+    var state = "idle", elapsed = 0, t0 = 0, tick = null, band = 0, shown = 60;
+    function remaining() { return Math.max(0, Math.ceil((TOTAL - elapsed) / 1000)); }
+    function bandOf(r) { return r === 0 ? 5 : (r >= 47 ? 1 : (r >= 32 ? 2 : (r >= 17 ? 3 : 4))); }
+    function paint() {
+      var r = remaining();
+      if (r !== shown) { shown = r; secEl.textContent = r; }
+      if (bar) bar.style.strokeDashoffset = (CIRC * Math.min(1, elapsed / TOTAL)).toFixed(1);
+      var b = state === "idle" ? 0 : bandOf(r);
+      if (b !== band) { band = b; if (msgEl.textContent !== M[b]) msgEl.textContent = M[b]; }
+    }
+    function label() { go.textContent = state === "running" ? L.pause : (state === "paused" ? L.resume : (state === "done" ? L.again : L.start)); }
+    function stop() { if (tick) { clearInterval(tick); tick = null; } }
+    function run() {
+      state = "running"; t0 = performance.now() - elapsed;
+      stop();
+      tick = setInterval(function () {
+        elapsed = performance.now() - t0;
+        if (elapsed >= TOTAL) { elapsed = TOTAL; state = "done"; stop(); label(); }
+        paint();
+      }, 200);
+      label(); paint();
+    }
+    function init() { stop(); state = "idle"; elapsed = 0; band = -1; shown = -1; label(); paint(); }
+    go.addEventListener("click", function () {
+      if (state === "idle") run();
+      else if (state === "running") { elapsed = performance.now() - t0; stop(); state = "paused"; label(); paint(); }
+      else if (state === "paused") run();
+      else { elapsed = 0; run(); }
+    });
+    reset.addEventListener("click", init);
+    init();
+  });
+})();
