@@ -248,3 +248,10 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 
 ## SEO/IA PUBLICAT (11/12/2026 ~20:50)
 - Aleix va dir «publica»: `seo-ia` fusionada a main (0a9e737), desplegat i verificat en directe (/feed.xml, /ca/feed.xml, JSON-LD a /quien-soy/). Pendent: Bing Webmaster Tools, política de bots d'IA, sameAs, alt d'imatges decoratives, recomprovar el sitemap a Search Console.
+
+## Ajustos dels textos legals (xat tècnic, 13/12/2026) — PUBLICAT
+- Encàrrec del projecte «Protecció de dades» (OK de l'Aleix 13/12). Commit fc5eaf5 a main, desplegat i verificat en directe.
+- Només s'ha tocat la política de privacitat (es i ca): «Cuando nos escribes / Quan ens escrius» (telèfon, WhatsApp, un any, Meta), «Enlaces a otras webs / Enllaços a altres webs» (L'Espiral), «Quién más tiene acceso / Qui més hi té accés» (WhatsApp (Meta), SW Hosting) i «Última actualització» (13/12/2026).
+- NO tocats: avís legal (10/12), galetes (10/12), NIF, «Responsabilitat», DNS.
+- Comprovat en directe (home, privacitat es/ca): 0 galetes, 0 localStorage/sessionStorage, 0 service workers, 0 caches, 0 iframes, 0 formularis, només connexions a eltrabajoquereconecta.com. Els enllaços externs (wa.me, lespiral.cat, elarasocial.com, esperanzaactiva.org) no carreguen res fins al clic.
+- Nota: per no tocar res més, només s'ha publicat el HTML de les dues pàgines de privacitat; la resta de docs no s'ha regenerat.
