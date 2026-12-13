@@ -150,6 +150,7 @@
   },
   "resources": {
     "soon": "Properament",
+    "soon_group": "En preparació",
     "prev": "Anterior",
     "next": "Següent",
     "read": "Llegeix l'article",
@@ -172,6 +173,22 @@
               1200
             ],
             "alt": "Dona d'uns cinquanta anys esperant en una parada d'autobús, amb el mòbil a la mà i la mirada baixa, en una avinguda amb plàtans d'ombra"
+          }
+        },
+        {
+          "page": "elegir-la-vida-ojos-abiertos",
+          "label": "Pràctica guiada · Escolta d'1 minut",
+          "title": "Escollir la vida amb els ulls oberts",
+          "text": "Una pràctica per sortir del vaivé entre tancar-te i saturar-te, i mirar el que costa amb claredat i amb cor.",
+          "badge": "Sessió 2",
+          "link": "Fer la pràctica",
+          "photo": {
+            "src": "practicas/con-los-ojos-abiertos",
+            "widths": [
+              600,
+              1200
+            ],
+            "alt": "Dona d'uns quaranta-cinc anys, dempeus en una cuina petita de nit, amb el mòbil a la mà i la mirada perduda cap a la finestra"
           }
         },
         {

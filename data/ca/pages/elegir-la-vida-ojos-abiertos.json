@@ -1,0 +1,376 @@
+{
+ "title": "Escollir la vida amb els ulls oberts",
+ "h1": "Escollir la vida amb els ulls oberts",
+ "slug": "recursos/escollir-la-vida-amb-els-ulls-oberts",
+ "template": "practica.html",
+ "section": "recursos",
+ "jsonld": "practice",
+ "og_type": "article",
+ "description": "Pràctica guiada per sortir del vaivé entre tancar-te i saturar-te davant les males notícies. Amb una escolta d'1 minut. Guia d'Aleix Boronat.",
+ "published": "2026-12-13",
+ "modified": "2026-12-13",
+ "og": {
+  "file": "practicas/con-los-ojos-abiertos-og.jpg",
+  "alt": "Dona d'uns quaranta-cinc anys, dempeus en una cuina petita de nit, amb el mòbil a la mà i la mirada perduda cap a la finestra"
+ },
+ "practice": {
+  "order": [
+   "start",
+   "ways",
+   "lab",
+   "daily",
+   "practice",
+   "faq",
+   "close"
+  ],
+  "bg": {
+   "start": "cream",
+   "ways": "white",
+   "daily": "cream",
+   "practice": "white",
+   "faq": "cream",
+   "close": "white"
+  },
+  "kicker": "Pràctica guiada · Sessió 2",
+  "lead": "A vegades apartem la mirada de les notícies difícils perquè ens importen massa. Aquesta pràctica t'ajuda a sortir del vaivé entre tancar-te i saturar-te, i a mirar la realitat amb claredat i amb cor.",
+  "by": {
+   "pre": "Per ",
+   "post": ", terapeuta gestalt i facilitador d'El Treball que Reconnecta · Actualitzat el "
+  },
+  "buttons": {
+   "start": "Entendre el vaivé",
+   "start_href": "#contexto",
+   "timer": "Anar a l'escolta",
+   "timer_href": "#escucha"
+  },
+  "summary": {
+   "label": "En resum",
+   "text": "Una pràctica guiada per sortir del vaivé entre tancar-te davant les males notícies i saturar-te amb elles. Inclou dos jocs per notar què li passa al cos i una escolta final d'un minut."
+  },
+  "map": {
+   "kind": "wall",
+   "label": "Orientació interior",
+   "switch_label": "Orientació interior",
+   "what": "Què passa aquí:",
+   "labels": [
+    "TU",
+    "MÓN"
+   ],
+   "states": [
+    {
+     "button": "Mirada apartada",
+     "title": "Mirada apartada",
+     "outer": "EL MUR DEL \"TOT ANIRÀ BÉ\"",
+     "core": "Mirada apartada",
+     "text": "Per sentir menys, ens diem que tot anirà bé o canviem de tema. El mur calma el moment, però també ens separa del que estimem."
+    },
+    {
+     "button": "Mirada oberta",
+     "title": "Mirada oberta",
+     "outer": "VINCLE SENSE NEGAR RES",
+     "core": "Cor present i vinculat",
+     "text": "Deixem que el món ens importi i continuem amb els peus a terra. Veiem el mal amb claredat i mantenim el vincle amb allò que volem cuidar."
+    }
+   ]
+  },
+  "start": {
+   "id": "contexto",
+   "kicker": "El punt de partida",
+   "title": "Ens importa tant que a vegades mirem cap a una altra banda",
+   "lead": "Hi ha un cansament silenciós en mirar de cara el que passa. Entre rebre massa impacte i deixar de sentir, el cor es va esgotant.",
+   "scene": {
+    "label": "Escena quotidiana · Un dijous a la nit",
+    "title": "Una petita esquerda davant la pantalla, abans de sopar",
+    "text": "Són tres quarts de nou del vespre. Arribes a casa després d'un dia llarg i seus un moment al sofà. Obres el mòbil i apareix la foto d'un bosc cremat o el testimoni d'una família que perd casa seva. Notes una punxada al pit, una esquerda silenciosa. Gairebé al mateix segon, sense pensar-hi, tanques la pestanya, vas a la cuina a escalfar el sopar i poses música de fons. Ho fas sense fredor ni egoisme: no sabies com sostenir aquella pena sense enfonsar-te abans d'acabar el dia."
+   },
+   "signs": [
+    {
+     "title": "El pèndol que cansa",
+     "text": "Oscil·lem entre voler saber-ho tot fins a saturar-nos i tancar l'aixeta emocional per poder continuar rendint."
+    },
+    {
+     "title": "El cansament moral",
+     "text": "Viure en sistemes que desgasten la natura i els vincles, mentre fem veure que no passa res, deixa un desgast profund."
+    },
+    {
+     "title": "El dolor com a vincle",
+     "text": "Sentir tristesa, ràbia o por pel món mostra que seguim en relació amb la Terra i amb qui l'habita."
+    },
+    {
+     "title": "Direcció, sense garanties",
+     "text": "Escollir la vida és decidir a què dediquem la nostra atenció, sensibilitat i lleialtat, encara que no sapiguem com acabarà tot."
+    }
+   ]
+  },
+  "ways": {
+   "id": "cuatro-malentendidos",
+   "prefix": "malentendido",
+   "kicker": "Quatre malentesos",
+   "title": "Quatre idees que ens allunyen d'escollir la vida",
+   "lead": "Sovint rebutgem la invitació a implicar-nos perquè la confonem amb exigències impossibles. Recorre aquests quatre malentesos i descobreix una alternativa més humana i habitable.",
+   "q_label": "Pregunta brúixola per fer-te avui",
+   "s_label": "Situació quotidiana",
+   "g_label": "Una orientació realista",
+   "items": [
+    {
+     "tab": "Malentès 01",
+     "name": "Pensar en positiu",
+     "short": "Tapar el mal amb frases boniques",
+     "label": "Malentès sobre l'esperança",
+     "heading": "Esperança amb els ulls oberts",
+     "text": "Obligar-nos a creure que \"tot anirà bé\" o mirar només el costat amable de les coses és una forma de negació. Quan maquillem la realitat, perdem la capacitat de respondre amb veritat al que de veritat està en risc.",
+     "question": "Quina veritat incòmoda estic endolcint perquè em fa por mirar-la de cara?",
+     "street": "Al menjador de la feina, algú comenta preocupat la falta de pluja dels últims mesos. De seguida una altra persona respon: \"Bah, no us amoïneu, la tecnologia inventarà alguna cosa\", i la conversa passa a les vacances.",
+     "gesture": "Canvia \"segur que tot s'arregla\" per \"no sé com acabarà, però no vull apartar la mirada ni deixar de cuidar aquest lloc\". La lleialtat no necessita garanties d'èxit per tenir sentit."
+    },
+    {
+     "tab": "Malentès 02",
+     "name": "Salvar el món",
+     "short": "Exigir-se poder amb tot",
+     "label": "Malentès sobre la responsabilitat",
+     "heading": "Fer passos modestos, juntament amb altres persones",
+     "text": "Si creiem que escollir la vida vol dir resoldre totes les crisis o ser sempre útils i exemplars, ens cremem de seguida. El canvi profund és un moviment compartit, fet de passos modestos.",
+     "question": "Quina diferència hi ha entre sentir-me obligat a salvar-ho tot i decidir no abandonar el vincle?",
+     "street": "T'apuntes a tres comissions del barri, segueixes totes les campanyes ambientals i sents culpa cada cop que descanses un dissabte al matí perquè \"hi ha massa feina per fer\".",
+     "gesture": "Passa de \"ho he d'arreglar tot jo\" a \"avui puc mantenir-me a prop del que m'importa sense exigir-me poder amb tot\"."
+    },
+    {
+     "tab": "Malentès 03",
+     "name": "Ser invulnerable",
+     "short": "Confondre duresa amb maduresa",
+     "label": "Malentès sobre la fortalesa",
+     "heading": "La sensibilitat com a senyal de vincle",
+     "text": "Sovint confonem duresa amb maduresa i pensem que sentir pena per un bosc cremat o angoixa pel futur ens fa massa vulnerables. Aquest dolor mostra que seguim estimant.",
+     "question": "Què passaria si deixés de veure la meva sensibilitat com un defecte i la reconegués com un senyal de vincle?",
+     "street": "Llegeixes una notícia sobre la pèrdua d'espècies als mars i notes un nus a la gola. De seguida t'ho empasses amb un \"no siguis ingenu, el món sempre ha funcionat així\".",
+     "gesture": "Deixa que el que estimes torni a pesar dins teu. Estar viu inclou conservar la capacitat de deixar-nos afectar."
+    },
+    {
+     "tab": "Malentès 04",
+     "name": "Urgència constant",
+     "short": "Viure en alerta permanent",
+     "label": "Malentès sobre el ritme",
+     "heading": "Un ritme sostenible comença al cos",
+     "text": "Viure en estat d'emergència contínua esgota les nostres reserves i ens fa reaccionar des de la por. Una elecció sostenible neix d'un cos assentat, lluny de la crispació.",
+     "question": "Estic actuant des d'un lloc serè i assentat, o des de l'acceleració de la por?",
+     "street": "Discuteixes acaloradament a cada sobretaula familiar per convèncer tothom de la gravetat del moment, i acabes amb la mandíbula tensa i sensació de solitud.",
+     "gesture": "Abans de parlar o actuar, fes una pausa prou amable perquè la respiració baixi. Escolta des d'on neix el teu impuls."
+    }
+   ]
+  },
+  "lab": {
+   "kicker": "Un laboratori per jugar",
+   "title": "Entre tancar-se i desbordar-se",
+   "lead": "Dos jocs per notar què li passa al teu cos quan el món t'importa. Aquí no hi ha respostes correctes: només observar.",
+   "m1": {
+    "kind": "dose",
+    "kicker": "Model 1 · Dosificar l'atenció",
+    "title": "Trobar un punt d'obertura habitable",
+    "text": "Mou el control i observa què canvia al teu cos segons com et relaciones amb el dolor del món: des de tancar-te del tot fins a rebre-ho tot sense filtre, passant pel centre assentat.",
+    "label": "Dosificar l'atenció",
+    "min": "0% tancar-se del tot",
+    "max": "100% sense filtre",
+    "breath": "Estat del cor i del cos",
+    "response": "Capacitat d'actuar",
+    "states": [
+     {
+      "range": "Menys del 30 %",
+      "name": "Desconnexió",
+      "breath": "Endurit i distant",
+      "response": "Inèrcia i indiferència",
+      "drawing": "Sense contacte, el cor s'adorm"
+     },
+     {
+      "range": "Del 30 % al 70 %",
+      "name": "Presència amb els peus a terra",
+      "breath": "Obert i sostingut",
+      "response": "Discerniment clar",
+      "drawing": "Obert per sentir, assentat per sostenir"
+     },
+     {
+      "range": "Més del 70 %",
+      "name": "Saturació",
+      "breath": "Desbordat i en alarma",
+      "response": "Bloqueig o reacció impulsiva",
+      "drawing": "Massa impacte sense suport esgota"
+     }
+    ]
+   },
+   "m2": {
+    "kind": "words",
+    "kicker": "Model 2 · Ressonància al cos",
+    "title": "Com ressonen dins teu dues paraules",
+    "buttons": [
+     "Paraula \"Vida\"",
+     "Paraula \"Món\""
+    ],
+    "auto": {
+     "label": "Alternança suau",
+     "stop": "Aturar l'alternança"
+    },
+    "poles": [
+     "VIDA · El que és proper",
+     "MÓN · El que és comú"
+    ],
+    "steps": [
+     {
+      "kicker": "Observació 1 · El pol íntim",
+      "title": "Quan escoltes la paraula \"Vida\"",
+      "text": "Sovint toca alguna cosa propera: la respiració, el cos, la tendresa o el record del que batega. També pot despertar una part cansada que desconfia de qualsevol invitació que soni massa gran. Observa-ho sense jutjar."
+     },
+     {
+      "kicker": "Observació 2 · El pol col·lectiu",
+      "title": "Quan escoltes la paraula \"Món\"",
+      "text": "Potser \"món\" t'arriba com una càrrega pesant o activa tensió a la gola i a les espatlles. O potser desperta un amor profund pel que és fràgil. \"Vida\" i \"Món\" no ressonen igual: notar la diferència ja és començar a escoltar."
+     }
+    ]
+   }
+  },
+  "daily": {
+   "kicker": "En el dia a dia",
+   "title": "Tres petites orientacions per a cada jornada",
+   "lead": "Escollir la vida cap en gestos humils: mantenir-nos a prop del que importa sense exigir-nos poder amb tot.",
+   "items": [
+    {
+     "kicker": "Al matí",
+     "title": "La pausa abans de reaccionar",
+     "text": "Quan llegeixis una notícia o un missatge que et remou mentre esmorzes, fes una pausa de tres segons abans de passar a la tasca següent. Pregunta't en silenci: \"Des d'on vull respondre avui: des de la por o des del vincle?\"",
+     "anchor": "Clau: triar la direcció de la lleialtat"
+    },
+    {
+     "kicker": "En moviment",
+     "title": "Deixar el cos obert davant del que estimes",
+     "text": "Mentre camines pel parc del barri o passes davant d'unes obres que s'emporten un racó verd, nota si apareix la temptació d'accelerar el pas i endurir el pit. Permet-te sentir una punxada d'afecte o de pena sense convertir-la en desesperació.",
+     "anchor": "Clau: el dolor pel món parla de vincle"
+    },
+    {
+     "kicker": "En les relacions",
+     "title": "Honrar les parts que dubten",
+     "text": "Quan parlis amb algú escèptic o desbordat pel futur (o quan ho estiguis tu), escolta el cansament que hi ha sota la seva defensa en lloc de convèncer amb discursos optimistes. Reconèixer-lo ja crea un espai de confiança.",
+     "anchor": "Clau: acompanyar les defenses sense barallar-s'hi"
+    }
+   ]
+  },
+  "practice": {
+   "id": "escucha",
+   "kind": "words",
+   "kicker": "Laboratori d'escolta interior",
+   "title": "Dues paraules a l'aigua d'un llac",
+   "lead": "Aquesta estona no serveix per resoldre el món. Serveix per escoltar què passa al teu cos quan s'hi posen dues presències: \"Vida\" i \"Món\". Recorre els tres passos i acaba amb una escolta d'un minut.",
+   "steps": [
+    {
+     "tab": "Pas 1 · Vida",
+     "title": "1. Deixar caure la paraula \"Vida\"",
+     "caption": "Pas 1: dipositar la paraula Vida",
+     "text": "No la defineixis. Deixa que aparegui dins teu, com si la dipositessis suaument a l'aigua d'un llac: Vida. Observa què respon el cos: el pit, la gola, el ventre, o potser gairebé res. Tot està bé."
+    },
+    {
+     "tab": "Pas 2 · Món",
+     "title": "2. Deixar que aparegui la paraula \"Món\"",
+     "caption": "Pas 2: deixar arribar la paraula Món",
+     "text": "Ara deixa que arribi una altra presència: Món, com a realitat viva més enllà de la idea. Nota què canvia al cos: hi ha més obertura, més tensió, més cansament o més pena? No intentis ordenar-ho."
+    },
+    {
+     "tab": "Pas 3 · Dues veus",
+     "title": "3. Reconèixer les dues veus",
+     "caption": "Pas 3: escoltar les dues veus",
+     "text": "Imagina que dins teu hi ha més d'una veu: una part que encara vol cuidar, participar i sostenir, i una altra part cansada que dubta i no vol que li demanin més. Totes dues tenen el seu lloc. Respira amb les dues, sense necessitat d'eliminar-ne cap."
+    }
+   ],
+   "prev": "Anterior",
+   "next": "Pas següent",
+   "to_timer": "Anar a l'escolta d'1 minut",
+   "note": "Si notar el cos t'incomoda, obre els ulls, mira al teu voltant o recolza els peus amb més força. Pots parar quan vulguis i tornar un altre dia."
+  },
+  "timer": {
+   "label": "Escolta d'1 minut",
+   "title": "Escoltar les veus que conviuen en tu",
+   "unit": "segons",
+   "msgs": [
+    "Prem iniciar per escoltar sense pressa quina part de tu s'acosta a la vida i quina continua protegint-se.",
+    "Nota els peus, les mans i la superfície que et sosté. Avui no cal resoldre el món en aquest minut.",
+    "Deixa que ressoni la paraula Vida i observa quina part de tu s'obre i quina es protegeix.",
+    "Escolta la part cansada o escèptica. Només necessita temps, suport i sinceritat.",
+    "Respira una vegada més. Nota l'espai on ets i deixa que tornar també sigui part de la pràctica.",
+    "Escolta completada. No has de decidir res definitiu avui; n'hi ha prou amb haver-te aturat a notar."
+   ],
+   "start": "Iniciar escolta d'1 minut",
+   "pause": "Pausar",
+   "resume": "Reprendre",
+   "again": "Tornar a fer l'escolta",
+   "reset": "Reiniciar",
+   "nojs": "Aquesta escolta necessita JavaScript. Sense, pots fer un minut de calma al teu ritme amb els mateixos passos."
+  },
+  "faq": {
+   "title": "Dubtes habituals sobre aquesta pràctica",
+   "items": [
+    {
+     "q": "Quant dura aquesta pràctica?",
+     "a": "Llegir la guia porta uns deu minuts. L'escolta final dura un minut i pots repetir-la quan vulguis."
+    },
+    {
+     "q": "Escollir la vida vol dir ser optimista?",
+     "a": "Vol dir decidir a què dediquem la nostra atenció i la nostra lleialtat. Hi caben la tristesa, la ràbia, la por i el dubte de no saber com acabarà."
+    },
+    {
+     "q": "Què faig si en notar el cos em sento pitjor?",
+     "a": "Obre els ulls, mira al teu voltant, recolza els peus amb més força o deixa la pràctica. Pots parar sempre i tornar un altre dia. Si necessites un suport més terapèutic, a L'Espiral et podem acompanyar.",
+     "links": [
+      {
+       "text": "L'Espiral",
+       "page": "espiral"
+      }
+     ]
+    },
+    {
+     "q": "Cal haver fet abans la primera pràctica?",
+     "a": "Les dues són independents i es complementen. La primera (\"Escollir la vida quan el món tremola\") ajuda a arribar al cos; aquesta segona s'atura en el que passa entre el món i tu.",
+     "links": [
+      {
+       "text": "Escollir la vida quan el món tremola",
+       "page": "elegir-la-vida"
+      }
+     ]
+    },
+    {
+     "q": "Puc fer-la en grup?",
+     "a": "Sí. Pots llegir-la en veu alta amb altres persones i compartir després què ha aparegut. Elara Social acompanya grups i entitats que volen recórrer El Treball que Reconnecta.",
+     "links": [
+      {
+       "text": "El Treball que Reconnecta",
+       "page": "inicio",
+       "anchor": "que-es"
+      }
+     ]
+    }
+   ]
+  },
+  "close": {
+   "quote": "Escollir la vida és triar cap on dirigim la nostra lleialtat, encara que no sapiguem com acaba.",
+   "care": "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. Si necessites un suport més terapèutic, els psicòlegs i terapeutes de L'Espiral et podem acompanyar.",
+   "to_spiral": "Seguir amb L'Espiral",
+   "to_resources": "Tornar a Recursos",
+   "prev": {
+    "label": "Pràctica anterior:",
+    "page": "elegir-la-vida",
+    "text": "Escollir la vida quan el món tremola"
+   },
+   "more_label": "Per continuar llegint",
+   "more": [
+    {
+     "page": "inicio",
+     "anchor": "que-es",
+     "label": "Què és El Treball que Reconnecta"
+    },
+    {
+     "page": "esperanza-activa",
+     "label": "Esperança Activa"
+    },
+    {
+     "page": "contacto",
+     "label": "Contacte"
+    }
+   ]
+  }
+ }
+}

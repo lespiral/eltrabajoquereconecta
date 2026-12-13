@@ -211,7 +211,14 @@
 <section class="rsec{% if s.plain %} rsec--white{% endif %}" id="{{ s.id }}"><div class="res__in">
   {{ ttl(s.title, s.label) }}
   <p class="res__lead">{{ s.lead }}</p>
-  <ul class="rgrid">{% for c in site.resources[s.group]["items"] %}<li>{{ rcard(c, aroot, 'h3', '(max-width: 700px) 100vw, 360px') }}</li>{% endfor %}</ul>
+  {% set all = site.resources[s.group]["items"] %}
+  {% set live = all|selectattr("page")|list if s.group == "practices" else all %}
+  {% set later = all|rejectattr("page")|list if s.group == "practices" else [] %}
+  <ul class="rgrid">{% for c in live %}<li>{{ rcard(c, aroot, 'h3', '(max-width: 700px) 100vw, 360px') }}</li>{% endfor %}</ul>
+  {% if later %}{# doc 97: les pràctiques disponibles a dalt; les etapes «Properament» en un segon grup amb H3, mateixa graella #}
+  <h3 class="rgroup">{{ site.resources.soon_group }}</h3>
+  <ul class="rgrid rgrid--soon">{% for c in later %}<li>{{ rcard(c, aroot, 'h4', '(max-width: 700px) 100vw, 360px') }}</li>{% endfor %}</ul>
+  {% endif %}
 </div></section>
 {% elif s.type == "offers" %}
 <section class="offers" id="{{ s.id }}"><div class="offers__in">

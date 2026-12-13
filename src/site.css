@@ -290,6 +290,8 @@ html:not(.js) .cam { display: none; }
 .rcard__more:focus-visible::after { outline: 3px solid var(--agua); outline-offset: -3px; }
 .rsec { padding: clamp(44px, 6vw, 80px) clamp(20px, 5vw, 72px); }
 .rsec--white { background: #fff; }
+.rgroup { margin: clamp(36px, 5vw, 56px) 0 0; font: 800 1.35rem/1.3 var(--font-head); color: var(--blau-900); }
+.rgroup + .rgrid { margin-top: 20px; }
 .rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; margin: clamp(24px, 4vw, 40px) 0 0; padding: 0; list-style: none; }
 .rsec .rcard__t { font-size: 20px; }
 
@@ -638,6 +640,12 @@ html:not(.js) .js-only { display: none !important; }
 .pg-pend__btns { display: flex; flex-wrap: wrap; gap: 10px; }
 .pg-pb { min-height: 44px; padding: .5em 1.2em; border: 2px solid rgba(255,255,255,.6); border-radius: 999px; background: transparent; color: #fff; font: 700 .95rem/1.2 var(--font-head); cursor: pointer; }
 .pg-pb[aria-pressed="true"] { background: var(--sol); border-color: var(--sol); color: var(--blau-900); }
+.pg-pb--auto { border-style: dashed; }
+.pg-pb--auto.is-on { background: #fff; border-color: #fff; border-style: solid; color: var(--blau-900); }
+.pg-pb[hidden] { display: none; }
+.pg-svgt { font: 800 15px/1 var(--font-head); text-anchor: middle; fill: var(--blau-800); letter-spacing: .02em; }
+.pg-dose__core { transition: none; }
+@media (prefers-reduced-motion: no-preference) { .pg-dose__core { transition: r .35s ease; } }
 .pg-psteps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .pg-pstep { padding: 16px 18px; border-radius: 14px; background: rgba(255,255,255,.1); }
 .pg-pstep[hidden] { display: none; }
@@ -666,6 +674,7 @@ html:not(.js) .js-only { display: none !important; }
 .snake--c { margin-inline: auto; margin-top: 18px; }
 .pg-end { padding: clamp(10px, 2vw, 24px) 0 clamp(44px, 6vw, 80px); }
 .pg-end__btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 0 1.6em; max-width: none; }
+.pg-next { text-align: center; margin: -.6em 0 1.8em; max-width: none; }
 .pg-more { text-align: center; }
 .pg-more__k { margin: 0 0 .5em; font: 800 .8rem/1.3 var(--font-head); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .pg-more ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; list-style: none; margin: 0; padding: 0; }

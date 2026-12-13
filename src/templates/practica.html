@@ -1,5 +1,7 @@
-{# Pràctica guiada «Elegir la vida cuando el mundo tiembla» (doc 96). Tot el contingut és HTML al carregar; el JavaScript (site.js, bloc «Pràctica guiada») només ensenya un pas o una pestanya cada cop i fa funcionar el cronòmetre.
-   Dades: data/pages/elegir-la-vida.json i data/ca/pages/elegir-la-vida.json (clau `practice`). Les imatges de les icones són SVG propis, decoratius (aria-hidden); el text que els acompanya és el contingut real. #}
+{# Pràctiques guiades (docs 96 i 97): la mateixa plantilla serveix per a les dues. L'ordre de les seccions (P.order), els ids, els fons (P.bg)
+   i els dibuixos (P.map.kind, P.practice.kind, P.lab.m1.kind, P.lab.m2.kind) vénen de les dades: data/pages/<pràctica>.json i data/ca/pages/<pràctica>.json (clau `practice`).
+   Tot el contingut és HTML al carregar; el JavaScript (site.js, bloc «Pràctica guiada») només ensenya un pas o una pestanya cada vegada i fa funcionar el cronòmetre.
+   Els dibuixos són SVG propis, decoratius (aria-hidden); el text que els acompanya és el contingut real. #}
 {% extends "base.html" %}
 {% from "_title.html" import ttl %}
 {% from "parts.html" import section %}
@@ -7,8 +9,11 @@
 {% macro arrow(d) %}<span aria-hidden="true">{{ d }}</span>{% endmacro %}
 {% block content %}
 {% set P = page.practice %}
-<article class="pg">
+{% set ORDER = P.order or ['practice', 'start', 'ways', 'lab', 'daily', 'faq', 'close'] %}
+{% set BG = P.bg or {} %}
 
+{# ───── Capçalera amb infografia ───── #}
+{% macro m_head(P) %}
 <header class="pg-head"><div class="pg-in pg-head__in">
   <div class="pg-head__text">
     <p class="pg-k">{{ P.kicker }}</p>
@@ -16,7 +21,7 @@
     <div data-rs><svg class="snake" viewBox="0 0 240 24" aria-hidden="true" focusable="false"><path d="M4 12C16 4 30 4 42 11S66 19 80 12 104 4 118 11 142 19 156 12 180 4 194 11 216 18 228 11" pathLength="100"/><circle r="5.5"/></svg></div>
     <p class="pg-lead">{{ P.lead }}</p>
     <p class="pg-by">{{ P.by.pre }}<a href="{{ aroot }}{{ pp['quien-soy'] }}">{{ site.author }}</a>{{ P.by.post }}<time datetime="{{ page.modified }}">{{ date_text }}</time></p>
-    <p class="pg-cta"><a class="pg-btn pg-btn--navy" href="#practica">{{ P.buttons.start }}</a> <a class="pg-btn pg-btn--line" href="#minuto">{{ P.buttons.timer }}</a></p>
+    <p class="pg-cta"><a class="pg-btn pg-btn--navy" href="{{ P.buttons.start_href or '#practica' }}">{{ P.buttons.start }}</a> <a class="pg-btn pg-btn--line" href="{{ P.buttons.timer_href or '#minuto' }}">{{ P.buttons.timer }}</a></p>
   </div>
 
   <div class="pg-head__map">
@@ -32,7 +37,13 @@
         <p class="pg-map__t">{{ s.title }}</p>
         <p class="pg-map__out">{{ s.outer }}</p>
         <div class="pg-map__fig">
-          {% if loop.first %}
+          {% if P.map.kind == 'wall' %}
+            {% if loop.first %}
+            <svg viewBox="0 0 400 230" aria-hidden="true" focusable="false"><path d="M10 34 Q100 8 200 34 T390 34" fill="none" stroke="#e2c668" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><path d="M10 206 Q100 230 200 206 T390 206" fill="none" stroke="#e2c668" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><circle cx="88" cy="118" r="52" fill="#e3f0f1" stroke="#1d6f7a" stroke-width="3"/><circle cx="312" cy="118" r="52" fill="#e4ece0" stroke="#557e4c" stroke-width="3"/><rect x="190" y="48" width="20" height="140" rx="5" fill="#01315b"/><text class="pg-svgt" x="88" y="124">{{ P.map.labels[0] }}</text><text class="pg-svgt" x="312" y="124">{{ P.map.labels[1] }}</text></svg>
+            {% else %}
+            <svg viewBox="0 0 400 230" aria-hidden="true" focusable="false"><path d="M10 34 Q100 8 200 34 T390 34" fill="none" stroke="#1d6f7a" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><path d="M10 206 Q100 230 200 206 T390 206" fill="none" stroke="#1d6f7a" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><circle cx="88" cy="118" r="52" fill="#e3f0f1" stroke="#1d6f7a" stroke-width="3"/><circle cx="312" cy="118" r="52" fill="#e4ece0" stroke="#557e4c" stroke-width="3"/><path d="M142 118 C 172 96, 228 140, 258 118" fill="none" stroke="#01315b" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/><circle cx="200" cy="118" r="9" fill="#e2c668" stroke="#01315b" stroke-width="2.5"/><text class="pg-svgt" x="88" y="124">{{ P.map.labels[0] }}</text><text class="pg-svgt" x="312" y="124">{{ P.map.labels[1] }}</text></svg>
+            {% endif %}
+          {% elif loop.first %}
           <svg viewBox="0 0 400 230" aria-hidden="true" focusable="false"><path d="M10 40 Q100 10 200 40 T390 40" fill="none" stroke="#e2c668" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><path d="M10 200 Q100 230 200 200 T390 200" fill="none" stroke="#e2c668" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><rect x="115" y="46" width="170" height="114" rx="22" fill="none" stroke="#01315b" stroke-width="3.5" stroke-dasharray="10 6"/><circle cx="200" cy="103" r="32" fill="#e2c668" fill-opacity=".9" stroke="#01315b" stroke-width="3"/><circle cx="200" cy="103" r="10" fill="#01315b"/><g stroke="#01315b" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M55 103 L98 103 M90 97 L98 103 L90 109"/><path d="M345 103 L302 103 M310 97 L302 103 L310 109"/></g></svg>
           {% else %}
           <svg viewBox="0 0 400 230" aria-hidden="true" focusable="false"><path d="M10 40 Q100 10 200 40 T390 40" fill="none" stroke="#1d6f7a" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><path d="M10 200 Q100 230 200 200 T390 200" fill="none" stroke="#1d6f7a" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><circle cx="200" cy="103" r="62" fill="#557e4c" fill-opacity=".14" stroke="#557e4c" stroke-width="2" stroke-dasharray="3 5"/><circle cx="200" cy="103" r="40" fill="#557e4c" fill-opacity=".9" stroke="#3d5f35" stroke-width="3"/><circle cx="200" cy="103" r="14" fill="#e2c668"/></svg>
@@ -45,12 +56,18 @@
     </div>
   </div>
 </div></header>
+{% endmacro %}
 
+{# ───── En resumen ───── #}
+{% macro m_summary(P) %}
 <section class="pg-sum" aria-labelledby="pg-sum-t"><div class="pg-in"><div class="pg-sum__in">
   <p><strong id="pg-sum-t">{{ P.summary.label }}:</strong> {{ P.summary.text }}</p>
 </div></div></section>
+{% endmacro %}
 
-<section class="pg-sec pg-sec--white" id="practica"><div class="pg-in">
+{# ───── La pràctica: tres passos + cronòmetre d'1 minut ───── #}
+{% macro m_practice(P) %}
+<section class="pg-sec pg-sec--{{ BG.get('practice', 'white') }}" id="{{ P.practice.id or 'practica' }}"><div class="pg-in">
   {{ ttl(P.practice.title, P.practice.kicker) }}
   <p class="pg-intro">{{ P.practice.lead }}</p>
 
@@ -62,11 +79,27 @@
       {% for st in P.practice.steps %}
       <li class="pg-step" id="paso-{{ loop.index }}">
         <figure class="pg-step__fig">
+          {% if P.practice.kind == 'words' %}
+          <svg viewBox="0 0 260 220" aria-hidden="true" focusable="false">
+            <ellipse cx="130" cy="140" rx="112" ry="48" fill="#1d6f7a" fill-opacity=".1" stroke="#1d6f7a" stroke-width="2.4"/>
+            {% if loop.index == 1 %}
+            <circle cx="130" cy="140" r="12" fill="none" stroke="#1d6f7a" stroke-width="2.4"/><circle cx="130" cy="140" r="26" fill="none" stroke="#1d6f7a" stroke-width="2" opacity=".6" stroke-dasharray="4 5"/><circle cx="130" cy="140" r="42" fill="none" stroke="#1d6f7a" stroke-width="1.8" opacity=".35" stroke-dasharray="4 5"/>
+            <path d="M130 56 C 144 82 144 100 130 112 C 116 100 116 82 130 56Z" fill="#e2c668" stroke="#01315b" stroke-width="2"/>
+            {% elif loop.index == 2 %}
+            <circle cx="92" cy="140" r="10" fill="none" stroke="#1d6f7a" stroke-width="2.4" opacity=".5"/><circle cx="92" cy="140" r="24" fill="none" stroke="#1d6f7a" stroke-width="2" opacity=".35" stroke-dasharray="4 5"/>
+            <circle cx="170" cy="140" r="12" fill="none" stroke="#557e4c" stroke-width="2.4"/><circle cx="170" cy="140" r="28" fill="none" stroke="#557e4c" stroke-width="2" opacity=".6" stroke-dasharray="4 5"/><circle cx="170" cy="140" r="44" fill="none" stroke="#557e4c" stroke-width="1.8" opacity=".35" stroke-dasharray="4 5"/>
+            <path d="M170 60 C 183 84 183 100 170 112 C 157 100 157 84 170 60Z" fill="#b9d4ad" stroke="#01315b" stroke-width="2"/>
+            {% else %}
+            <circle cx="106" cy="128" r="46" fill="#e2c668" fill-opacity=".4" stroke="#01315b" stroke-width="2.4"/><circle cx="156" cy="128" r="46" fill="#1d6f7a" fill-opacity=".25" stroke="#1d6f7a" stroke-width="2.4" stroke-dasharray="6 5"/><circle cx="131" cy="128" r="8" fill="#01315b"/>
+            {% endif %}
+          </svg>
+          {% else %}
           <svg viewBox="0 0 260 220" aria-hidden="true" focusable="false">
             <path d="M30 185 Q130 175 230 185" fill="none" stroke="#557e4c" stroke-width="5" stroke-linecap="round"/><circle cx="105" cy="172" r="8" fill="#557e4c"/><circle cx="155" cy="172" r="8" fill="#557e4c"/>
             <ellipse cx="130" cy="115" rx="75" ry="45" fill="#1d6f7a" fill-opacity=".1" stroke="#1d6f7a" stroke-width="2.4" stroke-dasharray="4 5"{% if loop.index == 1 %} opacity=".25"{% endif %}/>
             <g{% if loop.index < 3 %} opacity=".2"{% endif %}><circle cx="130" cy="110" r="27" fill="#e2c668" fill-opacity=".35"/><path d="M130 85 C142 102 142 118 130 125 C118 118 118 102 130 85Z" fill="#e2c668" stroke="#01315b" stroke-width="2"/></g>
           </svg>
+          {% endif %}
           <figcaption>{{ st.caption }}</figcaption>
         </figure>
         <div class="pg-step__body">
@@ -105,8 +138,11 @@
     <noscript><p class="pg-timer__nojs">{{ P.timer.nojs }}</p></noscript>
   </div>
 </div></section>
+{% endmacro %}
 
-<section class="pg-sec pg-sec--cream" id="punto-de-partida"><div class="pg-in">
+{# ───── El punt de partida ───── #}
+{% macro m_start(P) %}
+<section class="pg-sec pg-sec--{{ BG.get('start', 'cream') }}" id="{{ P.start.id or 'punto-de-partida' }}"><div class="pg-in">
   {{ ttl(P.start.title, P.start.kicker) }}
   <p class="pg-intro">{{ P.start.lead }}</p>
   <div class="pg-scene">
@@ -120,18 +156,22 @@
     {% endfor %}
   </ol>
 </div></section>
+{% endmacro %}
 
-<section class="pg-sec pg-sec--white" id="cuatro-maneras"><div class="pg-in">
+{# ───── Quatre maneres / quatre malentesos (pestanyes) ───── #}
+{% macro m_ways(P) %}
+{% set px = P.ways.prefix or 'senal' %}
+<section class="pg-sec pg-sec--{{ BG.get('ways', 'white') }}" id="{{ P.ways.id or 'cuatro-maneras' }}"><div class="pg-in">
   {{ ttl(P.ways.title, P.ways.kicker) }}
   <p class="pg-intro">{{ P.ways.lead }}</p>
   <div class="pg-ways" data-ways>
     <div class="pg-tabs js-only" data-tabs>
       {% for w in P.ways["items"] %}
-      <button type="button" class="pg-tab" id="tab-senal-{{ loop.index }}" data-i="{{ loop.index0 }}" aria-controls="senal-{{ loop.index }}"><span class="pg-tab__k">{{ w.tab }}</span><span class="pg-tab__n">{{ w.name }}</span><span class="pg-tab__s">{{ w.short }}</span></button>
+      <button type="button" class="pg-tab" id="tab-{{ px }}-{{ loop.index }}" data-i="{{ loop.index0 }}" aria-controls="{{ px }}-{{ loop.index }}"><span class="pg-tab__k">{{ w.tab }}</span><span class="pg-tab__n">{{ w.name }}</span><span class="pg-tab__s">{{ w.short }}</span></button>
       {% endfor %}
     </div>
     {% for w in P.ways["items"] %}
-    <article class="pg-way" id="senal-{{ loop.index }}">
+    <article class="pg-way" id="{{ px }}-{{ loop.index }}">
       <p class="pg-way__k">{{ w.label }}</p>
       <h3>{{ w.heading }}</h3>
       <p class="pg-way__d">{{ w.text }}</p>
@@ -144,7 +184,10 @@
     {% endfor %}
   </div>
 </div></section>
+{% endmacro %}
 
+{# ───── Laboratori (secció blau fosc) ───── #}
+{% macro m_lab(P) %}
 <section class="pg-lab" id="laboratorio"><div class="pg-in">
   {{ ttl(P.lab.title, P.lab.kicker, dark=True, kcls='pg-lab__k') }}
   <p class="pg-lab__lead">{{ P.lab.lead }}</p>
@@ -156,7 +199,11 @@
       <p class="pg-model__d">{{ P.lab.m1.text }}</p>
       <div class="pg-model__vis">
         <figure class="pg-pres">
+          {% if P.lab.m1.kind == 'dose' %}
+          <svg viewBox="0 0 300 250" aria-hidden="true" focusable="false"><circle class="pg-dose__core" cx="150" cy="125" r="59" fill="#b9d4ad" fill-opacity=".45" stroke="#b9d4ad" stroke-width="2"/><circle class="pg-dose__ring" cx="150" cy="125" r="82" fill="none" stroke="#e2c668" stroke-width="8" stroke-dasharray="10 6"/><circle cx="150" cy="125" r="14" fill="#fff"/></svg>
+          {% else %}
           <svg viewBox="0 0 300 250" aria-hidden="true" focusable="false"><circle class="pg-pres__f" cx="150" cy="125" r="74" fill="#557e4c" fill-opacity=".3" stroke="#b9d4ad" stroke-width="2"/><circle class="pg-pres__a" cx="150" cy="125" r="79" fill="none" stroke="#e2c668" stroke-width="9" stroke-dasharray="8 5"/><circle cx="150" cy="125" r="18" fill="#fff"/></svg>
+          {% endif %}
         </figure>
         <div class="pg-model__ctl">
           <div class="pg-range js-only">
@@ -184,11 +231,16 @@
       <h3>{{ P.lab.m2.title }}</h3>
       <div class="pg-model__vis pg-model__vis--col">
         <figure class="pg-pend" data-pend-fig>
+          {% if P.lab.m2.kind == 'words' %}
+          <svg viewBox="0 0 460 200" aria-hidden="true" focusable="false"><path d="M110 100 C180 40 280 160 350 100" fill="none" stroke="#b9d4ad" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><g class="pg-pend__p" data-pole="0"><circle cx="110" cy="100" r="64" fill="none" stroke="#e2c668" stroke-width="2" stroke-dasharray="4 6" opacity=".5"/><circle cx="110" cy="100" r="46" fill="#e2c668" fill-opacity=".22" stroke="#e2c668" stroke-width="3"/></g><g class="pg-pend__p" data-pole="1"><circle cx="350" cy="100" r="78" fill="none" stroke="#b9d4ad" stroke-width="2" stroke-dasharray="4 6" opacity=".5"/><circle cx="350" cy="100" r="56" fill="#557e4c" fill-opacity=".3" stroke="#b9d4ad" stroke-width="3"/></g><circle class="pg-pend__dot" cx="110" cy="174" r="9" fill="#fff" stroke="#1d6f7a" stroke-width="3"/></svg>
+          {% else %}
           <svg viewBox="0 0 460 200" aria-hidden="true" focusable="false"><path d="M110 100 C180 40 280 160 350 100" fill="none" stroke="#b9d4ad" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><g class="pg-pend__p" data-pole="0"><circle cx="110" cy="100" r="50" fill="#e2c668" fill-opacity=".22" stroke="#e2c668" stroke-width="3"/></g><g class="pg-pend__p" data-pole="1"><circle cx="350" cy="100" r="50" fill="#557e4c" fill-opacity=".3" stroke="#b9d4ad" stroke-width="3"/></g><circle class="pg-pend__dot" cx="110" cy="174" r="9" fill="#fff" stroke="#1d6f7a" stroke-width="3"/></svg>
+          {% endif %}
           <figcaption class="pg-pend__poles"><span>{{ P.lab.m2.poles[0] }}</span><span>{{ P.lab.m2.poles[1] }}</span></figcaption>
         </figure>
         <div class="pg-pend__btns js-only" role="group" aria-label="{{ P.lab.m2.title }}">
           {% for b in P.lab.m2.buttons %}<button type="button" class="pg-pb" data-i="{{ loop.index0 }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ b }}</button>{% endfor %}
+          {% if P.lab.m2.auto %}<button type="button" class="pg-pb pg-pb--auto" data-auto data-on="{{ P.lab.m2.auto.stop }}" data-off="{{ P.lab.m2.auto.label }}">{{ P.lab.m2.auto.label }}</button>{% endif %}
         </div>
         <ol class="pg-psteps">
           {% for s in P.lab.m2.steps %}
@@ -204,8 +256,11 @@
 
   </div>
 </div></section>
+{% endmacro %}
 
-<section class="pg-sec pg-sec--cream" id="dia-a-dia"><div class="pg-in">
+{# ───── Gestos del dia a dia ───── #}
+{% macro m_daily(P) %}
+<section class="pg-sec pg-sec--{{ BG.get('daily', 'cream') }}" id="dia-a-dia"><div class="pg-in">
   {{ ttl(P.daily.title, P.daily.kicker) }}
   <p class="pg-intro">{{ P.daily.lead }}</p>
   <ol class="pg-daily">
@@ -219,8 +274,11 @@
     {% endfor %}
   </ol>
 </div></section>
+{% endmacro %}
 
-<section class="pg-sec pg-sec--white" id="preguntas-frecuentes"><div class="pg-in pg-in--text">
+{# ───── Preguntes freqüents (el text visible és el mateix del JSON-LD) ───── #}
+{% macro m_faq(P) %}
+<section class="pg-sec pg-sec--{{ BG.get('faq', 'white') }}" id="preguntas-frecuentes"><div class="pg-in pg-in--text">
   {{ ttl(P.faq.title) }}
   <div class="pg-faq">
     {% for f in P.faq["items"] %}
@@ -231,14 +289,18 @@
     {% endfor %}
   </div>
 </div></section>
+{% endmacro %}
 
-<section class="pg-sec pg-sec--cream pg-close"><div class="pg-in pg-in--text">
+{# ───── Cloenda: cita, «Cuidar el ritme», botons i enllaços ───── #}
+{% macro m_close(P) %}
+<section class="pg-sec pg-sec--{{ BG.get('close', 'cream') }} pg-close"><div class="pg-in pg-in--text">
   <blockquote class="pg-quote"><p>{{ P.close.quote }}</p></blockquote>
   {{ snake_c() }}
 </div></section>
 {{ section(care, aroot) }}
 <section class="pg-end"><div class="pg-in pg-in--text">
   <p class="pg-end__btns"><a class="pg-btn pg-btn--navy" href="{{ aroot }}{{ pp['espiral'] }}">{{ P.close.to_spiral }}</a> <a class="pg-btn pg-btn--line" href="{{ aroot }}{{ library_href }}">{{ P.close.to_resources }}</a></p>
+  {% for l in [P.close.prev, P.close.next] if l %}<p class="pg-next">{{ l.label }} <a href="{{ aroot }}{{ pp[l.page] }}">{{ l.text }}</a></p>{% endfor %}
   <nav class="pg-more" aria-label="{{ P.close.more_label }}">
     <p class="pg-more__k">{{ P.close.more_label }}</p>
     <ul>
@@ -246,6 +308,20 @@
     </ul>
   </nav>
 </div></section>
+{% endmacro %}
 
+<article class="pg">
+{{ m_head(P) }}
+{{ m_summary(P) }}
+{% for b in ORDER %}
+{% if b == 'practice' %}{{ m_practice(P) }}
+{% elif b == 'start' %}{{ m_start(P) }}
+{% elif b == 'ways' %}{{ m_ways(P) }}
+{% elif b == 'lab' %}{{ m_lab(P) }}
+{% elif b == 'daily' %}{{ m_daily(P) }}
+{% elif b == 'faq' %}{{ m_faq(P) }}
+{% elif b == 'close' %}{{ m_close(P) }}
+{% endif %}
+{% endfor %}
 </article>
 {% endblock %}

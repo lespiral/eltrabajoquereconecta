@@ -163,6 +163,7 @@
   },
   "resources": {
     "soon": "Próximamente",
+    "soon_group": "En preparación",
     "prev": "Anterior",
     "next": "Siguiente",
     "read": "Leer el artículo",
@@ -185,6 +186,22 @@
               1200
             ],
             "alt": "Mujer de unos cincuenta años esperando en una parada de autobús, con el móvil en la mano y la mirada baja, en una avenida con plátanos de sombra"
+          }
+        },
+        {
+          "page": "elegir-la-vida-ojos-abiertos",
+          "label": "Práctica guiada · Escucha de 1 minuto",
+          "title": "Elegir la vida con los ojos abiertos",
+          "text": "Una práctica para salir del vaivén entre cerrarte y saturarte, y mirar lo difícil con claridad y con corazón.",
+          "badge": "Sesión 2",
+          "link": "Hacer la práctica",
+          "photo": {
+            "src": "practicas/con-los-ojos-abiertos",
+            "widths": [
+              600,
+              1200
+            ],
+            "alt": "Mujer de unos cuarenta y cinco años, de pie en una cocina pequeña por la noche, con el móvil en la mano y la mirada perdida hacia la ventana"
           }
         },
         {

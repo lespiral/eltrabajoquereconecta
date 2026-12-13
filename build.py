@@ -379,6 +379,8 @@ for lang in LANGS:
         if p.get("practice"):   # pràctica guiada (doc 96): data en text llarg i el bloc «Cuidar el ritme» ja publicat a Recursos, tal qual
             extra["date_text"] = fecha_larga(p["modified"], lang)
             extra["care"] = next(s for s in pages["recursos"]["sections"] if s.get("style") == "care")
+            if p["practice"].get("close", {}).get("care"):   # doc 97: la pràctica 2 porta el seu text (sense la frase «No sustituye…»); el contacte és el mateix
+                extra["care"] = dict(extra["care"], paragraphs=[p["practice"]["close"]["care"]])
             for f in p["practice"]["faq"]["items"]:
                 if "\u00ab" in f["a"] or "\u00bb" in f["a"]:
                     errors.append(f"{p['file']}: cometes « » a la FAQ (només cometes rectes)")

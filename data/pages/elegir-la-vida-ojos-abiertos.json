@@ -1,0 +1,376 @@
+{
+ "title": "Elegir la vida con los ojos abiertos",
+ "h1": "Elegir la vida con los ojos abiertos",
+ "slug": "recursos/elegir-la-vida-con-los-ojos-abiertos",
+ "template": "practica.html",
+ "section": "recursos",
+ "jsonld": "practice",
+ "og_type": "article",
+ "description": "Práctica guiada para salir del vaivén entre cerrarte y saturarte ante las malas noticias. Con una escucha de 1 minuto. Guía de Aleix Boronat.",
+ "published": "2026-12-13",
+ "modified": "2026-12-13",
+ "og": {
+  "file": "practicas/con-los-ojos-abiertos-og.jpg",
+  "alt": "Mujer de unos cuarenta y cinco años, de pie en una cocina pequeña por la noche, con el móvil en la mano y la mirada perdida hacia la ventana"
+ },
+ "practice": {
+  "order": [
+   "start",
+   "ways",
+   "lab",
+   "daily",
+   "practice",
+   "faq",
+   "close"
+  ],
+  "bg": {
+   "start": "cream",
+   "ways": "white",
+   "daily": "cream",
+   "practice": "white",
+   "faq": "cream",
+   "close": "white"
+  },
+  "kicker": "Práctica guiada · Sesión 2",
+  "lead": "A veces apartamos la mirada de las noticias difíciles porque nos importan demasiado. Esta práctica te ayuda a salir del vaivén entre cerrarte y saturarte, y a mirar la realidad con claridad y con corazón.",
+  "by": {
+   "pre": "Por ",
+   "post": ", terapeuta gestalt, facilitador de El Trabajo que Reconecta · Actualizado el "
+  },
+  "buttons": {
+   "start": "Entender el vaivén",
+   "start_href": "#contexto",
+   "timer": "Ir a la escucha",
+   "timer_href": "#escucha"
+  },
+  "summary": {
+   "label": "En resumen",
+   "text": "Una práctica guiada para salir del vaivén entre cerrarte ante las malas noticias y saturarte con ellas. Incluye dos juegos para notar qué le pasa a tu cuerpo y una escucha final de un minuto."
+  },
+  "map": {
+   "kind": "wall",
+   "label": "Orientación interior",
+   "switch_label": "Orientación interior",
+   "what": "Qué pasa aquí:",
+   "labels": [
+    "TÚ",
+    "MUNDO"
+   ],
+   "states": [
+    {
+     "button": "Mirada apartada",
+     "title": "Mirada apartada",
+     "outer": "EL MURO DEL \"TODO IRÁ BIEN\"",
+     "core": "Mirada apartada",
+     "text": "Para sentir menos, nos decimos que todo irá bien o cambiamos de tema. El muro calma el momento, pero también nos separa de lo que amamos."
+    },
+    {
+     "button": "Mirada abierta",
+     "title": "Mirada abierta",
+     "outer": "VÍNCULO SIN NEGAR NADA",
+     "core": "Corazón presente y vinculado",
+     "text": "Dejamos que el mundo nos importe y seguimos con los pies en el suelo. Vemos el daño con claridad y mantenemos el vínculo con lo que queremos cuidar."
+    }
+   ]
+  },
+  "start": {
+   "id": "contexto",
+   "kicker": "El punto de partida",
+   "title": "Nos importa tanto que a veces miramos hacia otro lado",
+   "lead": "Hay un cansancio silencioso en mirar de frente lo que pasa. Entre recibir demasiado impacto y dejar de sentir, el corazón se va agotando.",
+   "scene": {
+    "label": "Escena cotidiana · Un jueves por la noche",
+    "title": "Una pequeña grieta delante de la pantalla, antes de cenar",
+    "text": "Son las nueve menos cuarto. Llegas a casa después de un día largo y te sientas un momento en el sofá. Abres el móvil y aparece la foto de un bosque quemado o el testimonio de una familia que pierde su casa. Notas una punzada en el pecho, una grieta silenciosa. Casi al mismo segundo, sin pensarlo, cierras la pestaña, vas a la cocina a calentar la cena y pones música de fondo. Lo haces sin frialdad ni egoísmo: no sabías cómo sostener esa pena sin hundirte antes de terminar el día."
+   },
+   "signs": [
+    {
+     "title": "El péndulo que cansa",
+     "text": "Oscilamos entre querer saberlo todo hasta saturarnos y cerrar el grifo emocional para poder seguir rindiendo."
+    },
+    {
+     "title": "El cansancio moral",
+     "text": "Vivir en sistemas que desgastan la naturaleza y los vínculos, mientras hacemos como si nada, deja un desgaste profundo."
+    },
+    {
+     "title": "El dolor como vínculo",
+     "text": "Sentir tristeza, rabia o miedo por el mundo muestra que seguimos en relación con la Tierra y con quienes la habitamos."
+    },
+    {
+     "title": "Dirección, sin garantías",
+     "text": "Elegir la vida es decidir a qué dedicamos nuestra atención, sensibilidad y lealtad, aunque no sepamos cómo acabará todo."
+    }
+   ]
+  },
+  "ways": {
+   "id": "cuatro-malentendidos",
+   "prefix": "malentendido",
+   "kicker": "Cuatro malentendidos",
+   "title": "Cuatro ideas que nos alejan de elegir la vida",
+   "lead": "Solemos rechazar la invitación a implicarnos porque la confundimos con exigencias imposibles. Recorre estos cuatro malentendidos y descubre una alternativa más humana y habitable.",
+   "q_label": "Pregunta brújula para hacerte hoy",
+   "s_label": "Situación cotidiana",
+   "g_label": "Una orientación realista",
+   "items": [
+    {
+     "tab": "Malentendido 01",
+     "name": "Pensar en positivo",
+     "short": "Tapar el daño con frases bonitas",
+     "label": "Malentendido sobre la esperanza",
+     "heading": "Esperanza con los ojos abiertos",
+     "text": "Obligarnos a creer que \"todo saldrá bien\" o mirar solo el lado amable de las cosas es una forma de negación. Cuando maquillamos la realidad, perdemos la capacidad de responder con verdad a lo que de verdad está en riesgo.",
+     "question": "¿Qué verdad incómoda estoy endulzando porque me da miedo mirarla de frente?",
+     "street": "En el comedor del trabajo, alguien comenta preocupado la falta de lluvia de los últimos meses. Enseguida otra persona responde: \"Bah, no os agobiéis, la tecnología inventará algo\", y la charla pasa a las vacaciones.",
+     "gesture": "Cambia \"seguro que todo se arregla\" por \"no sé cómo acabará, pero no quiero apartar la mirada ni dejar de cuidar este lugar\". La lealtad no necesita garantías de éxito para tener sentido."
+    },
+    {
+     "tab": "Malentendido 02",
+     "name": "Salvar el mundo",
+     "short": "Exigirse poder con todo",
+     "label": "Malentendido sobre la responsabilidad",
+     "heading": "Dar pasos modestos, junto a otras personas",
+     "text": "Si creemos que elegir la vida significa resolver todas las crisis o ser siempre útiles y ejemplares, nos quemamos enseguida. El cambio profundo es un movimiento compartido, hecho de pasos modestos.",
+     "question": "¿Qué diferencia hay entre sentirme obligado a salvarlo todo y decidir no abandonar el vínculo?",
+     "street": "Te apuntas a tres comisiones del barrio, sigues todas las campañas ambientales y sientes culpa cada vez que descansas un sábado por la mañana porque \"hay demasiado por hacer\".",
+     "gesture": "Pasa de \"tengo que arreglarlo todo yo\" a \"hoy puedo mantenerme cerca de lo que me importa sin exigirme poder con todo\"."
+    },
+    {
+     "tab": "Malentendido 03",
+     "name": "Ser invulnerable",
+     "short": "Confundir dureza con madurez",
+     "label": "Malentendido sobre la fortaleza",
+     "heading": "La sensibilidad como señal de vínculo",
+     "text": "A menudo confundimos dureza con madurez y pensamos que sentir pena por un bosque quemado o angustia por el futuro nos hace demasiado vulnerables. Ese dolor muestra que seguimos queriendo.",
+     "question": "¿Qué pasaría si dejara de ver mi sensibilidad como un defecto y la reconociera como una señal de vínculo?",
+     "street": "Lees una noticia sobre la pérdida de especies en los mares y notas un nudo en la garganta. Enseguida te lo tragas con un \"no seas ingenuo, el mundo siempre ha funcionado así\".",
+     "gesture": "Deja que lo que quieres vuelva a pesar dentro de ti. Estar vivo incluye conservar la capacidad de dejarnos afectar."
+    },
+    {
+     "tab": "Malentendido 04",
+     "name": "Urgencia constante",
+     "short": "Vivir en alerta permanente",
+     "label": "Malentendido sobre el ritmo",
+     "heading": "Un ritmo sostenible empieza en el cuerpo",
+     "text": "Vivir en estado de emergencia continua agota nuestras reservas y nos hace reaccionar desde el miedo. Una elección sostenible nace de un cuerpo asentado, lejos de la crispación.",
+     "question": "¿Estoy actuando desde un lugar sereno y asentado, o desde la aceleración del miedo?",
+     "street": "Discutes acaloradamente en cada sobremesa familiar para convencer a todo el mundo de la gravedad del momento, y terminas con la mandíbula tensa y sensación de soledad.",
+     "gesture": "Antes de hablar o actuar, haz una pausa lo bastante amable para que la respiración baje. Escucha desde dónde nace tu impulso."
+    }
+   ]
+  },
+  "lab": {
+   "kicker": "Un laboratorio para jugar",
+   "title": "Entre cerrarse y desbordarse",
+   "lead": "Dos juegos para notar qué le pasa a tu cuerpo cuando el mundo te importa. Aquí no hay respuestas correctas: solo observar.",
+   "m1": {
+    "kind": "dose",
+    "kicker": "Modelo 1 · Dosificar la atención",
+    "title": "Encontrar un punto de apertura habitable",
+    "text": "Mueve el control y observa qué cambia en tu cuerpo según cómo te relacionas con el dolor del mundo: desde cerrarte del todo hasta recibirlo todo sin filtro, pasando por el centro asentado.",
+    "label": "Dosificar la atención",
+    "min": "0% cerrarse del todo",
+    "max": "100% sin filtro",
+    "breath": "Estado del corazón y del cuerpo",
+    "response": "Capacidad de actuar",
+    "states": [
+     {
+      "range": "Menos de 30 %",
+      "name": "Desconexión",
+      "breath": "Endurecido y distante",
+      "response": "Inercia e indiferencia",
+      "drawing": "Sin contacto, el corazón se adormece"
+     },
+     {
+      "range": "30 % a 70 %",
+      "name": "Presencia con los pies en el suelo",
+      "breath": "Abierto y sostenido",
+      "response": "Discernimiento claro",
+      "drawing": "Abierto para sentir, asentado para sostener"
+     },
+     {
+      "range": "Más de 70 %",
+      "name": "Saturación",
+      "breath": "Desbordado y en alarma",
+      "response": "Bloqueo o reacción impulsiva",
+      "drawing": "Demasiado impacto sin apoyo agota"
+     }
+    ]
+   },
+   "m2": {
+    "kind": "words",
+    "kicker": "Modelo 2 · Resonancia en el cuerpo",
+    "title": "Cómo resuenan dentro de ti dos palabras",
+    "buttons": [
+     "Palabra \"Vida\"",
+     "Palabra \"Mundo\""
+    ],
+    "auto": {
+     "label": "Alternancia suave",
+     "stop": "Detener la alternancia"
+    },
+    "poles": [
+     "VIDA · Lo cercano",
+     "MUNDO · Lo común"
+    ],
+    "steps": [
+     {
+      "kicker": "Observación 1 · El polo íntimo",
+      "title": "Cuando escuchas la palabra \"Vida\"",
+      "text": "A menudo toca algo cercano: la respiración, el cuerpo, la ternura o el recuerdo de lo que late. También puede despertar una parte cansada que desconfía de cualquier invitación que suene demasiado grande. Obsérvalo sin juzgar."
+     },
+     {
+      "kicker": "Observación 2 · El polo colectivo",
+      "title": "Cuando escuchas la palabra \"Mundo\"",
+      "text": "Quizá \"mundo\" te llega como una carga pesada o activa tensión en la garganta y los hombros. O quizá despierta un amor profundo por lo frágil. \"Vida\" y \"Mundo\" no resuenan igual: notar la diferencia ya es empezar a escuchar."
+     }
+    ]
+   }
+  },
+  "daily": {
+   "kicker": "En el día a día",
+   "title": "Tres pequeñas orientaciones para cada jornada",
+   "lead": "Elegir la vida cabe en gestos humildes: mantenernos cerca de lo que importa sin exigirnos poder con todo.",
+   "items": [
+    {
+     "kicker": "Por la mañana",
+     "title": "La pausa antes de reaccionar",
+     "text": "Cuando leas una noticia o un mensaje que te remueve mientras desayunas, haz una pausa de tres segundos antes de pasar a la siguiente tarea. Pregúntate en silencio: \"¿Desde dónde quiero responder hoy: desde el miedo o desde el vínculo?\"",
+     "anchor": "Clave: elegir la dirección de la lealtad"
+    },
+    {
+     "kicker": "En movimiento",
+     "title": "Dejar el cuerpo abierto ante lo que quieres",
+     "text": "Mientras caminas por el parque del barrio o pasas ante unas obras que se llevan un rincón verde, nota si aparece la tentación de acelerar el paso y endurecer el pecho. Permítete sentir una punzada de cariño o de pena sin convertirla en desesperación.",
+     "anchor": "Clave: el dolor por el mundo habla de vínculo"
+    },
+    {
+     "kicker": "En las relaciones",
+     "title": "Honrar las partes que dudan",
+     "text": "Cuando hables con alguien escéptico o desbordado por el futuro (o cuando lo estés tú), escucha el cansancio que hay bajo su defensa en lugar de convencer con discursos optimistas. Reconocerlo ya crea un espacio de confianza.",
+     "anchor": "Clave: acompañar las defensas sin pelearse con ellas"
+    }
+   ]
+  },
+  "practice": {
+   "id": "escucha",
+   "kind": "words",
+   "kicker": "Laboratorio de escucha interior",
+   "title": "Dos palabras en el agua de un lago",
+   "lead": "Este rato no sirve para resolver el mundo. Sirve para escuchar qué pasa en tu cuerpo cuando se posan dos presencias: \"Vida\" y \"Mundo\". Recorre los tres pasos y termina con una escucha de un minuto.",
+   "steps": [
+    {
+     "tab": "Paso 1 · Vida",
+     "title": "1. Dejar caer la palabra \"Vida\"",
+     "caption": "Paso 1: depositar la palabra Vida",
+     "text": "No la definas. Deja que aparezca dentro de ti, como si la depositaras suavemente en el agua de un lago: Vida. Observa qué responde el cuerpo: el pecho, la garganta, el vientre, o quizá casi nada. Todo está bien."
+    },
+    {
+     "tab": "Paso 2 · Mundo",
+     "title": "2. Dejar que aparezca la palabra \"Mundo\"",
+     "caption": "Paso 2: dejar llegar la palabra Mundo",
+     "text": "Ahora deja que llegue otra presencia: Mundo, como realidad viva más allá de la idea. Nota qué cambia en el cuerpo: ¿hay más apertura, más tensión, más cansancio o más pena? No intentes ordenarlo."
+    },
+    {
+     "tab": "Paso 3 · Dos voces",
+     "title": "3. Reconocer las dos voces",
+     "caption": "Paso 3: escuchar las dos voces",
+     "text": "Imagina que dentro de ti hay más de una voz: una parte que aún quiere cuidar, participar y sostener, y otra parte cansada que duda y no quiere que le pidan más. Las dos tienen su lugar. Respira con ambas, sin necesidad de eliminar ninguna."
+    }
+   ],
+   "prev": "Anterior",
+   "next": "Siguiente paso",
+   "to_timer": "Ir a la escucha de 1 minuto",
+   "note": "Si notar el cuerpo te incomoda, abre los ojos, mira a tu alrededor o apoya los pies con más fuerza. Puedes parar cuando quieras y volver otro día."
+  },
+  "timer": {
+   "label": "Escucha de 1 minuto",
+   "title": "Escuchar las voces que conviven en ti",
+   "unit": "segundos",
+   "msgs": [
+    "Pulsa iniciar para escuchar sin prisa qué parte de ti se acerca a la vida y cuál sigue protegiéndose.",
+    "Nota los pies, las manos y la superficie que te sostiene. Hoy no hace falta resolver el mundo en este minuto.",
+    "Deja que resuene la palabra Vida y observa qué parte de ti se abre y cuál se protege.",
+    "Escucha la parte cansada o escéptica. Solo necesita tiempo, apoyo y sinceridad.",
+    "Respira una vez más. Nota el espacio donde estás y deja que volver también sea parte de la práctica.",
+    "Escucha completada. No tienes que decidir nada definitivo hoy; basta con haberte detenido a notar."
+   ],
+   "start": "Iniciar escucha de 1 minuto",
+   "pause": "Pausar",
+   "resume": "Reanudar",
+   "again": "Volver a hacer la escucha",
+   "reset": "Reiniciar",
+   "nojs": "Esta escucha necesita JavaScript. Sin él, puedes hacer un minuto de calma a tu ritmo con los mismos pasos."
+  },
+  "faq": {
+   "title": "Dudas habituales sobre esta práctica",
+   "items": [
+    {
+     "q": "¿Cuánto dura esta práctica?",
+     "a": "Leer la guía lleva unos diez minutos. La escucha final dura un minuto y puedes repetirla cuando quieras."
+    },
+    {
+     "q": "¿Elegir la vida significa ser optimista?",
+     "a": "Significa decidir a qué dedicamos nuestra atención y nuestra lealtad. Caben la tristeza, la rabia, el miedo y la duda de no saber cómo acabará."
+    },
+    {
+     "q": "¿Qué hago si al notar el cuerpo me siento peor?",
+     "a": "Abre los ojos, mira a tu alrededor, apoya los pies con más fuerza o deja la práctica. Puedes parar siempre y volver otro día. Si necesitas un apoyo más terapéutico, en L'Espiral podemos acompañarte.",
+     "links": [
+      {
+       "text": "L'Espiral",
+       "page": "espiral"
+      }
+     ]
+    },
+    {
+     "q": "¿Hace falta haber hecho antes la primera práctica?",
+     "a": "Las dos son independientes y se complementan. La primera (\"Elegir la vida cuando el mundo tiembla\") ayuda a llegar al cuerpo; esta segunda se detiene en lo que ocurre entre el mundo y tú.",
+     "links": [
+      {
+       "text": "Elegir la vida cuando el mundo tiembla",
+       "page": "elegir-la-vida"
+      }
+     ]
+    },
+    {
+     "q": "¿Puedo hacerla en grupo?",
+     "a": "Sí. Puedes leerla en voz alta con otras personas y compartir después qué ha aparecido. Elara Social acompaña a grupos y entidades que quieren recorrer El Trabajo que Reconecta.",
+     "links": [
+      {
+       "text": "El Trabajo que Reconecta",
+       "page": "inicio",
+       "anchor": "que-es"
+      }
+     ]
+    }
+   ]
+  },
+  "close": {
+   "quote": "Elegir la vida es escoger hacia dónde dirigimos nuestra lealtad, aunque no sepamos cómo acaba.",
+   "care": "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja cualquier práctica que te desborde. Si necesitas un apoyo más terapéutico, los psicólogos y terapeutas de L'Espiral podemos acompañarte.",
+   "to_spiral": "Seguir con La Espiral",
+   "to_resources": "Volver a Recursos",
+   "prev": {
+    "label": "Práctica anterior:",
+    "page": "elegir-la-vida",
+    "text": "Elegir la vida cuando el mundo tiembla"
+   },
+   "more_label": "Para seguir leyendo",
+   "more": [
+    {
+     "page": "inicio",
+     "anchor": "que-es",
+     "label": "Qué es El Trabajo que Reconecta"
+    },
+    {
+     "page": "esperanza-activa",
+     "label": "Esperanza Activa"
+    },
+    {
+     "page": "contacto",
+     "label": "Contacto"
+    }
+   ]
+  }
+ }
+}

@@ -317,6 +317,11 @@
       "quote": "Hoy me basta con empezar a estar presente.",
       "to_spiral": "Seguir con La Espiral",
       "to_resources": "Volver a Recursos",
+      "next": {
+        "label": "Siguiente práctica:",
+        "page": "elegir-la-vida-ojos-abiertos",
+        "text": "Elegir la vida con los ojos abiertos"
+      },
       "more_label": "Para seguir leyendo",
       "more": [
         {

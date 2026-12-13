@@ -183,7 +183,7 @@
   /* Les quatre maneres: pestanyes accessibles (fletxes, Inici, Final) */
   qsa(document, "[data-ways]").forEach(function (root) {
     var list = qs(root, "[data-tabs]"), tabs = qsa(root, ".pg-tab"), panels = qsa(root, ".pg-way");
-    var h = document.querySelector("#cuatro-maneras h2");
+    var sec = root.closest("section"), h = sec && sec.querySelector("h2");
     root.classList.add("is-on");
     list.setAttribute("role", "tablist");
     if (h) list.setAttribute("aria-label", h.textContent);
@@ -208,12 +208,18 @@
   /* Laboratori, model 1: capacitat de presència */
   qsa(document, "[data-presence]").forEach(function (root) {
     var range = qs(root, "[data-range]"), out = qs(root, "[data-out]"), states = qsa(root, ".pg-state");
-    var field = qs(root, ".pg-pres__f"), arm = qs(root, ".pg-pres__a");
+    var field = qs(root, ".pg-pres__f"), arm = qs(root, ".pg-pres__a"), core = qs(root, ".pg-dose__core"), ring = qs(root, ".pg-dose__ring");
     function upd() {
       var v = +range.value, i = v < 30 ? 0 : (v <= 70 ? 1 : 2);
       out.textContent = v + " %";
       range.setAttribute("aria-valuetext", v + " %, " + states[i].getAttribute("data-name"));
       states.forEach(function (s, k) { s.hidden = k !== i; });
+      if (core && ring) {   /* pràctica 2: el cercle del cor creix; l'anell (límit) queda fix i s'afluixa quan el cor el desborda */
+        core.setAttribute("r", (14 + v * 0.9).toFixed(1));
+        ring.setAttribute("stroke-dasharray", i === 0 ? "none" : (i === 1 ? "10 6" : "4 14"));
+        ring.setAttribute("stroke-width", i === 2 ? "5" : "8");
+        return;
+      }
       var f = 34 + v * 0.74;
       field.setAttribute("r", f.toFixed(1));
       arm.setAttribute("r", (f + 6).toFixed(1));
@@ -226,13 +232,31 @@
 
   /* Laboratori, model 2: el pèndol */
   qsa(document, "[data-pendulum]").forEach(function (root) {
-    var btns = qsa(root, ".pg-pb"), steps = qsa(root, ".pg-pstep"), fig = qs(root, "[data-pend-fig]");
+    var btns = qsa(root, ".pg-pb:not([data-auto])"), steps = qsa(root, ".pg-pstep"), fig = qs(root, "[data-pend-fig]"), auto = qs(root, "[data-auto]");
+    var pos = 0, timer = null;
     function show(i) {
+      pos = i;
       btns.forEach(function (b, k) { b.setAttribute("aria-pressed", k === i ? "true" : "false"); });
       steps.forEach(function (s, k) { s.hidden = k !== i; });
       fig.setAttribute("data-pos", i);
     }
-    btns.forEach(function (b, k) { b.addEventListener("click", function () { show(k); }); });
+    function stop() {
+      if (timer) { clearInterval(timer); timer = null; }
+      if (auto) { auto.classList.remove("is-on"); auto.textContent = auto.getAttribute("data-off"); }
+    }
+    btns.forEach(function (b, k) { b.addEventListener("click", function () { stop(); show(k); }); });
+    if (auto) {
+      /* "Alternança suau": comença desactivada, canvia de paraula cada 4 s i no s'ofereix amb prefers-reduced-motion: reduce */
+      var mq = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+      function rm() { auto.hidden = !!(mq && mq.matches); if (auto.hidden) stop(); }
+      rm();
+      if (mq && mq.addEventListener) mq.addEventListener("change", rm);
+      auto.addEventListener("click", function () {
+        if (timer) { stop(); return; }
+        auto.classList.add("is-on"); auto.textContent = auto.getAttribute("data-on");
+        timer = setInterval(function () { show((pos + 1) % btns.length); }, 4000);
+      });
+    }
     show(0);
   });
 

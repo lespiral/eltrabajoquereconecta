@@ -317,6 +317,11 @@
       "quote": "Avui em basta començar a ser-hi present.",
       "to_spiral": "Seguir amb L'Espiral",
       "to_resources": "Tornar a Recursos",
+      "next": {
+        "label": "Següent pràctica:",
+        "page": "elegir-la-vida-ojos-abiertos",
+        "text": "Escollir la vida amb els ulls oberts"
+      },
       "more_label": "Per continuar llegint",
       "more": [
         {
