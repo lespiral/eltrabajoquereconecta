@@ -262,7 +262,7 @@
     "message": "Missatge",
     "privacy": "He llegit i accepto la política de privacitat.",
     "news": "Vull rebre per correu informació de cursos i activitats de L'Espiral - Elara Social. Pot incloure descomptes, accés preferent a cursos i recursos gratuïts. Em puc donar de baixa quan vulgui.",
-    "notice": "Fem servir les teves dades per respondre't. Més informació i els teus drets a la",
+    "notice": "Fem servir les teves dades per respondre't per correu i, si cal, per telèfon o WhatsApp. Més informació i els teus drets a la",
     "notice_link": "Política de privacitat",
     "send": "Envia el missatge",
     "sending": "Enviant…",
@@ -280,6 +280,6 @@
       "phone": "Escriu el teu telèfon.",
       "phone_bad": "Escriu un telèfon vàlid, amb un mínim de 9 xifres."
     },
-    "tel_help": "Per si cal trucar-te per respondre't."
+    "tel_help": "Per si cal trucar-te o escriure't per WhatsApp per respondre't."
   }
 }

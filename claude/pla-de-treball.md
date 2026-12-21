@@ -287,7 +287,9 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - El servei va respondre `{"ok":false,"error":"quota"}` (14:29). Formulari amagat a /contacto/ i /ca/contacte/; queden WhatsApp, telèfon i correu. Res esborrat.
 - Per tornar-lo a mostrar (quan l'«Assistent de gestió i continuïtat» avisi que la quota s'ha recuperat i l'Aleix ho digui): `"form": true` a `data/pages/contacto.json` i `data/ca/pages/contacto.json`, build i publicar.
 - Telèfon OBLIGATORI (decisió de l'Aleix, 21/12 14:51): fet a la branca `formulari-contacte`, NO publicat. Etiqueta sense «(opcional)», `required`, ajuda, errors, 9 a 15 xifres. Provat amb servei simulat.
-- ABANS de tornar-lo a mostrar: (1) quota recuperada; (2) frases noves de la política i de sota el formulari (les passa «Protecció de dades»): la política encara diu «el teléfono (solo si quieres ponerlo)» / «el telèfon (només si el vols posar)». Llavors: aplicar-les, `"form": true`, i publicar d'una sola vegada quan l'Aleix ho digui.
+- Textos finals aplicats a la branca (21/12 15:15), segons Drive «Telèfon obligatori als formularis: canvis per web – 2026-12-21» (apartats 0 i 5): ajuda del telèfon, frase de sota el formulari i política (frases a i b), es i ca. NO publicat. El document diu que només estan confirmats per la Begonya el telèfon obligatori i anomenar WhatsApp; la resta, per confirmar.
+- Per confirmar: la política nova diu d'escriure a lespiral@lespiral.cat qui no vulgui donar el telèfon, i el correu de contacte de la web és esperanza.activa@.
+- ABANS de tornar-lo a mostrar: quota recuperada (l'Aleix la mira el 22/12 a les 10:00) i OK de l'Aleix. Publicar camp i política ALHORA: `"form": true` a les dues pàgines de contacte, posar la data de publicació a «Última actualización/actualització» i publicar. El servei encara no exigeix el telèfon (l'Aleix l'activarà quan totes les webs l'enviïn).
 - La política de privacitat es queda com està (Aleix, 21/12 14:51). El correu esperanza.activa@ arriba bé (Aleix).
 
 ## Formulari de contacte (21/12/2026) — PUBLICAT el 21/12 (vist i plau de l'Aleix, 14:27)
