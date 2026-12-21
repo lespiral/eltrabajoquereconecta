@@ -683,3 +683,27 @@ html:not(.js) .js-only { display: none !important; }
 .pg .pg-lab__k { margin: 0 0 .8em; font: 700 .85rem/1.3 var(--font-head); letter-spacing: .1em; text-transform: uppercase; color: var(--sol); }
 .pg .pg-quote { margin: 0 auto; padding: 0; border: 0; background: none; max-width: 780px; }
 .pg .pg-quote p { font-style: normal; }
+
+/* ===== Formulari de contacte ===== */
+.sec--contact .cform { max-width: 640px; margin: 28px 0; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: clamp(20px, 4vw, 32px); }
+.cform[hidden], .cform form[hidden] { display: none; }
+.cform__t { font-size: 1.5rem; margin-bottom: .4em; }
+.cform__intro { margin-bottom: 1.4em; }
+.cform__row { display: grid; gap: 0 14px; }
+@media (min-width: 640px) { .cform__row { grid-template-columns: 1fr 1fr; align-items: start; } }
+.cform__f { margin: 0 0 14px; }
+.cform__f > label:not(.cform__check) { display: block; font-weight: 700; font-size: .95rem; margin-bottom: 4px; }
+.cform__opt { font-weight: 400; color: var(--muted); }
+.cform input[type="text"], .cform input[type="email"], .cform input[type="tel"], .cform textarea { width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid #848d95; border-radius: var(--radius-sm); background: #fff; color: var(--ink); font: 400 1rem/1.5 var(--font-body); }
+.cform textarea { resize: vertical; }
+.cform [aria-invalid="true"] { border-color: #a32d1f; border-width: 2px; }
+.cform__e { display: block; margin-top: 4px; color: #a32d1f; font-size: .92rem; font-weight: 700; }
+.cform__e:empty { display: none; }
+.cform__check { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; padding-top: 8px; cursor: pointer; }
+.cform__check input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--agua); }
+.cform__send { width: 100%; min-height: 48px; border: 0; cursor: pointer; }
+.cform__send:disabled { opacity: .65; cursor: progress; }
+.cform__legal { margin: 14px 0 0; font-size: .88rem; line-height: 1.5; color: var(--muted); }
+.cform__status { margin: 14px 0 0; font-weight: 700; }
+.cform__status:empty { display: none; }
+.cform__hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }

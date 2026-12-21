@@ -23,7 +23,7 @@
 <link rel="alternate" hreflang="ca" href="https://eltrabajoquereconecta.com/ca/contacte/">
 <link rel="alternate" hreflang="x-default" href="https://eltrabajoquereconecta.com/contacto/">  <link rel="icon" type="image/png" sizes="48x48" href="../../assets/img/favicon-48.png">
   <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../../assets/site.css?v=1797190878">
+  <link rel="stylesheet" href="../../assets/site.css?v=1797859668">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Contacte", "description": "Com contactar amb El Treball que Reconnecta: per correu electrònic, telèfon o WhatsApp, sense cap compromís.", "inLanguage": "ca", "url": "https://eltrabajoquereconecta.com/ca/contacte/", "isPartOf": {"@type": "WebSite", "name": "El Treball que Reconnecta", "url": "https://eltrabajoquereconecta.com/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "El Treball que Reconnecta", "item": "https://eltrabajoquereconecta.com/ca/"}, {"@type": "ListItem", "position": 2, "name": "Contacte", "item": "https://eltrabajoquereconecta.com/ca/contacte/"}]}</script>
 </head>
@@ -53,7 +53,38 @@
 <p class="kicker">Parlem</p>  <h1>Contacte</h1>
 <p class="lead">Parlem sense cap compromís. Explica&#39;ns què necessites, ja sigui per a tu o per al teu equip, col·lectiu o comunitat.</p></div></header>
 <section class="sec sec--contact" id="seccion-1"><div class="wrap wrap--text">
-<p class="contact__p">Tant si tens clara la teva necessitat com si només vols fer-nos una consulta prèvia, escriu-nos o truca&#39;ns.</p>  <p class="cbtns"><a class="btn" href="mailto:esperanza.activa@elarasocial.com">Escriu-nos</a><a class="btn btn--ghost" href="https://wa.me/34672863202" target="_blank" rel="noopener">WhatsApp<svg class="ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> (s&#39;obre en una altra pestanya)</span></a></p>
+<p class="contact__p">Tant si tens clara la teva necessitat com si només vols fer-nos una consulta prèvia, escriu-nos o truca&#39;ns.</p><div class="cform" data-cform hidden>
+  <h2 class="cform__t">Escriu-nos</h2>
+  <p class="cform__intro">Per a tu o per al teu equip, col·lectiu o comunitat. Et respondrem per correu.</p>
+  <form novalidate data-endpoint="https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec" data-contact="esperanza.activa@elarasocial.com" data-phone="672 86 32 02" data-ok="Missatge enviat. T&#39;hem enviat un correu de confirmació a {email}. Si no el veus, mira la carpeta de correu brossa." data-sending="Enviant…"
+    data-err-dades="Revisa els camps marcats." data-err-privacitat="Marca la casella de privacitat per poder enviar." data-err-limit="Hem rebut massa enviaments seguits. Torna-ho a provar d&#39;aquí a una estona o truca&#39;ns al {phone}." data-err-other="Ara mateix no hem pogut enviar el missatge. El teu text continua aquí. Truca&#39;ns al {phone} o escriu-nos a {contact}.">
+    <input type="hidden" name="web" value="eltrabajoquereconecta.com">
+    <input type="hidden" name="lang" value="ca">
+    <input type="hidden" name="pagina" value="">
+    <input type="hidden" name="t" value="">
+    <div class="cform__hp" aria-hidden="true"><label>Empresa <input type="text" name="empresa" tabindex="-1" autocomplete="off"></label></div>
+    <div class="cform__row">
+      <p class="cform__f"><label for="cf-name">Nom</label>
+        <input id="cf-name" name="nom" type="text" autocomplete="name" maxlength="120" required aria-describedby="cf-name-e">
+        <span class="cform__e" id="cf-name-e" data-msg="Escriu el teu nom."></span></p>
+      <p class="cform__f"><label for="cf-email">Correu electrònic</label>
+        <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="cf-email-e">
+        <span class="cform__e" id="cf-email-e" data-msg="Escriu un correu vàlid, com nom@exemple.cat."></span></p>
+    </div>
+    <p class="cform__f"><label for="cf-phone">Telèfon <span class="cform__opt">(opcional)</span></label>
+      <input id="cf-phone" name="telefon" type="tel" autocomplete="tel" maxlength="40"></p>
+    <p class="cform__f"><label for="cf-message">Missatge</label>
+      <textarea id="cf-message" name="missatge" rows="5" maxlength="5000" required aria-describedby="cf-message-e"></textarea>
+      <span class="cform__e" id="cf-message-e" data-msg="Escriu el missatge."></span></p>
+    <p class="cform__f"><label class="cform__check" for="cf-privacy"><input id="cf-privacy" name="privacitat" type="checkbox" required aria-describedby="cf-privacy-e"><span>He llegit i accepto la política de privacitat.</span></label>
+      <span class="cform__e" id="cf-privacy-e" data-msg="Marca la casella de privacitat per poder enviar."></span></p>
+    <p class="cform__f"><label class="cform__check" for="cf-news"><input id="cf-news" name="novetats" type="checkbox" value="1"><span>Vull rebre per correu informació de cursos i activitats de L&#39;Espiral - Elara Social. Pot incloure descomptes, accés preferent a cursos i recursos gratuïts. Em puc donar de baixa quan vulgui. <span class="cform__opt">(opcional)</span></span></label></p>
+    <button class="btn cform__send" type="submit">Envia el missatge</button>
+    <p class="cform__legal">Fem servir les teves dades per respondre&#39;t. Més informació i els teus drets a la <a href="../../ca/politica-de-privacitat/" target="_blank" rel="noopener">Política de privacitat</a>.</p>
+  </form>
+  <p class="cform__status" aria-live="polite" tabindex="-1"></p>
+</div>
+  <p class="cbtns"><a class="btn btn--ghost" href="https://wa.me/34672863202" target="_blank" rel="noopener">WhatsApp<svg class="ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> (s&#39;obre en una altra pestanya)</span></a></p>
 <p class="contact__line">O truca&#39;ns al <a href="tel:+34672863202">672 86 32 02</a>.</p><p class="contact__line">Correu electrònic: <a href="mailto:esperanza.activa@elarasocial.com">esperanza.activa@elarasocial.com</a></p></div></section>
 <section class="sec" id="seccion-2"><div class="wrap">
   <div class="cards">
@@ -68,7 +99,7 @@
   <h2 class="rs-title">Les teves dades</h2>
   <svg class="snake" viewBox="0 0 240 24" aria-hidden="true" focusable="false"><path d="M4 12C16 4 30 4 42 11S66 19 80 12 104 4 118 11 142 19 156 12 180 4 194 11 216 18 228 11" pathLength="100"/><circle r="5.5"/></svg>
 </div>
-<p>Si ens escrius, farem servir el teu correu i el teu missatge només per respondre&#39;t. No cal que expliquis dades de salut.</p><p><a href="../../ca/politica-de-privacitat/">Més informació a la política de privacitat</a></p></div></section>
+<p>Si ens escrius per correu o WhatsApp, o ens truques, farem servir les teves dades per respondre&#39;t. No cal que expliquis dades de salut.</p><p><a href="../../ca/politica-de-privacitat/">Més informació a la política de privacitat</a></p></div></section>
   </main>
 
   <footer class="footer">
@@ -87,6 +118,6 @@
       </div>
     </div>
   </footer>
-  <script src="../../assets/site.js?v=1797190878" defer></script>
+  <script src="../../assets/site.js?v=1797859668" defer></script>
 </body>
 </html>

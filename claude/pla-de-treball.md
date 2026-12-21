@@ -283,14 +283,13 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Pendent: revisió del català.
 - Trucs: mateixos que el doc 96; `page.clock.install()` + `run_for(4000)` serveix per provar l'alternança de 4 s; `rejectattr("soon")` no serveix per separar les etapes (les targetes d'etapa no tenen `soon`, només no tenen `page`).
 
-## Formulari de contacte (21/12/2026) — branca `formulari-contacte`, NO publicada
+## Formulari de contacte (21/12/2026) — PUBLICAT el 21/12 (vist i plau de l'Aleix, 14:27)
+- Publicat: formulari (es i ca), text curt i política de privacitat amb data 21/12/2026. La verificació en directe i la prova real consten al «02 Diari d'activitat». Els punts «PENDENT» de sota sobre publicar ja no apliquen.
 - Font: Drive › «Claude IA - Gestor De Disseny de Producte Digital» › «Formulari de contacte - proposta i prompts 21-12-2026». ATENCIÓ: aquest document es va substituir el 21/12 a les 11:23 per una versió nova; tornar-lo a buscar pel nom, no per l'enllaç antic. Textos legals: «Formulari de contacte: textos de privacitat per a les 8 webs – 2026-12-21» (projecte «Protecció de dades»).
 - Fet: formulari a /contacto/ i /ca/contacte/ en lloc del botó «Escríbenos»; WhatsApp, telèfon i correu es mantenen. Casella de privacitat (obligatòria) i casella `novetats` (value 1, opcional), totes dues sense marcar; avís sota el formulari amb enllaç a la política; política al dia (apartats 3.4 i 7); bloc «Tus datos» amb el text nou de «Protecció de dades».
 - Servei: adreça a `form.endpoint` de `data/site.json`; camps `nom`, `email`, `telefon`, `missatge`, `privacitat`, `novetats`, `web`, `lang`, `pagina`, `t`, `empresa`. Respostes `{ok:true}` o `{ok:false,error}` (confirmat per «Assistent de gestió i continuïtat»).
 - Provat: servei simulat a 390 i 1280 px (es i ca) i un enviament REAL (11:54, sense `novetats`): avís i confirmació a la safata de lespiral@lespiral.cat.
 - Textos aprovats (21/12): Drive › «Formulari de contacte - decisions Begonya i Anna 21-12-2026» MANA sobre els anteriors. Text curt sota el formulari (ja posat, sense el nom del responsable); casella d'informació aprovada; la política es publica alhora que el formulari.
-- LLESTA (21/12, 12:45): data de la política posada (21 de diciembre / desembre de 2026), build final sense errors ni marques.
-- PENDENT: només el «publica» de l'Aleix, que serà ÚNIC per a totes les webs quan totes tinguin la prova real feta. Llavors: si ja no és 21/12, canviar la data a les dues polítiques; build, commit de `docs/`, main, comprovar en viu i avisar l'Aleix perquè «Protecció de dades» ho revisi.
 - 21/12, 14:01 («Protecció de dades», per encàrrec de l'Aleix): tret «solo»/«només» de la frase de la política «Cuando nos escribes / Quan ens escrius» i del bloc «Tus datos / Les teves dades». La frase de salut es queda. La resta de punts ja hi eren (comprovat contra el document de Drive, versió de les 13:01).
 - Segona prova REAL (21/12, 12:52, es i ca, amb la casella marcada, nom «Prova», a lespiral@lespiral.cat): `{ok:true}` i els dos avisos porten «INFORMACIÓ PER CORREU: SÍ». Són proves: no s'han d'apuntar a cap llista.
 - Casella d'informació validada per la Begonya (missatge de l'«Assistent», 21/12).
