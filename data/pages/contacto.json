@@ -6,7 +6,7 @@
   "sections": [
     {
       "type": "contact",
-      "form": true,
+      "form": false,
       "paragraphs": [
         "Tanto si tienes clara tu necesidad como si solo quieres hacernos una consulta previa, escríbenos o llámanos."
       ],

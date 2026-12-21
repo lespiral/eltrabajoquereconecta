@@ -283,6 +283,12 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Pendent: revisió del català.
 - Trucs: mateixos que el doc 96; `page.clock.install()` + `run_for(4000)` serveix per provar l'alternança de 4 s; `rejectattr("soon")` no serveix per separar les etapes (les targetes d'etapa no tenen `soon`, només no tenen `page`).
 
+## Formulari AMAGAT (21/12/2026, decisió de l'Aleix)
+- El servei va respondre `{"ok":false,"error":"quota"}` (14:29). Formulari amagat a /contacto/ i /ca/contacte/; queden WhatsApp, telèfon i correu. Res esborrat.
+- Per tornar-lo a mostrar (quan l'«Assistent de gestió i continuïtat» avisi que la quota s'ha recuperat i l'Aleix ho digui): `"form": true` a `data/pages/contacto.json` i `data/ca/pages/contacto.json`, build i publicar.
+- Més endavant el telèfon passarà a ser obligatori: esperar instruccions, no fer-ho encara.
+- La política de privacitat continua parlant del formulari (no s'ha tocat).
+
 ## Formulari de contacte (21/12/2026) — PUBLICAT el 21/12 (vist i plau de l'Aleix, 14:27)
 - Publicat: formulari (es i ca), text curt i política de privacitat amb data 21/12/2026. La verificació en directe i la prova real consten al «02 Diari d'activitat». Els punts «PENDENT» de sota sobre publicar ja no apliquen.
 - Font: Drive › «Claude IA - Gestor De Disseny de Producte Digital» › «Formulari de contacte - proposta i prompts 21-12-2026». ATENCIÓ: aquest document es va substituir el 21/12 a les 11:23 per una versió nova; tornar-lo a buscar pel nom, no per l'enllaç antic. Textos legals: «Formulari de contacte: textos de privacitat per a les 8 webs – 2026-12-21» (projecte «Protecció de dades»).
