@@ -264,5 +264,39 @@
         }
       ]
     }
+  },
+  "form": {
+    "endpoint": "[PENDENT: adreça del servei]",
+    "web": "eltrabajoquereconecta.com",
+    "names": {
+      "name": "nom",
+      "email": "correu",
+      "phone": "telefon",
+      "message": "missatge",
+      "privacy": "privacitat"
+    },
+    "phone": "672 86 32 02",
+    "title": "Escríbenos",
+    "intro": "Para ti o para tu equipo, colectivo o comunidad. Te responderemos por correo.",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "tel": "Teléfono",
+    "optional": "(opcional)",
+    "message": "Mensaje",
+    "privacy": "Texto de privacidad [PENDIENTE]",
+    "send": "Enviar mensaje",
+    "sending": "Enviando…",
+    "ok": "Mensaje enviado. Te hemos enviado un correo de confirmación a {email}. Si no lo ves, mira la carpeta de spam.",
+    "err": {
+      "dades": "Revisa los campos marcados.",
+      "privacitat": "Marca la casilla de privacidad para poder enviar.",
+      "limit": "Hemos recibido demasiados envíos seguidos. Vuelve a probarlo dentro de un rato o llámanos al {phone}.",
+      "other": "Ahora mismo no hemos podido enviar el mensaje. Tu texto sigue aquí. Llámanos al {phone} o escríbenos a {contact}."
+    },
+    "field": {
+      "name": "Escribe tu nombre.",
+      "email": "Escribe un correo válido, como nombre@ejemplo.com.",
+      "message": "Escribe tu mensaje."
+    }
   }
 }

@@ -7,14 +7,11 @@
   "sections": [
     {
       "type": "contact",
+      "form": true,
       "paragraphs": [
         "Tant si tens clara la teva necessitat com si només vols fer-nos una consulta prèvia, escriu-nos o truca'ns."
       ],
       "buttons": [
-        {
-          "label": "Escriu-nos",
-          "href": "mailto:esperanza.activa@elarasocial.com"
-        },
         {
           "label": "WhatsApp",
           "href": "https://wa.me/34672863202",

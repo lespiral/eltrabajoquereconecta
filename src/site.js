@@ -299,3 +299,71 @@
     init();
   });
 })();
+
+/* Formulari de contacte: valida, envia al servei (POST URLSearchParams) i només diu que s'ha enviat si respon {ok:true}.
+   No desa res al navegador. Si falla, el text escrit es conserva. */
+(function () {
+  var box = document.querySelector("[data-cform]");
+  if (!box || !window.fetch || !window.URLSearchParams) return;
+  var form = box.querySelector("form"), status = box.querySelector(".cform__status"), btn = form.querySelector("button");
+  var label = btn.textContent, busy = false, d = form.dataset;
+  var fields = [].slice.call(form.querySelectorAll("[required]"));
+  box.hidden = false;
+
+  function errEl(f) { return document.getElementById(f.getAttribute("aria-describedby")); }
+  function valid(f) {
+    if (f.type === "checkbox") return f.checked;
+    var v = f.value.trim();
+    return f.type === "email" ? /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) : v !== "";
+  }
+  function mark(f, bad) {
+    var e = errEl(f);
+    e.textContent = bad ? e.getAttribute("data-msg") : "";
+    if (bad) f.setAttribute("aria-invalid", "true"); else f.removeAttribute("aria-invalid");
+  }
+  fields.forEach(function (f) {
+    f.addEventListener(f.type === "checkbox" ? "change" : "input", function () {
+      if (f.getAttribute("aria-invalid") && valid(f)) mark(f, false);
+    });
+  });
+  function say(code) {
+    var t = d["err" + code.charAt(0).toUpperCase() + code.slice(1)] || d.errOther;
+    status.textContent = t.replace("{phone}", d.phone).replace("{contact}", d.contact);
+  }
+  function done() { busy = false; btn.disabled = false; btn.textContent = label; }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    if (busy) return;
+    var first = null;
+    fields.forEach(function (f) {
+      var bad = !valid(f);
+      mark(f, bad);
+      if (bad && !first) first = f;
+    });
+    if (first) { say("dades"); first.focus(); return; }
+    busy = true; btn.disabled = true; btn.textContent = d.sending; status.textContent = "";
+    /* El servei ignora els enviaments de menys de 3 s des que s'ha carregat la pàgina: esperem. */
+    setTimeout(send, Math.max(0, 3050 - performance.now()));
+  });
+
+  function send() {
+    form.elements.pagina.value = location.pathname;
+    form.elements.t.value = Math.floor(performance.now() / 1000);
+    var data = new URLSearchParams(new FormData(form));
+    var email = form.querySelector('[type="email"]').value.trim();
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 30000);
+    fetch(d.endpoint, { method: "POST", body: data, signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        clearTimeout(timer); done();
+        if (res && res.ok === true) {
+          form.hidden = true;
+          status.textContent = d.ok.replace("{email}", email);
+          status.focus();
+        } else { say(String((res && res.error) || "other")); btn.focus(); }
+      })
+      .catch(function () { clearTimeout(timer); done(); say("other"); btn.focus(); });
+  }
+})();

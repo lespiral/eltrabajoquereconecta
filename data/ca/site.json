@@ -251,5 +251,29 @@
         }
       ]
     }
+  },
+  "form": {
+    "title": "Escriu-nos",
+    "intro": "Per a tu o per al teu equip, col·lectiu o comunitat. Et respondrem per correu.",
+    "name": "Nom",
+    "email": "Correu electrònic",
+    "tel": "Telèfon",
+    "optional": "(opcional)",
+    "message": "Missatge",
+    "privacy": "Text de privacitat [PENDENT]",
+    "send": "Envia el missatge",
+    "sending": "Enviant…",
+    "ok": "Missatge enviat. T'hem enviat un correu de confirmació a {email}. Si no el veus, mira la carpeta de correu brossa.",
+    "err": {
+      "dades": "Revisa els camps marcats.",
+      "privacitat": "Marca la casella de privacitat per poder enviar.",
+      "limit": "Hem rebut massa enviaments seguits. Torna-ho a provar d'aquí a una estona o truca'ns al {phone}.",
+      "other": "Ara mateix no hem pogut enviar el missatge. El teu text continua aquí. Truca'ns al {phone} o escriu-nos a {contact}."
+    },
+    "field": {
+      "name": "Escriu el teu nom.",
+      "email": "Escriu un correu vàlid, com nom@exemple.cat.",
+      "message": "Escriu el missatge."
+    }
   }
 }

@@ -282,3 +282,12 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - FET (13/12/2026, commit fbb1ebc, publicat a main amb l'OK de l'Aleix): títol SEO de la pràctica 1 escurçat al format per defecte (ES 65 car., CA 64 car.; abans ~94), com la pràctica 2. Decisió de l'Aleix: «anestesiarnos» de la targeta de la pràctica 1 es deixa tal com està.
 - Pendent: revisió del català.
 - Trucs: mateixos que el doc 96; `page.clock.install()` + `run_for(4000)` serveix per provar l'alternança de 4 s; `rejectattr("soon")` no serveix per separar les etapes (les targetes d'etapa no tenen `soon`, només no tenen `page`).
+
+## Formulari de contacte (21/12/2026) — branca `formulari-contacte`, NO publicada
+- Font: Drive › «Claude IA - Gestor De Disseny de Producte Digital» › «Formulari de contacte - proposta i prompts 21-12-2026» (seccions 2, 4 i 5; OK de l'Aleix). No la «VERSIÓ ANTIGA».
+- Fet: formulari a /contacto/ i /ca/contacte/ en lloc del botó «Escríbenos» (mailto); WhatsApp, telèfon i correu es mantenen. Textos i configuració a `form` de `data/site.json` i `data/ca/site.json`; macro `cform` a `src/templates/parts.html`; JS al final de `src/site.js`. Sense JavaScript no surt el formulari.
+- Provat amb un servei SIMULAT (390 i 1280 px, es i ca): errors, èxit, «limit», «quota», sense connexió, teclat, sense JavaScript, res desat al navegador. Cap enviament real.
+- PENDENT abans de publicar (el build final falla a propòsit): (1) adreça del servei (`form.endpoint`); (2) text de privacitat de la casella (es i ca); (3) política de privacitat: encara diu «no tiene formularios / no té formularis».
+- PER CONFIRMAR amb qui va fer el script («Assistent de gestió i continuïtat»): noms dels camps `nom`, `correu`, `telefon`, `missatge`, `privacitat` (valor `on`), que són SUPOSATS (`form.names`); clau de l'error a la resposta (ara `error`); cadena `web`. El document només fixa `web`, `lang`, `pagina`, `t` i `empresa`.
+- Després: enviament de prova real, comprovar que l'avís arriba a esperanza.activa@elarasocial.com, i només amb el «publica»: build final, commit de `docs/` i main.
+- A revisar per «Protecció de dades»: el bloc «Tus datos» de Contacto només parla de correu i missatge i porta la frase de les dades de salut.

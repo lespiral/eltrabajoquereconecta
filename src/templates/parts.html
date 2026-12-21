@@ -76,6 +76,39 @@
 {% endmacro %}
 {# Botons de contacte (doc 95): mailto, WhatsApp (extern, amb icona i text només per a lectors de pantalla) #}
 {% macro cbtns(buttons) %}<p class="cbtns">{% for b in buttons %}<a class="btn{% if b.style %} btn--{{ b.style }}{% endif %}" href="{{ b.href }}"{% if b.external %} target="_blank" rel="noopener"{% endif %}>{{ b.label }}{% if b.external %}<svg class="ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span>{% endif %}</a>{% endfor %}</p>{% endmacro %}
+{# Formulari de contacte (servei Apps Script). Surt amb «hidden»: només site.js el mostra, així sense JavaScript
+   es veuen el telèfon i el correu i no hi ha un formulari que no enviï. No desa res al navegador. #}
+{% macro cform() %}{% set f = site.form %}
+<div class="cform" data-cform hidden>
+  <h2 class="cform__t">{{ f.title }}</h2>
+  <p class="cform__intro">{{ f.intro }}</p>
+  <form novalidate data-endpoint="{{ f.endpoint }}" data-contact="{{ site.contact.email }}" data-phone="{{ f.phone }}" data-ok="{{ f.ok }}" data-sending="{{ f.sending }}"
+    data-err-dades="{{ f.err.dades }}" data-err-privacitat="{{ f.err.privacitat }}" data-err-limit="{{ f.err.limit }}" data-err-other="{{ f.err.other }}">
+    <input type="hidden" name="web" value="{{ f.web }}">
+    <input type="hidden" name="lang" value="{{ lang }}">
+    <input type="hidden" name="pagina" value="">
+    <input type="hidden" name="t" value="">
+    <div class="cform__hp" aria-hidden="true"><label>Empresa <input type="text" name="empresa" tabindex="-1" autocomplete="off"></label></div>
+    <div class="cform__row">
+      <p class="cform__f"><label for="cf-name">{{ f.name }}</label>
+        <input id="cf-name" name="{{ f.names.name }}" type="text" autocomplete="name" required aria-describedby="cf-name-e">
+        <span class="cform__e" id="cf-name-e" data-msg="{{ f.field.name }}"></span></p>
+      <p class="cform__f"><label for="cf-email">{{ f.email }}</label>
+        <input id="cf-email" name="{{ f.names.email }}" type="email" autocomplete="email" required aria-describedby="cf-email-e">
+        <span class="cform__e" id="cf-email-e" data-msg="{{ f.field.email }}"></span></p>
+    </div>
+    <p class="cform__f"><label for="cf-phone">{{ f.tel }} <span class="cform__opt">{{ f.optional }}</span></label>
+      <input id="cf-phone" name="{{ f.names.phone }}" type="tel" autocomplete="tel"></p>
+    <p class="cform__f"><label for="cf-message">{{ f.message }}</label>
+      <textarea id="cf-message" name="{{ f.names.message }}" rows="5" required aria-describedby="cf-message-e"></textarea>
+      <span class="cform__e" id="cf-message-e" data-msg="{{ f.field.message }}"></span></p>
+    <p class="cform__f"><label class="cform__check" for="cf-privacy"><input id="cf-privacy" name="{{ f.names.privacy }}" type="checkbox" required aria-describedby="cf-privacy-e"><span>{{ f.privacy }}</span></label>
+      <span class="cform__e" id="cf-privacy-e" data-msg="{{ f.err.privacitat }}"></span></p>
+    <button class="btn cform__send" type="submit">{{ f.send }}</button>
+  </form>
+  <p class="cform__status" aria-live="polite" tabindex="-1"></p>
+</div>
+{% endmacro %}
 {# Seccions de les pàgines (build.py: SECTION_TYPES) #}
 {% macro section(s, aroot='', arts=[]) %}
 {% if s.type == "text" %}
@@ -296,6 +329,7 @@
 {% elif s.type == "contact" %}
 <section class="sec sec--contact" id="{{ s.id }}"><div class="wrap wrap--text">
   {% for p in s.paragraphs or [] %}<p class="contact__p">{{ p }}</p>{% endfor %}
+  {% if s.form %}{{ cform() }}{% endif %}
   {{ cbtns(s.buttons) }}
   {% if s.phone %}<p class="contact__line">{{ s.phone.before }}<a href="{{ s.phone.href }}">{{ s.phone.label }}</a>{{ s.phone.after }}</p>{% endif %}
   {% if s.email %}<p class="contact__line">{{ s.email.before }}<a href="mailto:{{ s.email.address }}">{{ s.email.address }}</a></p>{% endif %}

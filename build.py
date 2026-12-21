@@ -24,7 +24,7 @@ from markupsafe import Markup, escape
 
 ROOT = Path(__file__).resolve().parent
 DATA, SRC, OUT = ROOT / "data", ROOT / "src", ROOT / "docs"
-PENDENT = re.compile(r"\[(?:PENDENT|Per confirmar)[^\]]*\]")
+PENDENT = re.compile(r"\[(?:PENDENT|PENDIENTE|Per confirmar)[^\]]*\]")
 SECTION_TYPES = {"text", "cards", "steps", "note", "cta", "list", "articles", "profile", "stages", "loop", "origin", "compare", "quote", "moves", "elara", "caminos", "resources", "resgrid", "offers", "mirada", "team", "contact"}
 COLLECTIONS = {"articles": "article", "practices": "practice"}
 errors, warnings = [], []
@@ -413,6 +413,15 @@ env = ENVS[BASE_LANG]
 env.globals.update(site=raw[BASE_LANG][0], lang=BASE_LANG, locale="es_ES", noindex=True, version=str(int(time.time())), nav=nav_for(BASE_LANG), legal=legal_for(BASE_LANG), pp=pagepaths(BASE_LANG), art_links=ART_LINKS[BASE_LANG], images=IMAGES)
 (OUT / "404.html").write_text(env.get_template("404.html").render(root=BASE, aroot=BASE, canonical=None, alts=[], default_alt=None, page_title=raw[BASE_LANG][0]["ui"]["404_title"],
                               page_description=raw[BASE_LANG][0]["ui"]["404_title"], ld=[], section_key=None, kind="404", og=None, library_href=""), encoding="utf-8")
+
+# Amb formulari a la web, la política de privacitat no pot dir que no n'hi ha
+if not os.environ.get("PREVIEW"):
+    for lang in LANGS:
+        pages = raw[lang][1]
+        if any(s.get("form") for p in pages.values() for s in p.get("sections", [])):
+            text = json.dumps(pages["politica-de-privacidad"]["sections"], ensure_ascii=False)
+            if re.search(r"no (tiene formularios|té formularis)", text):
+                errors.append(f"data/{LANGS[lang]['prefix']}pages/politica-de-privacidad.json: diu que la web no té formularis: cal el text nou de «Protecció de dades» abans de publicar")
 
 if pending and not os.environ.get("PREVIEW"):
     errors.append(f"hi ha {pending} marques [Per confirmar] a la web generada: no es pot publicar fins que es resolguin. Per veure-ho en local: PREVIEW=1 python3 build.py (sense fer commit de docs/)")
