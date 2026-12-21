@@ -311,3 +311,6 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Verificat: 105 fitxers idèntics a la web en línia; sumes correctes; les 3 parts baixades de Drive coincideixen. La branca `formulari-contacte` NO hi és.
 - Avís: https://eltreballquereconnecta.cat/ dona error de certificat (ERR_CERT_AUTHORITY_INVALID).
 - Trucs: el repositori clonat aquí és superficial (`git fetch --unshallow` abans del bundle). Drive: fitxers < 7 MB amb referència `sha256:<hash>:<ruta>` a `base64Content`.
+
+## Conservació quan hi ha relació: d'1 a 2 anys (decisió de l'Aleix, 21/12 15:25) — a la branca, NO publicat
+- Política de privacitat es i ca, apartat «Cuando nos escribes / Quan ens escrius». Es publica només amb l'OK de l'Aleix (posar-hi la data de publicació).
