@@ -703,6 +703,7 @@ html:not(.js) .js-only { display: none !important; }
 .cform__check input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--agua); }
 .cform__send { width: 100%; min-height: 48px; border: 0; cursor: pointer; }
 .cform__send:disabled { opacity: .65; cursor: progress; }
+.cform__legal { margin: 14px 0 0; font-size: .88rem; line-height: 1.5; color: var(--muted); }
 .cform__status { margin: 14px 0 0; font-weight: 700; }
 .cform__status:empty { display: none; }
 .cform__hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }

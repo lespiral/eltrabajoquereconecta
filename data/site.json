@@ -266,14 +266,15 @@
     }
   },
   "form": {
-    "endpoint": "[PENDENT: adreça del servei]",
+    "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",
     "web": "eltrabajoquereconecta.com",
     "names": {
       "name": "nom",
-      "email": "correu",
+      "email": "email",
       "phone": "telefon",
       "message": "missatge",
-      "privacy": "privacitat"
+      "privacy": "privacitat",
+      "news": "novetats"
     },
     "phone": "672 86 32 02",
     "title": "Escríbenos",
@@ -283,7 +284,10 @@
     "tel": "Teléfono",
     "optional": "(opcional)",
     "message": "Mensaje",
-    "privacy": "Texto de privacidad [PENDIENTE]",
+    "privacy": "He leído y acepto la política de privacidad.",
+    "news": "Quiero recibir por correo información de cursos y actividades de L'Espiral - Elara Social. Puede incluir descuentos, acceso preferente a cursos y recursos gratuitos. Puedo darme de baja cuando quiera.",
+    "notice": "Responsable: Aleix Boronat Monfort. Usamos tus datos para responderte, porque nos lo pides (art. 6.1.b RGPD) y, solo si marcas la casilla de información, para enviártela por correo (art. 6.1.a). Google nos presta el correo y el formulario, y puede tratar datos fuera de la UE con las garantías del RGPD. Puedes ver, corregir o borrar tus datos escribiendo a lespiral@lespiral.cat. Más información en la",
+    "notice_link": "Política de privacidad",
     "send": "Enviar mensaje",
     "sending": "Enviando…",
     "ok": "Mensaje enviado. Te hemos enviado un correo de confirmación a {email}. Si no lo ves, mira la carpeta de spam.",
