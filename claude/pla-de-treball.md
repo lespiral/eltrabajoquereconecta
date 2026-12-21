@@ -291,6 +291,7 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Textos aprovats (21/12): Drive › «Formulari de contacte - decisions Begonya i Anna 21-12-2026» MANA sobre els anteriors. Text curt sota el formulari (ja posat, sense el nom del responsable); casella d'informació aprovada; la política es publica alhora que el formulari.
 - LLESTA (21/12, 12:45): data de la política posada (21 de diciembre / desembre de 2026), build final sense errors ni marques.
 - PENDENT: només el «publica» de l'Aleix, que serà ÚNIC per a totes les webs quan totes tinguin la prova real feta. Llavors: si ja no és 21/12, canviar la data a les dues polítiques; build, commit de `docs/`, main, comprovar en viu i avisar l'Aleix perquè «Protecció de dades» ho revisi.
+- 21/12, 14:01 («Protecció de dades», per encàrrec de l'Aleix): tret «solo»/«només» de la frase de la política «Cuando nos escribes / Quan ens escrius» i del bloc «Tus datos / Les teves dades». La frase de salut es queda. La resta de punts ja hi eren (comprovat contra el document de Drive, versió de les 13:01).
 - Segona prova REAL (21/12, 12:52, es i ca, amb la casella marcada, nom «Prova», a lespiral@lespiral.cat): `{ok:true}` i els dos avisos porten «INFORMACIÓ PER CORREU: SÍ». Són proves: no s'han d'apuntar a cap llista.
 - Casella d'informació validada per la Begonya (missatge de l'«Assistent», 21/12).
 - 21/12, 12:26: l'Aleix aprova treure «només»/«solo» del text curt de sota el formulari (fet). El bloc «Tus datos» (correu, WhatsApp, telèfon) es queda igual.
