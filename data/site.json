@@ -300,7 +300,10 @@
     "field": {
       "name": "Escribe tu nombre.",
       "email": "Escribe un correo válido, como nombre@ejemplo.com.",
-      "message": "Escribe tu mensaje."
-    }
+      "message": "Escribe tu mensaje.",
+      "phone": "Escribe tu teléfono.",
+      "phone_bad": "Escribe un teléfono válido, con al menos 9 cifras."
+    },
+    "tel_help": "Por si hace falta llamarte para responderte."
   }
 }

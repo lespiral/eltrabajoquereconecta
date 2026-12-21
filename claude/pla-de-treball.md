@@ -286,8 +286,9 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 ## Formulari AMAGAT (21/12/2026, decisió de l'Aleix)
 - El servei va respondre `{"ok":false,"error":"quota"}` (14:29). Formulari amagat a /contacto/ i /ca/contacte/; queden WhatsApp, telèfon i correu. Res esborrat.
 - Per tornar-lo a mostrar (quan l'«Assistent de gestió i continuïtat» avisi que la quota s'ha recuperat i l'Aleix ho digui): `"form": true` a `data/pages/contacto.json` i `data/ca/pages/contacto.json`, build i publicar.
-- Més endavant el telèfon passarà a ser obligatori: esperar instruccions, no fer-ho encara.
-- La política de privacitat continua parlant del formulari (no s'ha tocat).
+- Telèfon OBLIGATORI (decisió de l'Aleix, 21/12 14:51): fet a la branca `formulari-contacte`, NO publicat. Etiqueta sense «(opcional)», `required`, ajuda, errors, 9 a 15 xifres. Provat amb servei simulat.
+- ABANS de tornar-lo a mostrar: (1) quota recuperada; (2) frases noves de la política i de sota el formulari (les passa «Protecció de dades»): la política encara diu «el teléfono (solo si quieres ponerlo)» / «el telèfon (només si el vols posar)». Llavors: aplicar-les, `"form": true`, i publicar d'una sola vegada quan l'Aleix ho digui.
+- La política de privacitat es queda com està (Aleix, 21/12 14:51). El correu esperanza.activa@ arriba bé (Aleix).
 
 ## Formulari de contacte (21/12/2026) — PUBLICAT el 21/12 (vist i plau de l'Aleix, 14:27)
 - Publicat: formulari (es i ca), text curt i política de privacitat amb data 21/12/2026. La verificació en directe i la prova real consten al «02 Diari d'activitat». Els punts «PENDENT» de sota sobre publicar ja no apliquen.

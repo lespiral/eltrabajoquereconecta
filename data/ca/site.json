@@ -276,7 +276,10 @@
     "field": {
       "name": "Escriu el teu nom.",
       "email": "Escriu un correu vàlid, com nom@exemple.cat.",
-      "message": "Escriu el missatge."
-    }
+      "message": "Escriu el missatge.",
+      "phone": "Escriu el teu telèfon.",
+      "phone_bad": "Escriu un telèfon vàlid, amb un mínim de 9 xifres."
+    },
+    "tel_help": "Per si cal trucar-te per respondre't."
   }
 }
