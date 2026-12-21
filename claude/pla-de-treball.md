@@ -305,3 +305,9 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - 21/12, 12:26: l'Aleix aprova treure «només»/«solo» del text curt de sota el formulari (fet). El bloc «Tus datos» (correu, WhatsApp, telèfon) es queda igual.
 - Signatura de la confirmació en castellà: arreglada al script (versió 6, segons l'«Assistent de gestió i continuïtat», provada a les 12:09).
 - Truc: la macro `cform` necessita `aroot` per fer l'enllaç a la política (sense, l'enllaç surt trencat).
+
+## Còpia de seguretat 21/12/2026 (~15:20) — main 1e06e97 (formulari amagat), res canviat a la web
+- Drive › «Còpies de seguretat web»: 3 ZIP `web-eltrabajoquereconecta.com-2026-12-21-{1-web,2-codi,3-historial}.zip` (el connector no accepta més de 7 MB) i Google Doc «Protocol d'emergència - eltrabajoquereconecta.com (21-12-2026)». Les còpies de l'11/12 es conserven. ZIP sencer (12,3 MB) a `C:\Users\info\Downloads`.
+- Verificat: 105 fitxers idèntics a la web en línia; sumes correctes; les 3 parts baixades de Drive coincideixen. La branca `formulari-contacte` NO hi és.
+- Avís: https://eltreballquereconnecta.cat/ dona error de certificat (ERR_CERT_AUTHORITY_INVALID).
+- Trucs: el repositori clonat aquí és superficial (`git fetch --unshallow` abans del bundle). Drive: fitxers < 7 MB amb referència `sha256:<hash>:<ruta>` a `base64Content`.
