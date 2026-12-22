@@ -286,7 +286,7 @@
     "message": "Mensaje",
     "privacy": "He leído y acepto la política de privacidad.",
     "news": "Quiero recibir por correo información de cursos y actividades de L'Espiral - Elara Social. Puede incluir descuentos, acceso preferente a cursos y recursos gratuitos. Puedo darme de baja cuando quiera.",
-    "notice": "Usamos tus datos para responderte. Más información y tus derechos en la",
+    "notice": "Usamos tus datos para responderte por correo y, si hace falta, por teléfono o WhatsApp. Más información y tus derechos en la",
     "notice_link": "Política de privacidad",
     "send": "Enviar mensaje",
     "sending": "Enviando…",
@@ -300,7 +300,10 @@
     "field": {
       "name": "Escribe tu nombre.",
       "email": "Escribe un correo válido, como nombre@ejemplo.com.",
-      "message": "Escribe tu mensaje."
-    }
+      "message": "Escribe tu mensaje.",
+      "phone": "Escribe tu teléfono.",
+      "phone_bad": "Escribe un teléfono válido, con al menos 9 cifras."
+    },
+    "tel_help": "Por si hace falta llamarte o escribirte por WhatsApp para responderte."
   }
 }

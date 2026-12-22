@@ -97,8 +97,10 @@
         <input id="cf-email" name="{{ f.names.email }}" type="email" autocomplete="email" maxlength="200" required aria-describedby="cf-email-e">
         <span class="cform__e" id="cf-email-e" data-msg="{{ f.field.email }}"></span></p>
     </div>
-    <p class="cform__f"><label for="cf-phone">{{ f.tel }} <span class="cform__opt">{{ f.optional }}</span></label>
-      <input id="cf-phone" name="{{ f.names.phone }}" type="tel" autocomplete="tel" maxlength="40"></p>
+    <p class="cform__f"><label for="cf-phone">{{ f.tel }}</label>
+      <span class="cform__help" id="cf-phone-h">{{ f.tel_help }}</span>
+      <input id="cf-phone" name="{{ f.names.phone }}" type="tel" autocomplete="tel" maxlength="40" required aria-describedby="cf-phone-h cf-phone-e">
+      <span class="cform__e" id="cf-phone-e" data-msg="{{ f.field.phone }}" data-msg-bad="{{ f.field.phone_bad }}"></span></p>
     <p class="cform__f"><label for="cf-message">{{ f.message }}</label>
       <textarea id="cf-message" name="{{ f.names.message }}" rows="5" maxlength="5000" required aria-describedby="cf-message-e"></textarea>
       <span class="cform__e" id="cf-message-e" data-msg="{{ f.field.message }}"></span></p>

@@ -286,8 +286,11 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 ## Formulari AMAGAT (21/12/2026, decisió de l'Aleix)
 - El servei va respondre `{"ok":false,"error":"quota"}` (14:29). Formulari amagat a /contacto/ i /ca/contacte/; queden WhatsApp, telèfon i correu. Res esborrat.
 - Per tornar-lo a mostrar (quan l'«Assistent de gestió i continuïtat» avisi que la quota s'ha recuperat i l'Aleix ho digui): `"form": true` a `data/pages/contacto.json` i `data/ca/pages/contacto.json`, build i publicar.
-- Més endavant el telèfon passarà a ser obligatori: esperar instruccions, no fer-ho encara.
-- La política de privacitat continua parlant del formulari (no s'ha tocat).
+- Telèfon OBLIGATORI (decisió de l'Aleix, 21/12 14:51): fet a la branca `formulari-contacte`, NO publicat. Etiqueta sense «(opcional)», `required`, ajuda, errors, 9 a 15 xifres. Provat amb servei simulat.
+- Textos finals aplicats a la branca (21/12 15:15), segons Drive «Telèfon obligatori als formularis: canvis per web – 2026-12-21» (apartats 0 i 5): ajuda del telèfon, frase de sota el formulari i política (frases a i b), es i ca. NO publicat. El document diu que només estan confirmats per la Begonya el telèfon obligatori i anomenar WhatsApp; la resta, per confirmar.
+- Per confirmar: la política nova diu d'escriure a lespiral@lespiral.cat qui no vulgui donar el telèfon, i el correu de contacte de la web és esperanza.activa@.
+- ABANS de tornar-lo a mostrar: quota recuperada (l'Aleix la mira el 22/12 a les 10:00) i OK de l'Aleix. Publicar camp i política ALHORA: `"form": true` a les dues pàgines de contacte, posar la data de publicació a «Última actualización/actualització» i publicar. El servei encara no exigeix el telèfon (l'Aleix l'activarà quan totes les webs l'enviïn).
+- La política de privacitat es queda com està (Aleix, 21/12 14:51). El correu esperanza.activa@ arriba bé (Aleix).
 
 ## Formulari de contacte (21/12/2026) — PUBLICAT el 21/12 (vist i plau de l'Aleix, 14:27)
 - Publicat: formulari (es i ca), text curt i política de privacitat amb data 21/12/2026. La verificació en directe i la prova real consten al «02 Diari d'activitat». Els punts «PENDENT» de sota sobre publicar ja no apliquen.
@@ -302,3 +305,12 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - 21/12, 12:26: l'Aleix aprova treure «només»/«solo» del text curt de sota el formulari (fet). El bloc «Tus datos» (correu, WhatsApp, telèfon) es queda igual.
 - Signatura de la confirmació en castellà: arreglada al script (versió 6, segons l'«Assistent de gestió i continuïtat», provada a les 12:09).
 - Truc: la macro `cform` necessita `aroot` per fer l'enllaç a la política (sense, l'enllaç surt trencat).
+
+## Còpia de seguretat 21/12/2026 (~15:20) — main 1e06e97 (formulari amagat), res canviat a la web
+- Drive › «Còpies de seguretat web»: 3 ZIP `web-eltrabajoquereconecta.com-2026-12-21-{1-web,2-codi,3-historial}.zip` (el connector no accepta més de 7 MB) i Google Doc «Protocol d'emergència - eltrabajoquereconecta.com (21-12-2026)». Les còpies de l'11/12 es conserven. ZIP sencer (12,3 MB) a `C:\Users\info\Downloads`.
+- Verificat: 105 fitxers idèntics a la web en línia; sumes correctes; les 3 parts baixades de Drive coincideixen. La branca `formulari-contacte` NO hi és.
+- Avís: https://eltreballquereconnecta.cat/ dona error de certificat (ERR_CERT_AUTHORITY_INVALID).
+- Trucs: el repositori clonat aquí és superficial (`git fetch --unshallow` abans del bundle). Drive: fitxers < 7 MB amb referència `sha256:<hash>:<ruta>` a `base64Content`.
+
+## Conservació quan hi ha relació: d'1 a 2 anys (decisió de l'Aleix, 21/12 15:25) — a la branca, NO publicat
+- Política de privacitat es i ca, apartat «Cuando nos escribes / Quan ens escrius». Es publica només amb l'OK de l'Aleix (posar-hi la data de publicació).
