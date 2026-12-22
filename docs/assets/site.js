@@ -310,20 +310,22 @@
   var fields = [].slice.call(form.querySelectorAll("[required]"));
   box.hidden = false;
 
-  function errEl(f) { return document.getElementById(f.getAttribute("aria-describedby")); }
+  function errEl(f) { return document.getElementById(f.id + "-e"); }
   function valid(f) {
     if (f.type === "checkbox") return f.checked;
     var v = f.value.trim();
+    /* Telèfon: de 9 a 15 xifres; s'admeten +, espais, guions, punts i parèntesis. */
+    if (f.type === "tel") { var n = v.replace(/\D/g, "").length; return /^\+?[\d\s().-]+$/.test(v) && n >= 9 && n <= 15; }
     return f.type === "email" ? /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) : v !== "";
   }
   function mark(f, bad) {
     var e = errEl(f);
-    e.textContent = bad ? e.getAttribute("data-msg") : "";
+    e.textContent = bad ? e.getAttribute(f.type === "tel" && f.value.trim() ? "data-msg-bad" : "data-msg") : "";
     if (bad) f.setAttribute("aria-invalid", "true"); else f.removeAttribute("aria-invalid");
   }
   fields.forEach(function (f) {
     f.addEventListener(f.type === "checkbox" ? "change" : "input", function () {
-      if (f.getAttribute("aria-invalid") && valid(f)) mark(f, false);
+      if (f.getAttribute("aria-invalid")) mark(f, !valid(f));
     });
   });
   function say(code) {

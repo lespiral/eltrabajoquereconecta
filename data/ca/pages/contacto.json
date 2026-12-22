@@ -7,7 +7,7 @@
   "sections": [
     {
       "type": "contact",
-      "form": false,
+      "form": true,
       "paragraphs": [
         "Tant si tens clara la teva necessitat com si només vols fer-nos una consulta prèvia, escriu-nos o truca'ns."
       ],
