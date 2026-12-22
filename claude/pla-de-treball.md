@@ -320,6 +320,6 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Comprovat en directe sense enviar res: 1 H1, camp telèfon `required`, errors, endpoint del servei, 26 adreces al sitemap. La prova real la fa l'Assistent de gestió.
 - Pendent: la política encara cita esperanza.activa@ a «Cuando nos escribes» (decisió oberta); certificat d'eltreballquereconnecta.cat (ho mira l'Aleix a SWPanel); avisar «Protecció de dades».
 
-## Política: correu lespiral@lespiral.cat a «Quan ens escrius» (decisió de l'Aleix, 22/12 16:00) — branca `politica-correu`, NO publicat
+## Política: correu lespiral@lespiral.cat a «Quan ens escrius» (decisió de l'Aleix, 22/12 16:00) — PUBLICAT 22/12/2026 (main 81d5e1a)
 - Canviat a la política es i ca; la política (text) ja no cita esperanza.activa@. Al peu de totes les pàgines (incloent-hi la política) continua el correu de contacte esperanza.activa@elarasocial.com, i a /contacto/ i /ca/contacte/ no s'ha tocat.
-- Cal reconstruir `docs/` en publicar (`python3 build.py`) i, en publicar, posar-hi la data a «Última actualización/actualització».
+- Publicat amb l'OK de l'Aleix (22/12 16:05). La data de la política ja era 22/12/2026. Comprovat en directe: lespiral@ 5 cops a cada llengua, cap esperanza.activa@ al text de la política (només al peu), 1 H1, canonical, hreflang, 2 anys, formulari amb telèfon obligatori a /contacto/ i /ca/contacte/, sitemap 26 URL. Sense enviar cap formulari. Pendent: avisar «Protecció de dades»; correu d'aviso legal i cookies (esperanza.activa@) sense tocar.
