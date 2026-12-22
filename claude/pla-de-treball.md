@@ -314,3 +314,8 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 
 ## Conservació quan hi ha relació: d'1 a 2 anys (decisió de l'Aleix, 21/12 15:25) — a la branca, NO publicat
 - Política de privacitat es i ca, apartat «Cuando nos escribes / Quan ens escrius». Es publica només amb l'OK de l'Aleix (posar-hi la data de publicació).
+
+## PUBLICAT 22/12/2026 12:0x — main b1d4b21 (merge de formulari-contacte)
+- Formulari visible a /contacto/ i /ca/contacte/ amb telèfon obligatori (9–15 xifres), ajuda i frases de sota el formulari; política es i ca amb «dos años/dos anys» (relació), «lespiral@lespiral.cat» per a qui no vulgui donar el telèfon, i data 22/12/2026. Ordre de l'Aleix (12:03), textos aprovats per la Begonya.
+- Comprovat en directe sense enviar res: 1 H1, camp telèfon `required`, errors, endpoint del servei, 26 adreces al sitemap. La prova real la fa l'Assistent de gestió.
+- Pendent: la política encara cita esperanza.activa@ a «Cuando nos escribes» (decisió oberta); certificat d'eltreballquereconnecta.cat (ho mira l'Aleix a SWPanel); avisar «Protecció de dades».
