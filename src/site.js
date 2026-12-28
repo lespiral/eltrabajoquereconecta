@@ -318,6 +318,14 @@
   });
 })();
 
+/* Alta al butlletí (Brevo): l'usen el formulari de contacte i el bloc del final dels articles.
+   no-cors: no es pot llegir la resposta de Brevo; només s'envia el correu (OPT_IN, sense clau API) i Brevo fa la confirmació per correu.
+   Torna la promesa del fetch: falla només si no s'ha pogut fer la connexió. */
+function brevoSubscribe(url, mail, signal) {
+  var b = new URLSearchParams({ EMAIL: mail, OPT_IN: "1", email_address_check: "", locale: "en" });
+  return fetch(url, { method: "POST", mode: "no-cors", credentials: "omit", keepalive: true, body: b, signal: signal });
+}
+
 /* Formulari de contacte: valida, envia al servei (POST URLSearchParams) i només diu que s'ha enviat si respon {ok:true}.
    No desa res al navegador. Si falla, el text escrit es conserva. */
 (function () {
@@ -368,11 +376,7 @@
   });
 
   var news = form.querySelector("#cf-newsletter");
-  /* no-cors: no es pot llegir la resposta de Brevo; només s'envia el correu (OPT_IN) i Brevo fa la confirmació. */
-  function subscribe(url, mail) {
-    var b = new URLSearchParams({ EMAIL: mail, OPT_IN: "1", email_address_check: "", locale: "en" });
-    fetch(url, { method: "POST", mode: "no-cors", credentials: "omit", keepalive: true, body: b }).catch(function () {});
-  }
+  function subscribe(url, mail) { brevoSubscribe(url, mail).catch(function () {}); }
   function send() {
     form.elements.pagina.value = location.pathname;
     form.elements.t.value = Math.floor(performance.now() / 1000);
@@ -395,6 +399,55 @@
       })
       .catch(function () { clearTimeout(timer); done(); say("other"); btn.focus(); });
   }
+})();
+
+/* Bloc de butlletí al final dels articles. Res de Brevo es carrega ni es contacta fins que es prem el botó.
+   Sense JavaScript es veu només l'enllaç d'alta. No desa res al navegador. Com que la resposta de Brevo no es pot llegir,
+   mai no diu «ja estàs apuntat»: demana confirmar l'alta des del correu. */
+(function () {
+  var box = document.querySelector("[data-nl]");
+  if (!box || !window.fetch || !window.URLSearchParams) return;
+  var form = box.querySelector("form"), nojs = box.querySelector(".nl__nojs"), ok = box.querySelector(".nl__ok"), fail = box.querySelector(".nl__fail");
+  var mail = form.querySelector('[type="email"]'), check = form.querySelector('[type="checkbox"]'), hp = form.querySelector("#nl-hp"), btn = form.querySelector("button");
+  var label = btn.textContent, busy = false, d = form.dataset, fields = [mail, check];
+  nojs.hidden = true; form.hidden = false;
+
+  function valid(f) { return f.type === "checkbox" ? f.checked : /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.value.trim()); }
+  function mark(f, bad) {
+    var e = document.getElementById(f.id + "-e");
+    e.textContent = bad ? e.getAttribute("data-msg") : "";
+    if (bad) f.setAttribute("aria-invalid", "true"); else f.removeAttribute("aria-invalid");
+  }
+  fields.forEach(function (f) {
+    f.addEventListener(f.type === "checkbox" ? "change" : "input", function () {
+      if (f.getAttribute("aria-invalid")) mark(f, !valid(f));
+    });
+  });
+  function done() { busy = false; btn.disabled = false; btn.textContent = label; }
+  function showOk(address) {
+    var p = ok.querySelector(".nl__okp");
+    p.textContent = p.getAttribute("data-tpl").replace("{email}", address);
+    form.hidden = true; ok.hidden = false;
+    ok.querySelector(".nl__okt").focus();
+  }
+  function showFail() { done(); fail.hidden = false; fail.focus(); }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    if (busy) return;
+    fail.hidden = true;
+    var first = null;
+    fields.forEach(function (f) { var bad = !valid(f); mark(f, bad); if (bad && !first) first = f; });
+    if (first) { first.focus(); return; }
+    var address = mail.value.trim();
+    /* Camp trampa: si un robot l'omple, es fa veure que tot ha anat bé i no s'envia res. */
+    if (hp.value) { showOk(address); return; }
+    busy = true; btn.disabled = true; btn.textContent = d.sending;
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 20000);
+    brevoSubscribe(d.brevo, address, ctl ? ctl.signal : undefined)
+      .then(function () { clearTimeout(timer); done(); showOk(address); }, function () { clearTimeout(timer); showFail(); });
+  });
 })();
 
 /* Infografies (doc 98): prémer una part en mostra el text (ja és a l'HTML); tornar-hi el treu. */

@@ -2,6 +2,7 @@
 {% from "_title.html" import ttl %}
 {% from "_serie.html" import dedication %}
 {% from "_info.html" import info %}
+{% from "_news.html" import nlbox %}
 {% block content %}
 <article>
 <header class="head"><div class="wrap wrap--text">
@@ -74,6 +75,10 @@
   <p>{{ item.next_step.text }}</p>
   {% if item.next_step.href %}<p><a class="btn" href="{{ item.next_step.href }}">{{ item.next_step.label or site.ui.next_step }}</a></p>{% endif %}
 </div></section>
+{% endif %}
+
+{% if item.coll == 'articles' %}
+<section class="sec sec--nl"><div class="wrap wrap--text">{{ nlbox(aroot) }}</div></section>
 {% endif %}
 </article>
 {% endblock %}

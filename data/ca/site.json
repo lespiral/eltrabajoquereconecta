@@ -297,5 +297,22 @@
       }
     ],
     "soon_n": "02"
+  },
+  "nlbox": {
+    "kicker": "Butlletí",
+    "title": "Vols que t'avisem quan hi hagi coses noves?",
+    "text": "T'enviem articles i activitats per correu, com a màxim un cop a la setmana. Pots donar-te de baixa quan vulguis.",
+    "email": "Correu electrònic",
+    "button": "Apunta'm al butlletí",
+    "sending": "Enviant…",
+    "legal": "Responsable: Aleix Boronat Monfort. Fem servir el teu correu només per enviar-te el butlletí, amb l'eina Brevo, perquè hi consents. Pots donar-te de baixa des de cada correu i exercir els teus drets a lespiral@lespiral.cat.",
+    "ok_title": "Falta un pas: confirma l'alta des del teu correu",
+    "ok_text": "Obre el correu de confirmació que enviem a {email}. Fins que no el confirmis, no rebràs el butlletí. Pot trigar uns minuts. Mira també la carpeta de correu brossa.",
+    "ok_link": "Si no arriba, apunta't des d'aquest enllaç",
+    "err_email": "Escriu un correu vàlid, com ara nom@exemple.com.",
+    "err_check": "Marca la casella per poder apuntar-te.",
+    "err_send": "No hem pogut enviar-ho. Torna-ho a provar o",
+    "nojs": "Apunta't al butlletí",
+    "err_link": "apunta't des d'aquest enllaç"
   }
 }

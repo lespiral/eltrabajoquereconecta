@@ -1,0 +1,26 @@
+{# Bloc de butlletí al final de cada article (doc «Butlletí a les altres webs», 28/12/2026). Tot el text és HTML; res de Brevo es carrega fins que es prem el botó. #}
+{% macro nlbox(aroot) %}{% set n = site.nlbox %}{% set f = site.form %}
+{% set ext %}<svg class="ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span>{% endset %}
+<section class="nl" aria-labelledby="nl-t" data-nl>
+  <p class="nl__k">{{ n.kicker }}</p>
+  <h2 class="nl__t" id="nl-t">{{ n.title }}</h2>
+  <p class="nl__text">{{ n.text }}</p>
+  <p class="nl__nojs"><a href="{{ f.brevo }}" target="_blank" rel="noopener">{{ n.nojs }}{{ ext }}</a></p>
+  <form class="cform nl__form" novalidate hidden data-brevo="{{ f.brevo }}" data-sending="{{ n.sending }}">
+    <div class="cform__hp" aria-hidden="true"><label>Empresa <input id="nl-hp" type="text" tabindex="-1" autocomplete="off"></label></div>
+    <p class="cform__f"><label for="nl-email">{{ n.email }}</label>
+      <input id="nl-email" type="email" autocomplete="email" maxlength="200" required aria-describedby="nl-email-e">
+      <span class="cform__e" id="nl-email-e" data-msg="{{ n.err_email }}"></span></p>
+    <p class="cform__f"><label class="cform__check" for="nl-check"><input id="nl-check" type="checkbox" required aria-describedby="nl-check-e"><span>{{ f.newsletter }}</span></label>
+      <span class="cform__e" id="nl-check-e" data-msg="{{ n.err_check }}"></span></p>
+    <button class="btn cform__send" type="submit">{{ n.button }}</button>
+    <p class="cform__e nl__fail" id="nl-fail" role="alert" tabindex="-1" hidden>{{ n.err_send }} <a href="{{ f.brevo }}" target="_blank" rel="noopener">{{ n.err_link }}{{ ext }}</a></p>
+    <p class="cform__legal">{{ n.legal }} <a href="{{ aroot }}{{ pp['politica-de-privacidad'] }}" target="_blank" rel="noopener">{{ f.notice_link }}<span class="sr-only"> {{ site.ui.new_tab }}</span></a></p>
+  </form>
+  <div class="nl__ok" hidden>
+    <h3 class="nl__okt" tabindex="-1">{{ n.ok_title }}</h3>
+    <p class="nl__okp" data-tpl="{{ n.ok_text }}"></p>
+    <p><a href="{{ f.brevo }}" target="_blank" rel="noopener">{{ n.ok_link }}{{ ext }}</a></p>
+  </div>
+</section>
+{% endmacro %}
