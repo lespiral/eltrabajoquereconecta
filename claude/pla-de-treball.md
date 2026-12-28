@@ -352,4 +352,4 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Textos afegits/adaptats (no són del doc): nojs del temporitzador (adaptat de P2), etiqueta del control «Estado de la observación», indicador «N% de espacio», llegenda de colors, peus de pol del lab, paràgraf «Fuente e inspiración» (P1/P2 no en tenen: valorar-ho).
 - Incoherència del doc, deixada tal qual: a CA la llegenda diu «Desfeta» i el text «Gran Enfonsament».
 - Comprovat (Playwright, ES i CA, 1440 i 390): sense desbordament horitzontal, botons ≥44 px, mapa, pestanyes (fletxes/Home/End), control als talls 29/30/67/68, alternança de 4 s (oculta amb reduced-motion), passos, enllaç que engega el temporitzador, bandes del temporitzador, pàgina sense JS (text i FAQ en HTML), cap « », cap vocabulari clínic.
-- Pendent: demanar indexació a Search Console de les 2 URL; verificar en directe quan desplegui GitHub Pages (~5 min).
+- Verificat en directe (ES, CA, Recursos es/ca, enllaç des de P2). Search Console 28/12 13:40: indexació demanada (acceptada) per a les 2 URL; abans constaven «L'URL no és a Google». Revisar d'aquí a uns dies si consten indexades.
