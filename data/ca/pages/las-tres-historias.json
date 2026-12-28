@@ -122,7 +122,7 @@
           "name": "Pressa i boira",
           "label": "Història de la continuïtat",
           "heading": "Quan el cos accelera per no sentir massa",
-          "text": "Sovint ens agafem a la normalitat per cansament o per protegir-nos d'una immensitat que ens desborda. Pot aparèixer com una mandíbula serrada, espatlles altes o una boira pràctica que permet acabar el dia sense fer-se preguntes incòmodes.",
+          "text": "Sovint ens agafem a la normalitat per cansament o per protegir-nos d'una immensitat que ens desborda. Pot aparèixer com una mandíbula tensa, espatlles altes o una boira pràctica que permet acabar el dia sense fer-se preguntes incòmodes.",
           "question": "Quina història em domina quan estic cansat i només vull arribar al final del dia?",
           "street": "A la feina, encadenes reunions i correus sense aixecar el cap. Quan un company comenta l'onada de calor a l'abril, fas un somriure ràpid, canvies de tema i tornes de seguida a la pantalla.",
           "gesture": "Agraeix en silenci la part que t'ha ajudat a tirar endavant fins aquí. Després deixa anar lleument la mandíbula i nota el pes dels peus sobre el terra durant tres respiracions."
@@ -141,10 +141,10 @@
           "tab": "Senyal 03",
           "name": "Disponibilitat i vertigen",
           "label": "Història del Gran Gir",
-          "heading": "Quan apareix aire i també una mica de respecte",
+          "heading": "Quan entra aire i alhora fa una mica de respecte",
           "text": "Aquesta tercera veu sona més discreta i sense promeses fàcils. Sovint porta una mica més d'espai intern o de verticalitat, al costat d'una certa por comprensible, perquè participar en la vida és més exigent que observar-la de lluny.",
           "question": "Quina història, sense prometre'm res, em torna una mica més present?",
-          "street": "Al mercat municipal, pares dos minuts a parlar amb una paradista de proximitat que coneixes de vista. Escoltes com ha anat la setmana i surts amb la sensació senzilla de formar part d'un teixit viu.",
+          "street": "Al mercat municipal, pares dos minuts a parlar amb una paradista de proximitat que coneixes de vista. Escoltes com li ha anat la setmana i surts amb la sensació senzilla de formar part d'un teixit viu.",
           "gesture": "Deixa que una qualitat petita (veritat, presència, cura o coratge modest) trobi un lloc al cos. Acompanya-ho allargant lleument l'esquena o posant una mà al pit."
         },
         {
@@ -154,8 +154,8 @@
           "heading": "La confusió de voler triar una sola història",
           "text": "Pensar que hem d'escollir la història correcta i expulsar les altres dues acostuma a generar culpa o exigència. Dins nostre conviuen parts que busquen seguretat, parts que custodien la lucidesa i parts amb ganes de vincular-se.",
           "question": "Puc escoltar aquestes tres veus dins meu sense forçar una conclusió immediata?",
-          "street": "En un mateix trajecte en metro, et sorprens pensant en les vacances, angoixant-te pel futur dels fills i il·lusionant-te per un projecte comunitari. En lloc de jutjar-ho, ho reconeixes com a humà.",
-          "gesture": "Imagina les tres atmosferes davant teu com tres relats reals del nostre temps. Nota quina resulta més familiar avui i recorda que tu ets més ampli que qualsevol d'elles."
+          "street": "En un mateix trajecte en metro, et sorprens pensant en les vacances, angoixant-te pel futur dels fills i il·lusionant-te per un projecte comunitari. En lloc de jutjar-ho, ho reconeixes com una cosa humana.",
+          "gesture": "Imagina les tres atmosferes davant teu com tres relats reals del nostre temps. Nota quina et resulta més familiar avui i recorda que tu ets més ampli que qualsevol d'elles."
         }
       ]
     },
@@ -306,7 +306,7 @@
       "resume": "Reprendre",
       "again": "Tornar a fer la pausa",
       "reset": "Reiniciar",
-      "nojs": "Aquesta pausa necessita JavaScript. Sense, pots fer un minut de calma al teu ritme amb els mateixos passos."
+      "nojs": "Aquesta pausa necessita JavaScript. Si no el tens activat, pots fer un minut de calma al teu ritme amb els mateixos passos."
     },
     "faq": {
       "kicker": "Preguntes freqüents",
@@ -314,7 +314,7 @@
       "items": [
         {
           "q": "Quant dura aquesta pràctica?",
-          "a": "Llegir la guia porta uns deu minuts. La pausa final dura un minut i pots repetir-la quan vulguis."
+          "a": "Per llegir la guia calen uns deu minuts. La pausa final dura un minut i pots repetir-la quan vulguis."
         },
         {
           "q": "Quines són les tres històries?",
