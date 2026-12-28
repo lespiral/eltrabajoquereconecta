@@ -289,7 +289,7 @@
     "all": "Veure tots els apunts",
     "first": "Introducció",
     "soon": "Properament",
-    "next": "Qui va ser Ignacio Martín-Baró?",
+    "next": "Què és una psicologia de l'alliberament?",
     "read": "Lectura de 8 min",
     "list": "Els apunts, en ordre",
     "article": "apuntes-introduccion",
@@ -297,7 +297,7 @@
     "box": {
       "title": "Comença el recorregut pels apunts",
       "text": "Després d'aquesta introducció personal, la sèrie repassa les idees d'Ignacio Martín-Baró una per una i les baixa a la vida quotidiana.",
-      "soon": "Aviat, l'Apunt 01"
+      "button": "Llegir l'Apunt 01"
     },
     "dedication": {
       "caption": "En Mario Gutiérrez-Roig.",
@@ -306,6 +306,15 @@
       "link": "https://www.essex.ac.uk/news/2023/04/19/mario-gutierrez-roig",
       "w": 600,
       "h": 412
-    }
+    },
+    "notes": [
+      {
+        "article": "apuntes-01",
+        "thumb": "apunts/apunt01-card.jpg",
+        "n": "01",
+        "k": "Apunt 01"
+      }
+    ],
+    "soon_n": "02"
   }
 }

@@ -1,0 +1,22 @@
+{# Infografies de la sèrie «Apunts», en HTML #}
+{% macro info(i) %}
+<section class="info info--{{ i.type }}">
+  <h3 class="info__h">{{ i.title }}</h3>
+  {% if i.sub %}<p class="info__sub">{{ i.sub }}</p>{% endif %}
+  {% if i.type == 'compare' %}
+  <div class="info__cols">
+    {% for c in i.cols %}{% set mark = '✕' if loop.first else '✓' %}
+    <div class="info__col info__col--{{ 'no' if loop.first else 'yes' }}">
+      <p class="info__k">{{ c.k }}</p><h4>{{ c.t }}</h4>
+      <ul>{% for x in c['items'] %}<li><span aria-hidden="true">{{ mark }}</span>{{ x }}</li>{% endfor %}</ul>
+      <p class="info__res">{{ c.result }}</p>
+    </div>
+    {% endfor %}
+  </div>
+  {% elif i.type in ('themes', 'local') %}
+  <ul class="info__list">{% for x in i['items'] %}<li><strong>{{ x.t }}{{ i.sep }}</strong> <span>{{ x.x }}</span></li>{% endfor %}</ul>
+  {% else %}
+  <ol class="info__seq">{% for x in i['items'] %}<li><p class="info__k">{{ x.k }}</p>{% if x.t %}<h4>{{ x.t }}</h4>{% endif %}<p>{{ x.x }}</p></li>{% endfor %}</ol>
+  {% endif %}
+</section>
+{% endmacro %}

@@ -163,6 +163,9 @@ def validate_item(a):
         if a.get("stage") not in (1, 2, 3, 4):
             errors.append(f"{w}: «stage» ha de ser 1, 2, 3 o 4 (etapa de l'Espiral)")
     a["body"] = [inline(b) if isinstance(b, str) else ({"sign": inline(b["sign"])} if "sign" in b else b) for b in a.get("body", [])]
+    for b in a["body"]:
+        if isinstance(b, dict) and "figure" in b:
+            b["figure"]["caption"] = inline(b["figure"]["caption"])
     a["words"] = sum(len(b.split()) for b in a["body"] if isinstance(b, str))
 
 

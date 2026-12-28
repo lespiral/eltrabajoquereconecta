@@ -313,7 +313,7 @@
     "all": "Ver todos los apuntes",
     "first": "Introducción",
     "soon": "Próximamente",
-    "next": "¿Quién fue Ignacio Martín-Baró?",
+    "next": "¿Qué es una psicología de la liberación?",
     "read": "Lectura de 8 min",
     "list": "Los apuntes, en orden",
     "article": "apuntes-introduccion",
@@ -321,7 +321,7 @@
     "box": {
       "title": "Empieza el recorrido por los apuntes",
       "text": "Después de esta introducción personal, la serie repasa las ideas de Ignacio Martín-Baró una por una y las baja a la vida cotidiana.",
-      "soon": "Pronto, el Apunte 01"
+      "button": "Leer el Apunte 01"
     },
     "dedication": {
       "caption": "Mario Gutiérrez-Roig.",
@@ -330,6 +330,15 @@
       "link": "https://www.essex.ac.uk/news/2023/04/19/mario-gutierrez-roig",
       "w": 600,
       "h": 412
-    }
+    },
+    "notes": [
+      {
+        "article": "apuntes-01",
+        "thumb": "apunts/apunt01-card.jpg",
+        "n": "01",
+        "k": "Apunte 01"
+      }
+    ],
+    "soon_n": "02"
   }
 }

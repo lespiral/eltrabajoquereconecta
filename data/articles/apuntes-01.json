@@ -1,0 +1,198 @@
+{
+  "approved": true,
+  "slug": "quien-fue-ignacio-martin-baro",
+  "title": "¿Quién fue Ignacio Martín-Baró y por qué leerlo hoy?",
+  "description": "Ignacio Martín-Baró fue un psicólogo y sacerdote jesuita que defendió que para entender lo que le pasa a una persona hay que mirar también el mundo en el que vive.",
+  "date": "2026-12-28",
+  "series": true,
+  "note": 1,
+  "hide_lead": true,
+  "reading": "Lectura de 8 min",
+  "next_note": "Próximo apunte: ¿Qué es una psicología de la liberación?",
+  "og": {
+    "file": "apunts/og-apunt01-es.jpg",
+    "alt": "¿Quién fue Ignacio Martín-Baró y por qué leerlo hoy?"
+  },
+  "body": [
+    "Ignacio Martín-Baró fue un psicólogo y sacerdote jesuita que defendió que para entender lo que le pasa a una persona hay que mirar también el mundo en el que vive.",
+    "Una persona llega a consulta y dice que hace meses que no duerme bien. Resulta que trabaja a turnos, que el alquiler se le come media nómina y, cuando por fin se acuesta, tiene de fondo el ruido continuo de las fábricas y de la carretera, ese zumbido que en El Prat ya casi nadie oye de tanto oírlo. ¿Qué le pasa a esa persona? ¿Es un problema suyo, de su cabeza, de sus pensamientos, de su manera de llevar las cosas?",
+    "Hace unos cuarenta años, un psicólogo que vivía en El Salvador se hacía una pregunta muy parecida. Se llamaba [Ignacio Martín-Baró](https://es.wikipedia.org/wiki/Ignacio_Mart%C3%ADn-Bar%C3%B3), sus amigos le decían Nacho. Ni siquiera yo, [que viajé a El Salvador](https://eltrabajoquereconecta.com/articulos/la-psicologia-de-la-liberacion-mi-primer-contacto/), lo conocía, así que me parece que vale la pena presentarlo, sobre todo teniendo en cuenta los tiempos que corren hoy en día.",
+    {
+      "h2": "De Valladolid al otro lado del Atlántico"
+    },
+    {
+      "figure": {
+        "file": "apunts/martin-baro.jpg",
+        "narrow": true,
+        "alt": "Ignacio Martín-Baró",
+        "caption": "Ignacio Martín-Baró. Imagen tomada de la web de la [Cátedra Libre Martín-Baró](https://catedralibremartinbaro.org/vida-y-obra-de-martin-baro/).",
+        "w": 862,
+        "h": 655
+      }
+    },
+    "Nació en Valladolid en 1942 y entró en la Compañía de Jesús a los 17 años y casi enseguida lo mandaron a América Latina, donde estudió humanidades en Quito y filosofía en Bogotá. En 1966, con 24 años, llegó a El Salvador, y allí se quedó hasta que lo asesinaron. Allí se hizo teólogo (se licenció en Bélgica en 1970), después psicólogo (en la Universidad Centroamericana, la UCA, en 1975) y más tarde doctor en psicología social por la Universidad de Chicago (1979). Daba clase, dirigía, escribía, y también enseñó en Caracas, en Puerto Rico, en Madrid y en Costa Rica, así que en apariencia llevaba una vida de universidad como tantas.",
+    "Mientras El Salvador vivía una guerra civil que duró más de doce años, Martín-Baró escribía sobre la violencia con ella delante, en la calle, en sus alumnos, en la gente que llegaba a la universidad con miedo. En la madrugada del 16 de noviembre de 1989 el ejército salvadoreño entró en la residencia de los jesuitas de la UCA y lo mató, a los 47 años, junto con otros cinco jesuitas, entre ellos [Ignacio Ellacuría](https://es.wikipedia.org/wiki/Ignacio_Ellacur%C3%ADa), rector de la universidad y figura clave de la [teología de la liberación](https://es.wikipedia.org/wiki/Teolog%C3%ADa_de_la_liberaci%C3%B3n), y con dos mujeres que trabajaban allí, Elba y su hija Celina.",
+    {
+      "info": {
+        "type": "timeline",
+        "title": "De Valladolid a San Salvador: una vida entre dos mundos",
+        "sub": "1942 — 1989",
+        "items": [
+          {
+            "k": "1942 · España",
+            "t": "Valladolid",
+            "x": "Nace en España e ingresa en la Compañía de Jesús a los 17 años."
+          },
+          {
+            "k": "1966 · Arraigo",
+            "t": "El Salvador",
+            "x": "Llega con 24 años tras estudiar en Quito y Bogotá."
+          },
+          {
+            "k": "1970 — 1979",
+            "t": "Rigor y compromiso",
+            "x": "Teólogo (Bélgica), psicólogo (UCA) y doctor en psicología social (Chicago)."
+          },
+          {
+            "k": "16 nov. 1989",
+            "t": "UCA, San Salvador",
+            "x": "Asesinado a los 47 años por el ejército."
+          }
+        ]
+      }
+    },
+    {
+      "h2": "¿Qué le molestaba de la psicología de su época?"
+    },
+    "Pues le molestaban varias cosas, como el hecho de que, en las universidades de América Latina se enseñara una psicología copiada de Estados Unidos y de Europa, con sus tests, sus teorías y sus manuales, como si valieran igual en cualquier sitio. Él lo explicaba con una imagen muy gráfica, la de ponerse en pleno trópico un abrigo de piel pensado para el invierno de Chicago.",
+    "Otra la tenemos más cerca. Esa psicología miraba a la persona como si flotara en el vacío, con su cabeza, su historia y sus pensamientos, y dejaba fuera de la consulta el trabajo, el barrio, el dinero o el miedo del país, como si fueran el decorado. Para Martín-Baró, así se pierde media historia. Es el mismo problema que el de la persona que no duerme: si solo le preguntas por su infancia y por cómo respira, y nunca por el turno, el alquiler y el ruido, es posible que le des una mano y que se te escape lo demás.",
+    {
+      "info": {
+        "type": "compare",
+        "title": "Mirar en el vacío o mirar la historia completa",
+        "sub": "La crítica de Martín-Baró a una psicología desconectada de las condiciones de vida.",
+        "cols": [
+          {
+            "k": "Psicología de su época",
+            "t": "La persona flotando en el vacío",
+            "items": [
+              "Aplica teorías y tests universales (\"un abrigo de piel en pleno trópico\").",
+              "Solo observa pensamientos, infancia y síntomas individuales.",
+              "Trata el trabajo, el barrio y el dinero como un simple decorado."
+            ],
+            "result": "Resultado: se pierde media historia."
+          },
+          {
+            "k": "Psicología de la liberación",
+            "t": "La persona dentro de su mundo",
+            "items": [
+              "Escucha cómo pesan los horarios a turnos, el alquiler y el ruido continuo.",
+              "Une la historia personal con las condiciones materiales y sociales.",
+              "Cuenta con la propia persona para entender qué pasa."
+            ],
+            "result": "Resultado: se mira la historia completa."
+          }
+        ]
+      }
+    },
+    {
+      "h2": "¿Qué propuso?"
+    },
+    "Pues propuso una [psicología de la liberación](https://es.wikipedia.org/wiki/Psicolog%C3%ADa_social_de_la_liberaci%C3%B3n), inspirada en la teología de la liberación, que en aquellos años llevaba a una parte de la Iglesia latinoamericana a ponerse al lado de los pobres, y en el trabajo del educador brasileño [Paulo Freire](https://es.wikipedia.org/wiki/Paulo_Freire). Concretamente pedía mirar los problemas desde la vida de quien los sufre y no desde el despacho, trabajar con la gente y no para la gente, o sea, contar con ella para entender qué pasa y decidir qué hacer, y empezar por casa, porque antes de liberar a nadie la propia psicología tenía que revisar las ideas que arrastraba de serie. Él, que seguía queriendo ser científico, decía que el rigor y la honestidad con lo que ocurre a tu alrededor van juntos.",
+    {
+      "info": {
+        "type": "steps",
+        "title": "Tres movimientos para transformar la psicología",
+        "sub": "Inspirado en la teología de la liberación y la pedagogía de Paulo Freire.",
+        "items": [
+          {
+            "k": "1. Desde dónde mirar",
+            "t": "Desde la vida, no desde el despacho",
+            "x": "Partir de la realidad cotidiana de quien sufre antes que de categorías abstractas."
+          },
+          {
+            "k": "2. Cómo acompañar",
+            "t": "Con la gente, no para la gente",
+            "x": "Contar con la propia persona para comprender qué pasa y decidir qué camino tomar."
+          },
+          {
+            "k": "3. Revisar el oficio",
+            "t": "Empezar por casa",
+            "x": "Revisar las ideas que la psicología arrastra de serie, uniendo rigor científico y honestidad."
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Qué dejó escrito"
+    },
+    "A Martín-Baró le preocupaba el fatalismo, esa sensación de que las cosas son así y no hay nada que hacer, y la violencia, qué es y qué no es violencia, y también qué le hace una guerra a la salud mental de todo un pueblo. Le ocupaba además el trauma, que según él no se queda dentro de una sola persona y también vive en las relaciones entre todos. Sus libros principales, \"Psicología de la liberación\" y \"Poder, ideología y violencia\", se publicaron en castellano en la editorial Trotta con edición de Amalio Blanco, y hay una edición italiana con un texto de Noam Chomsky sobre el contexto de su asesinato, que es la que hemos tenido en las manos para preparar esta serie.",
+    {
+      "info": {
+        "type": "themes",
+        "title": "Tres temas centrales en su obra",
+        "sep": "",
+        "items": [
+          {
+            "t": "El fatalismo",
+            "x": "Esa sensación aprendida de que las cosas son así y no hay nada que hacer."
+          },
+          {
+            "t": "La violencia",
+            "x": "Qué es y qué no es violencia, y cómo marca la salud mental de todo un pueblo."
+          },
+          {
+            "t": "El trauma",
+            "x": "Una herida que no se queda solo dentro de una persona: vive en los vínculos entre todos."
+          }
+        ]
+      }
+    },
+    {
+      "h2": "¿Y hoy, qué tiene que ver con nosotros?"
+    },
+    "El Prat, o cualquier ciudad de Europa, naturalmente, no es El Salvador de la guerra. Pero lo que sí que atraviesa el tiempo hasta nuestros días es la pregunta de fondo: ¿cuánto pesa lo que nos rodea en lo que sentimos? En El Prat, por ejemplo, mucha gente trabaja en el aeropuerto, en el puerto o en la logística, con horarios que no dejan dormir y con ese ruido de fondo de fábricas y carretera que no se acaba nunca. El precio de la vivienda aprieta a media comarca, hay familias que llegaron de otros lugares y todavía notan que les falta la red de siempre, y mucha gente se calla porque cree que lo que le pasa es solo culpa suya.",
+    {
+      "info": {
+        "type": "local",
+        "title": "Cuánto pesa lo que nos rodea en lo que sentimos",
+        "sub": "Bajar la pregunta de Martín-Baró a la vida cotidiana de El Prat de Llobregat.",
+        "sep": "",
+        "items": [
+          {
+            "t": "Trabajo y descanso",
+            "x": "Turnos en el aeropuerto, el puerto o la logística que desordenan el sueño."
+          },
+          {
+            "t": "Entorno y vivienda",
+            "x": "Alquileres que aprietan y el zumbido constante de fábricas y carreteras."
+          },
+          {
+            "t": "Red y pertenencia",
+            "x": "Familias llegadas de otros lugares que echan en falta su red de siempre."
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Próximamente, más apuntes"
+    },
+    "Con esta serie de artículos, \"Apuntes de la psicología de la liberación\", pretendo dar a conocer las ideas de Martín-Baró. En el próximo apunte nos preguntamos qué es una psicología de la liberación.",
+    {
+      "h3": "Fuentes y lecturas de referencia"
+    },
+    {
+      "ref": "Martín-Baró, Ignacio (1998). Psicología de la liberación (edición de Amalio Blanco). Madrid: Editorial Trotta."
+    },
+    {
+      "ref": "Martín-Baró, Ignacio (2003). Poder, ideología y violencia (edición de Amalio Blanco). Madrid: Editorial Trotta."
+    },
+    {
+      "ref": "Martín-Baró, Ignacio. Psicologia della Liberazione (a cura di M. Croce y F. Di Lernia, con texto introductorio de Noam Chomsky). Bordeaux Edizioni."
+    },
+    {
+      "sign": "Aleix Boronat, terapeuta Gestalt y facilitador del Trabajo que Reconecta. [Quién soy](https://eltrabajoquereconecta.com/quien-soy/)"
+    }
+  ],
+  "noindex": true
+}
