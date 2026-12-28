@@ -146,5 +146,25 @@
       2635,
       1536
     ]
+  },
+  "article-apunts-intro": {
+    "widths": [
+      480,
+      720
+    ],
+    "ratio": [
+      16,
+      9
+    ]
+  },
+  "article-apunt01": {
+    "widths": [
+      480,
+      720
+    ],
+    "ratio": [
+      16,
+      9
+    ]
   }
 }

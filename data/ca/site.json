@@ -217,6 +217,18 @@
       "more": "Veure tots els articles",
       "items": [
         {
+          "article": "apuntes-01",
+          "label": "Article",
+          "text": "Ignacio Martín-Baró va ser un psicòleg i sacerdot jesuïta que va defensar que, per entendre el que li passa a una persona, cal mirar també el món en què viu.",
+          "image": "article-apunt01"
+        },
+        {
+          "article": "apuntes-introduccion",
+          "label": "Article",
+          "text": "Un recorregut personal d'Aleix Boronat, des d'El Salvador fins al descobriment d'Ignacio Martín-Baró i la psicologia de l'alliberament.",
+          "image": "article-apunts-intro"
+        },
+        {
           "article": "el-arte-de-sostener-el-mundo",
           "label": "Article",
           "text": "Com respondre a un món que ens desborda sense cremar-nos, amb un recorregut per les quatre etapes de l'Espiral.",
