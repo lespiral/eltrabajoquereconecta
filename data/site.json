@@ -297,7 +297,7 @@
     "optional": "(opcional)",
     "message": "Mensaje",
     "privacy": "He leído y acepto la política de privacidad.",
-    "news": "Quiero recibir por correo información de cursos y actividades de L'Espiral - Elara Social. Puede incluir descuentos, acceso preferente a cursos y recursos gratuitos. Puedo darme de baja cuando quiera.",
+    "news": "Quiero recibir ofertas de cursos y actividades de L'Espiral - Elara Social por correo o WhatsApp.",
     "notice": "Usamos tus datos para responderte por correo y, si hace falta, por teléfono o WhatsApp. Más información y tus derechos en la",
     "notice_link": "Política de privacidad",
     "send": "Enviar mensaje",
@@ -316,7 +316,11 @@
       "phone": "Escribe tu teléfono.",
       "phone_bad": "Escribe un teléfono válido, con al menos 9 cifras."
     },
-    "tel_help": "Por si hace falta llamarte o escribirte por WhatsApp para responderte."
+    "tel_help": "Por si hace falta llamarte o escribirte por WhatsApp para responderte.",
+    "brevo": "https://c0c05098.sibforms.com/v2/serve/MUIFAOlvDLtJJJu2G6RJOKZGiUBkuTuGU8SeUMkYP5WVUthXms1kcJG3mDdHdQMYD7N7wQ_DpQDC0bdULEDauES4mzV5CjuL_TkpJwm24prfVeRaZ302V6YdxyM1JmMdgXARpMPnI0mS8_xUOAUhhjvIUsY0zHbnnyVOWrpSIyUX3J1yiloBe7BYYwTHCGztt01xKkRPic22OW85Uw==",
+    "newsletter": "Quiero recibir por correo el boletín de L'Espiral - Elara Social, con artículos y actividades (como máximo un correo a la semana).",
+    "newsletter_ok": "Para el boletín recibirás, aparte, un correo para confirmar el alta. Si no te llega, apúntate desde el enlace de abajo.",
+    "newsletter_link": "Apúntate al boletín"
   },
   "series": {
     "name": "Apuntes de psicología de la liberación",

@@ -349,6 +349,12 @@
     setTimeout(send, Math.max(0, 3050 - performance.now()));
   });
 
+  var news = form.querySelector("#cf-newsletter");
+  /* no-cors: no es pot llegir la resposta de Brevo; només s'envia el correu (OPT_IN) i Brevo fa la confirmació. */
+  function subscribe(url, mail) {
+    var b = new URLSearchParams({ EMAIL: mail, OPT_IN: "1", email_address_check: "", locale: "en" });
+    fetch(url, { method: "POST", mode: "no-cors", credentials: "omit", keepalive: true, body: b }).catch(function () {});
+  }
   function send() {
     form.elements.pagina.value = location.pathname;
     form.elements.t.value = Math.floor(performance.now() / 1000);
@@ -361,8 +367,11 @@
       .then(function (res) {
         clearTimeout(timer); done();
         if (res && res.ok === true) {
+          var msg = d.ok.replace("{email}", email);
+          /* Casella del butlletí (opcional): només el correu, al formulari públic de Brevo (sense clau API; Brevo envia el correu de confirmació). */
+          if (news && news.checked) { subscribe(news.getAttribute("data-brevo"), email); msg += " " + news.getAttribute("data-ok"); }
           form.hidden = true;
-          status.textContent = d.ok.replace("{email}", email);
+          status.textContent = msg;
           status.focus();
         } else { say(String((res && res.error) || "other")); btn.focus(); }
       })

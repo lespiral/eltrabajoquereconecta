@@ -463,6 +463,8 @@ html:not(.js) .cam__ctl--js { display: none; }
 .contact__p { font-size: 1.12rem; line-height: 1.65; }
 .contact__line { margin: .4em 0; }
 .contact__line a { color: var(--agua-fosc); font-weight: 700; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.contact__alt { margin: 1em 0; }
+.contact__alt .ext { margin-left: 6px; vertical-align: -2px; }
 .note__contact { margin-top: .9em; font-weight: 700; }
 .note__contact a { color: inherit; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .note__contact .ext { display: inline-block; vertical-align: -2px; margin-left: 5px; }

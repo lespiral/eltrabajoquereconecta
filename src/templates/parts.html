@@ -106,7 +106,9 @@
       <span class="cform__e" id="cf-message-e" data-msg="{{ f.field.message }}"></span></p>
     <p class="cform__f"><label class="cform__check" for="cf-privacy"><input id="cf-privacy" name="{{ f.names.privacy }}" type="checkbox" required aria-describedby="cf-privacy-e"><span>{{ f.privacy }}</span></label>
       <span class="cform__e" id="cf-privacy-e" data-msg="{{ f.err.privacitat }}"></span></p>
-    <p class="cform__f"><label class="cform__check" for="cf-news"><input id="cf-news" name="{{ f.names.news }}" type="checkbox" value="1"><span>{{ f.news }} <span class="cform__opt">{{ f.optional }}</span></span></label></p>
+    {# Dues caselles opcionals i desmarcades. Butlletí: sense «name», no va a l'Apps Script; site.js només passa el correu al formulari públic de Brevo si el missatge s'ha enviat bé. Ofertes: «novetats»=1 a l'Apps Script. #}
+    <p class="cform__f"><label class="cform__check" for="cf-newsletter"><input id="cf-newsletter" type="checkbox" value="1" data-brevo="{{ f.brevo }}" data-ok="{{ f.newsletter_ok }}"><span>{{ f.newsletter }} <span class="cform__opt">{{ f.optional }}</span> <a href="{{ aroot }}{{ pp['politica-de-privacidad'] }}" target="_blank" rel="noopener">{{ f.notice_link }}</a></span></label>
+      <label class="cform__check" for="cf-news"><input id="cf-news" name="{{ f.names.news }}" type="checkbox" value="1"><span>{{ f.news }} <span class="cform__opt">{{ f.optional }}</span> <a href="{{ aroot }}{{ pp['politica-de-privacidad'] }}" target="_blank" rel="noopener">{{ f.notice_link }}</a></span></label></p>
     <button class="btn cform__send" type="submit">{{ f.send }}</button>
     <p class="cform__legal">{{ f.notice }} <a href="{{ aroot }}{{ pp['politica-de-privacidad'] }}" target="_blank" rel="noopener">{{ f.notice_link }}</a>.</p>
   </form>
@@ -345,7 +347,8 @@
 {% elif s.type == "contact" %}
 <section class="sec sec--contact" id="{{ s.id }}"><div class="wrap wrap--text">
   {% for p in s.paragraphs or [] %}<p class="contact__p">{{ p }}</p>{% endfor %}
-  {% if s.form %}{{ cform(aroot) }}{% endif %}
+  {% if s.form %}{{ cform(aroot) }}
+  <p class="contact__line contact__alt"><a href="{{ site.form.brevo }}" target="_blank" rel="noopener">{{ site.form.newsletter_link }}<svg class="ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span></a></p>{% endif %}
   {{ cbtns(s.buttons) }}
   {% if s.phone %}<p class="contact__line">{{ s.phone.before }}<a href="{{ s.phone.href }}">{{ s.phone.label }}</a>{{ s.phone.after }}</p>{% endif %}
   {% if s.email %}<p class="contact__line">{{ s.email.before }}<a href="mailto:{{ s.email.address }}">{{ s.email.address }}</a></p>{% endif %}

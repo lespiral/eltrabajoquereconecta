@@ -31,30 +31,39 @@
       "title": "Formulario de contacto",
       "paragraphs": [
         "Si nos escribes con el formulario de esta web, recogemos tu nombre, tu correo, tu teléfono y el mensaje. Junto con el mensaje se envían datos técnicos: la web, el idioma, la página desde la que escribes y los segundos que has tardado en enviarlo. Estos últimos también sirven para frenar el correo basura.",
-        "Usamos estos datos para responderte por correo y, si hace falta, llamarte o escribirte por WhatsApp, porque nos lo pides (artículo 6.1.b del RGPD). El nombre, el correo, el teléfono y el mensaje son necesarios para enviar el formulario. Si no quieres dar el teléfono, puedes escribirnos directamente a lespiral@lespiral.cat. No usaremos el teléfono para enviarte publicidad. Enviar el formulario no te apunta a ninguna lista de envíos, salvo que marques la casilla de información (ver «Información por correo»).",
+        "Usamos estos datos para responderte por correo y, si hace falta, llamarte o escribirte por WhatsApp, porque nos lo pides (artículo 6.1.b del RGPD). El nombre, el correo, el teléfono y el mensaje son necesarios para enviar el formulario. Si no quieres dar el teléfono, puedes escribirnos directamente a lespiral@lespiral.cat. No usaremos el teléfono para enviarte publicidad, salvo que marques la casilla de ofertas (ver «Ofertas por correo o WhatsApp»). Enviar el formulario no te apunta a ninguna lista de envíos, salvo que marques la casilla del boletín (ver «Boletín»).",
         "El formulario funciona con Google Apps Script, un servicio de Google: al enviarlo, tu navegador se conecta a Google. Nos llega un correo con tu mensaje y tú recibes uno automático de confirmación. El formulario no guarda el mensaje en ninguna base de datos: queda en los correos. Guardamos este mensaje el mismo tiempo que las demás consultas (ver «Cuando nos escribes»)."
       ]
     },
     {
       "type": "text",
-      "title": "Información por correo",
+      "title": "Boletín",
       "paragraphs": [
-        "Si marcas la casilla, usamos tu nombre y tu correo para enviarte información de cursos y actividades de L'Espiral - Elara Social. Lo hacemos porque consientes (artículo 6.1.a del RGPD y artículo 21 de la LSSI). Es voluntario. Puedes darte de baja cuando quieras respondiendo BAJA o escribiendo a lespiral@lespiral.cat. Guardamos tu correo en la lista hasta que te des de baja.",
-        "**Boletín.** Si te apuntas al boletín, lo enviamos con Brevo (Sendinblue SAS, Francia), que guarda los datos en la Unión Europea. Es voluntario y puedes darte de baja en cada correo. Toda la información: https://lespiral.cat/politica-de-privacidad/"
+        "L'Espiral - Elara Social incluye los proyectos de Aleix Boronat Monfort: L'Espiral, L'Espiral d'Osona, Elara Social, Camins d'Esperança [Activa] y El Trabajo que Reconecta.",
+        "Si marcas la casilla del boletín en el formulario de contacto, o te apuntas desde el enlace de alta, usamos tu correo para enviarte artículos e información de actividades de L'Espiral - Elara Social, como máximo un correo a la semana. Lo hacemos porque consientes (artículo 6.1.a del RGPD y artículo 21 de la LSSI). Es voluntario. Puedes darte de baja cuando quieras con el enlace de cada correo, respondiendo BAJA o escribiendo a lespiral@lespiral.cat.",
+        "El boletín se envía con Brevo (Sendinblue SAS, Francia), que guarda los datos en la Unión Europea. Si marcas la casilla del formulario de contacto, una vez enviado el mensaje tu navegador pasa solo tu correo al formulario de alta de Brevo, que te envía un correo para confirmar el alta. No pasamos ni el nombre, ni el teléfono, ni el mensaje. Guardamos tu correo en la lista hasta que te des de baja; después solo lo conservamos en una lista de bajas, para no volver a escribirte."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Ofertas por correo o WhatsApp",
+      "paragraphs": [
+        "Si marcas la casilla de ofertas en el formulario de contacto, usamos tu nombre, tu correo y tu teléfono para enviarte ofertas de cursos y actividades de L'Espiral - Elara Social, por correo o por WhatsApp. Lo hacemos porque consientes (artículo 6.1.a del RGPD y artículo 21 de la LSSI). Es voluntario e independiente del boletín: puedes marcar una casilla, las dos o ninguna. El teléfono solo lo usamos para publicidad si marcas esta casilla.",
+        "Puedes darte de baja cuando quieras respondiendo BAJA, diciéndonoslo por WhatsApp o escribiendo a lespiral@lespiral.cat. Guardamos estos datos para esta finalidad hasta que te des de baja."
       ]
     },
     {
       "type": "text",
       "title": "Enlaces a otras webs",
       "paragraphs": [
-        "Esta web enlaza con elarasocial.com (talleres, grupo regular y acompañamiento individual) y con L'Espiral (www.lespiral.cat), y puede enlazar con otras. Al hacer clic sales de esta web y se aplica la política de la web a la que vas. Si escribes o llamas a L'Espiral, se aplica la política de privacidad de L'Espiral."
+        "Esta web enlaza con elarasocial.com (talleres, grupo regular y acompañamiento individual) y con L'Espiral (www.lespiral.cat), y puede enlazar con otras. Al hacer clic sales de esta web y se aplica la política de la web a la que vas. Si escribes o llamas a L'Espiral, se aplica la política de privacidad de L'Espiral. El enlace de alta al boletín lleva a una página de Brevo: al hacer clic sales de esta web y se aplica la política de Brevo."
       ]
     },
     {
       "type": "text",
       "title": "Quién más tiene acceso",
       "paragraphs": [
-        "Solo los servicios que usamos, en nuestro nombre: Google (correo y formulario de contacto), WhatsApp (Meta), GitHub (alojamiento de la web) y SW Hosting (gestión del dominio). Brevo (Sendinblue SAS, Francia): envía el boletín y gestiona las altas y bajas. Guarda los datos en la Unión Europea. No vendemos tus datos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
+        "Solo los servicios que usamos, en nuestro nombre: Google (correo y formulario de contacto), WhatsApp (Meta), Brevo (Sendinblue SAS, Francia: envía el boletín, gestiona las altas y bajas y guarda los datos en la Unión Europea), GitHub (alojamiento de la web) y SW Hosting (gestión del dominio). No vendemos tus datos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
       ]
     },
     {
@@ -82,7 +91,7 @@
       "type": "text",
       "title": "Última actualización",
       "paragraphs": [
-        "22 de diciembre de 2026"
+        "28 de diciembre de 2026"
       ]
     }
   ]
