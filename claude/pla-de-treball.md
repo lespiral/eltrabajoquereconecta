@@ -334,3 +334,9 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - 28/12: Search Console: indexació demanada (acceptada) per a les 3 URL catalanes: introducció, Apunt 01 i pàgina de la sèrie. Revisar d'aquí a uns dies si consten indexades.
 - 28/12 (10:51): Apunt 01 ca, l'enllaç de Martín-Baró va a es.wikipedia (el de ca.wikipedia no existeix). Introducció i Apunt 01 afegits a la secció d'articles (Recursos i portada, ca i es).
 - REGLA (Aleix, 28/12): en publicar un article, actualitzar sempre la secció d'articles de la web (llista `resources.articles.items` de data/site.json i data/ca/site.json, més nou primer; foto 16:9 a src/img/fotos i data/images.json) i avisar l'Aleix en acabar perquè demani la fitxa a elarasocial.com.
+
+## 28/12 (doc 98) — fet a la branca `doc98`, SENSE publicar (pendent de l'OK de l'Aleix)
+- Infografia a /espiral/ i ca (substitueix la banda «La espiral no tiene prisa»); objectiu i infografia «Del dolor a la Esperanza Activa» a /esperanza-activa/ i ca; fora tots els «Próximamente»; a Recursos, «Artículos del Trabajo que Reconecta» i bloc propi d'Apunts (també a la portada); la pàgina ES de la sèrie passa a indexable i entra al sitemap. Cap URL canviada.
+- Codi: src/templates/_infografies.html; els traços els genera tools/genera-trena.py → _trena.html.
+- REGLA actualitzada (doc 98): els articles del TqR van a `resources.articles.items`; els apunts de psicologia NOMÉS a `series.notes` (data/site.json i ca). En publicar-ne un, avisar l'Aleix perquè demani la fitxa a elarasocial.com.
+- Truc: les captures de pàgina sencera no dibuixen l'animació de la trena; capturar l'element o fer servir reduced_motion.

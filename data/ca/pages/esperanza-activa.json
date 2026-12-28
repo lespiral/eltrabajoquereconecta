@@ -29,6 +29,52 @@
         "label": "Una manera d'actuar",
         "title": "L'Esperança Activa",
         "text": "És convertir-nos en participants actius del procés d'acostar-nos a allò que esperem."
+      },
+      "figure": {
+        "aria": "Del dolor i la incertesa a l'Esperança Activa: claredat, suport i acció",
+        "pain": "El dolor i la incertesa",
+        "into": "es transformen en… →",
+        "threads": [
+          "Claredat",
+          "Suport",
+          "Acció"
+        ],
+        "center": "Esperança Activa",
+        "held": "sostinguda per la comunitat",
+        "default": {
+          "k": "Del dolor a l'Esperança Activa",
+          "t": "Tres parts que es trenen",
+          "text": "Toca el dolor, la claredat, el suport, l'acció o el centre per veure la pregunta que els acompanya."
+        },
+        "panels": [
+          {
+            "k": "D'on parteixes",
+            "t": "El dolor i la incertesa",
+            "text": "Què em pesa? Què necessita ser escoltat?"
+          },
+          {
+            "k": "Primera part del camí",
+            "t": "Claredat",
+            "text": "Què em passa? Què necessito? Quina direcció vull prendre?"
+          },
+          {
+            "k": "Segona part del camí",
+            "t": "Suport",
+            "text": "Quines persones, llocs o recursos m'ajuden?"
+          },
+          {
+            "k": "Tercera part del camí",
+            "t": "Acció significativa",
+            "text": "Quina acció petita, concreta i realista puc fer ara?"
+          },
+          {
+            "k": "Què vol dir \"Esperança Activa\"?",
+            "t": "Esperança Activa",
+            "text": "És el que proposa aquest recorregut: transformar el dolor i la incertesa en claredat, suport i acció significativa, sostinguda per la comunitat."
+          }
+        ],
+        "hint": "Toca cada part per saber-ne més.",
+        "replay": "Torna-ho a veure"
       }
     },
     {
@@ -109,5 +155,6 @@
     "file": "women-walking",
     "pos": "center 40%",
     "alt": "Un grup de dones caminant juntes per una plaça"
-  }
+  },
+  "goal": "Aquesta web té un objectiu: cultivar l'Esperança Activa, amb pràctiques guiades, recursos i espais per fer passos reals amb altres persones."
 }

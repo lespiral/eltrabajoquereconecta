@@ -369,3 +369,54 @@
       .catch(function () { clearTimeout(timer); done(); say("other"); btn.focus(); });
   }
 })();
+
+/* Infografies (doc 98): prémer una part en mostra el text (ja és a l'HTML); tornar-hi el treu. */
+(function () {
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)");
+  [].forEach.call(document.querySelectorAll("[data-esp]"), function (f) {
+    var stage = f.querySelector(".esp__stage"), ball = f.querySelector(".esp__ball");
+    var btns = [].slice.call(f.querySelectorAll(".esp__b")), txts = f.querySelectorAll(".esp__txt");
+    var start = null, visible = false, raf = 0;
+    function show(n) { btns.forEach(function (b, i) { b.setAttribute("aria-pressed", i === n ? "true" : "false"); txts[i].classList.toggle("is-on", i === n); }); }
+    btns.forEach(function (b, i) { b.addEventListener("click", function () { show(b.getAttribute("aria-pressed") === "true" ? -1 : i); }); });
+    /* Recorregut de la boleta: el contorn de la pista (bucle) o, al mòbil, la columna i la corba de tornada */
+    var path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    function measure() {
+      var s = stage.getBoundingClientRect(), t = f.querySelector(".esp__track").getBoundingClientRect();
+      var x = t.left - s.left + 2, y = t.top - s.top + 2, w = t.width - 4, h = t.height - 4, d;
+      if (window.matchMedia("(min-width: 760px)").matches) {
+        var r = Math.min(128, h / 2, w / 2);
+        d = "M" + (x + r) + " " + y + "H" + (x + w - r) + "A" + r + " " + r + " 0 0 1 " + (x + w) + " " + (y + r) + "V" + (y + h - r) + "A" + r + " " + r + " 0 0 1 " + (x + w - r) + " " + (y + h) + "H" + (x + r) + "A" + r + " " + r + " 0 0 1 " + x + " " + (y + h - r) + "V" + (y + r) + "A" + r + " " + r + " 0 0 1 " + (x + r) + " " + y + "Z";
+      } else {
+        var dot = f.querySelector(".esp__dot").getBoundingClientRect(), cx = dot.left - s.left + dot.width / 2, q = 20;
+        d = "M" + cx + " " + y + "V" + (y + h) + "H" + (x + q) + "Q" + x + " " + (y + h) + " " + x + " " + (y + h - q) + "V" + (y + q) + "Q" + x + " " + y + " " + (x + q) + " " + y + "Z";
+      }
+      path.setAttribute("d", d);
+    }
+    function frame(now) {
+      if (start === null) start = now;
+      measure();
+      var p = path.getPointAtLength((((now - start) / 18000) % 1) * path.getTotalLength());
+      ball.style.transform = "translate(" + p.x + "px," + p.y + "px)";
+      raf = visible && !still.matches ? requestAnimationFrame(frame) : 0;
+    }
+    function run() { if (!raf && !still.matches) raf = requestAnimationFrame(frame); }
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; if (visible) run(); }).observe(f);
+    else { visible = true; run(); }
+    f.querySelector("[data-replay]").addEventListener("click", function () { show(-1); start = null; run(); });
+  });
+  [].forEach.call(document.querySelectorAll("[data-hope]"), function (f) {
+    var btns = f.querySelectorAll(".hope__b"), panels = f.querySelectorAll(".hope__p");
+    function show(k) {
+      [].forEach.call(btns, function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-p") === k ? "true" : "false"); });
+      [].forEach.call(panels, function (p) { p.classList.toggle("is-on", p.getAttribute("data-k") === k); });
+    }
+    [].forEach.call(btns, function (b) { b.addEventListener("click", function () { show(b.getAttribute("aria-pressed") === "true" ? "0" : b.getAttribute("data-p")); }); });
+    function play() { f.classList.remove("is-play"); void f.offsetWidth; f.classList.add("is-play"); }
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { play(); io.disconnect(); } }, { threshold: 0.3 });
+      io.observe(f.querySelector(".hope__stage"));
+    }
+    f.querySelector("[data-replay]").addEventListener("click", function () { show("0"); play(); });
+  });
+})();

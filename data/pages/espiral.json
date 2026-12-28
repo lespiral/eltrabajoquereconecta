@@ -33,12 +33,22 @@
           "quote": "¿Qué paso concreto puedo dar esta semana?"
         }
       ],
-      "lead": "Una forma de ==procesar tanto la belleza como el dolor del mundo== y encontrar maneras de responder con determinación."
-    },
-    {
-      "type": "loop",
-      "id": "bucle",
-      "text": "Se recorre en orden y se puede volver a cada etapa ==las veces que haga falta==. La espiral no tiene prisa."
+      "lead": "Una forma de ==procesar tanto la belleza como el dolor del mundo== y encontrar maneras de responder con determinación.",
+      "figure": {
+        "aria": "Las cuatro etapas de la Espiral, en círculo",
+        "short": [
+          "Lo que sostiene la vida",
+          "Dar espacio a lo que duele",
+          "Parte de una red de vida",
+          "Pasos concretos, con otras personas"
+        ],
+        "stage": "Etapa {n} de 4",
+        "again": "Y vuelve a empezar",
+        "calm": "La espiral no tiene prisa",
+        "text": "Se recorre en orden y se puede volver a cada etapa las veces que haga falta.",
+        "hint": "Toca un punto para saber más.",
+        "replay": "Volver a verlo"
+      }
     },
     {
       "type": "note",

@@ -1,4 +1,5 @@
 {% from "_title.html" import ttl %}
+{% from "_infografies.html" import espiral, esperanza %}
 {# Icones pròpies (traç net, 48×48). Decoratives: aria-hidden; el títol que les acompanya ja ho diu. #}
 {% macro icon(n) %}<svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
 {% if n == "sprout" %}<path d="M24 41V22"/><path d="M24 27C24 17 14 14 8 16c0 9 7 12 16 11z"/><path d="M24 22c0-9 8-13 16-12 0 9-7 13-16 12z"/><path d="M13 41h22"/>
@@ -41,15 +42,16 @@
 {# Carrusel (prácticas / artículos): pista desplaçable; amb JavaScript, fletxes que avancen una targeta #}
 {% macro carousel(g, aroot) %}
 {% set grp = site.resources[g] %}
-<div class="car" data-car>
+{% set few = grp["items"]|length <= 3 %}
+<div class="car{% if few %} car--grid{% endif %}"{% if not few %} data-car{% endif %}>
   <div class="car__bar">
     <h3>{{ grp.title }}</h3>
-    <div class="car__btns">
+    {% if not few %}<div class="car__btns">
       <button type="button" class="car__btn car__prev" aria-label="{{ site.resources.prev }}: {{ grp.title }}" disabled><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
       <button type="button" class="car__btn car__next" aria-label="{{ site.resources.next }}: {{ grp.title }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
-    </div>
+    </div>{% endif %}
   </div>
-  <div class="car__view" tabindex="0" role="region" aria-label="{{ grp.title }}">
+  <div class="car__view"{% if not few %} tabindex="0" role="region" aria-label="{{ grp.title }}"{% endif %}>
     <ul class="car__track">{% for c in grp["items"] %}<li class="rcard">{{ rcard(c, aroot, 'h4') }}</li>{% endfor %}</ul>
   </div>
   <p class="car__more"><a class="more" href="{{ aroot }}{{ pp.recursos }}#{{ grp.anchor }}">{{ grp.more }}</a></p>
@@ -113,6 +115,19 @@
   <p class="cform__status" aria-live="polite" tabindex="-1"></p>
 </div>
 {% endmacro %}
+{# Bloc blau dels apunts (portada i Recursos, doc 98) #}
+{% macro serieblock(aroot, hl) %}
+{% from "_serie.html" import slist %}
+<div class="serie serie--block">
+  <div>
+    <p class="serie__learn">{{ site.series.learn }}</p>
+    <{{ hl }} class="serie__h">{{ site.series.name }}</{{ hl }}>
+    <p>{{ site.series.intro }}</p>
+    <p><a class="btn btn--light" href="{{ aroot }}{{ pp['serie-apuntes'] }}">{{ site.series.all }} →</a></p>
+  </div>
+  {{ slist(aroot, 'h3' if hl == 'h2' else 'h4') }}
+</div>
+{% endmacro %}
 {# Seccions de les pàgines (build.py: SECTION_TYPES) #}
 {% macro section(s, aroot='', arts=[]) %}
 {% if s.type == "text" %}
@@ -162,6 +177,7 @@
 <section class="sec" id="{{ s.id }}"><div class="wrap">
   {% if s.title %}{{ ttl(s.title) }}{% endif %}
   {% if s.lead %}<p class="sec__lead">{{ s.lead }}</p>{% endif %}
+  {% if s.figure %}{{ espiral(s.figure, s["items"]) }}{% endif %}
   <ol class="scards">
     {% for c in s["items"] %}{{ scard(loop.index, c.title, [c.text], c.quote) }}{% endfor %}
   </ol>
@@ -183,6 +199,7 @@
 <section class="sec" id="{{ s.id }}"><div class="wrap">
   <div class="wrap--text">{{ ttl(s.title, s.label) }}
   {% for p in s.paragraphs or [] %}<p class="sec__lead">{{ p }}</p>{% endfor %}</div>
+  {% if s.figure %}{{ esperanza(s.figure) }}{% endif %}
   <div class="compare">
     {% for c in [s.left, s.right] %}<div class="compare__col{% if loop.last %} compare__col--on{% endif %}">
       <span class="compare__icon">{{ icon(c.icon) }}</span>
@@ -243,7 +260,10 @@
   </div>
   {{ carousel("practices", aroot) }}
   {{ carousel("articles", aroot) }}
+  {{ serieblock(aroot, 'h3') }}
 </div></section>
+{% elif s.type == "apunts" %}
+<section class="rsec" id="{{ s.id }}"><div class="res__in">{{ serieblock(aroot, 'h2') }}</div></section>
 {% elif s.type == "resgrid" %}
 <section class="rsec{% if s.plain %} rsec--white{% endif %}" id="{{ s.id }}"><div class="res__in">
   {{ ttl(s.title, s.label) }}
@@ -251,19 +271,7 @@
   {% set all = site.resources[s.group]["items"] %}
   {% set live = all|selectattr("page")|list if s.group == "practices" else all %}
   {% set later = all|rejectattr("page")|list if s.group == "practices" else [] %}
-  {% if s.series %}
-  {% from "_serie.html" import slist %}
-  <div class="serie serie--block" id="apunts">
-    <div>
-      <p class="serie__learn">{{ site.series.learn }}</p>
-      <h3 class="serie__h">{{ site.series.name }}</h3>
-      <p>{{ site.series.intro }}</p>
-      <p><a class="btn btn--light" href="{{ aroot }}{{ pp['serie-apuntes'] }}">{{ site.series.all }} →</a></p>
-    </div>
-    {{ slist(aroot, 'h4') }}
-  </div>
-  {% endif %}
-  <ul class="rgrid">{% for c in live %}<li>{{ rcard(c, aroot, 'h3', '(max-width: 700px) 100vw, 360px') }}</li>{% endfor %}</ul>
+  <ul class="rgrid{% if live|length <= 3 %} rgrid--few{% endif %}">{% for c in live %}<li>{{ rcard(c, aroot, 'h3', '(max-width: 700px) 100vw, 360px') }}</li>{% endfor %}</ul>
   {% if later %}{# doc 97: les pràctiques disponibles a dalt; les etapes «Properament» en un segon grup amb H3, mateixa graella #}
   <h3 class="rgroup">{{ site.resources.soon_group }}</h3>
   <ul class="rgrid rgrid--soon">{% for c in later %}<li>{{ rcard(c, aroot, 'h4', '(max-width: 700px) 100vw, 360px') }}</li>{% endfor %}</ul>

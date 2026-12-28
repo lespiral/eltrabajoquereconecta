@@ -190,44 +190,14 @@
             ],
             "alt": "Dona d'uns quaranta-cinc anys, dempeus en una cuina petita de nit, amb el mòbil a la mà i la mirada perduda cap a la finestra"
           }
-        },
-        {
-          "label": "Etapa 1 · L'Espiral",
-          "title": "Partir de l'agraïment",
-          "text": "Comencem per allò que estimem i agraïm. És el refugi des d'on es pot mirar allò difícil.",
-          "image": "farm-track"
-        },
-        {
-          "label": "Etapa 2 · L'Espiral",
-          "title": "Honorar el nostre dolor pel món",
-          "text": "Fem lloc a la tristesa, la ràbia i la por. Compartit i acompanyat, el dolor deixa d'aïllar-nos.",
-          "image": "river-bench"
-        },
-        {
-          "label": "Etapa 3 · L'Espiral",
-          "title": "Veure amb ulls nous",
-          "text": "Canviem la mirada: ens sabem part d'una xarxa de vida més àmplia.",
-          "image": "women-walking"
         }
       ]
     },
     "articles": {
-      "title": "Articles",
+      "title": "Articles del Treball que Reconnecta",
       "anchor": "articles",
       "more": "Veure tots els articles",
       "items": [
-        {
-          "article": "apuntes-01",
-          "label": "Article",
-          "text": "Ignacio Martín-Baró va ser un psicòleg i sacerdot jesuïta que va defensar que, per entendre el que li passa a una persona, cal mirar també el món en què viu.",
-          "image": "article-apunt01"
-        },
-        {
-          "article": "apuntes-introduccion",
-          "label": "Article",
-          "text": "Un recorregut personal d'Aleix Boronat, des d'El Salvador fins al descobriment d'Ignacio Martín-Baró i la psicologia de l'alliberament.",
-          "image": "article-apunts-intro"
-        },
         {
           "article": "el-arte-de-sostener-el-mundo",
           "label": "Article",
@@ -239,27 +209,6 @@
           "label": "Article",
           "text": "Els límits d'una psicologia que només adapta, i com el Treball que Reconnecta em va portar a unir el personal, el social i l'ecològic.",
           "image": "article-facilito"
-        },
-        {
-          "soon": true,
-          "label": "Article",
-          "title": "Article en preparació",
-          "text": "Aviat trobaràs aquí un text nou.",
-          "image": "cafe-terrace"
-        },
-        {
-          "soon": true,
-          "label": "Article",
-          "title": "Article en preparació",
-          "text": "Aviat trobaràs aquí un text nou.",
-          "image": "bus-stop"
-        },
-        {
-          "soon": true,
-          "label": "Article",
-          "title": "Article en preparació",
-          "text": "Aviat trobaràs aquí un text nou.",
-          "image": "park-path"
         }
       ]
     }

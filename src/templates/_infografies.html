@@ -1,0 +1,55 @@
+{# Infografies (doc 98). Tot el text és HTML; els dibuixos són decoratius (aria-hidden). Sense JavaScript es veu l'estat per defecte. #}
+{% macro espicon(k) %}<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+{% if k == 1 %}<circle cx="24" cy="24" r="24" fill="#fbf1d0"/><g stroke="#e2c668" stroke-width="2.4" stroke-linecap="round"><path d="M24 8v5M13 13l3.5 3.5M35 13l-3.5 3.5M8 23h5M35 23h5"/></g><circle cx="24" cy="25" r="7.5" fill="#e2c668"/><path d="M2 34c9-9 18-8 26-2 6-5 12-5 18-1-4 10-12 17-22 17S6 43 2 34z" fill="#557e4c"/><path d="M6 40c11-5 24-4 36 1-5 4-11 7-18 7S11 45 6 40z" fill="#01315b"/>
+{% elif k == 2 %}<circle cx="24" cy="24" r="24" fill="#e3f0f1"/><path d="M24 7s-10 12-10 19a10 10 0 0 0 20 0C34 19 24 7 24 7z" fill="#1d6f7a"/><path d="M19 27a5 5 0 0 0 4 5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/><g fill="none" stroke="#1d6f7a" stroke-width="1.8"><ellipse cx="24" cy="40" rx="6" ry="1.8"/><ellipse cx="24" cy="40" rx="12" ry="3.6"/></g>
+{% elif k == 3 %}<circle cx="24" cy="24" r="24" fill="#e1e9f1"/><path d="M6 27c5-8 11-12 18-12s13 4 18 12c-5 8-11 12-18 12S11 35 6 27z" fill="#fff" stroke="#002445" stroke-width="2.2"/><circle cx="24" cy="27" r="8" fill="#1d6f7a"/><circle cx="24" cy="27" r="3.6" fill="#002445"/><g stroke="#557e4c" stroke-width="2.4" stroke-linecap="round"><path d="M24 5v5M13 8l2.5 4M35 8l-2.5 4"/></g>
+{% else %}<circle cx="24" cy="24" r="24" fill="#e4ece0"/><circle cx="12" cy="35" r="4.5" fill="#e2c668"/><circle cx="20" cy="27" r="4.5" fill="#557e4c"/><circle cx="28" cy="20" r="4.5" fill="#1d6f7a"/><path d="M31 17l8-8M31 9h8v8" fill="none" stroke="#002445" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+{% endif %}</svg>{% endmacro %}
+{% macro replay(label) %}<button type="button" class="fig__replay" data-replay><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M5 3v4h4"/></svg>{{ label }}</button>{% endmacro %}
+
+{% macro espiral(f, items) %}
+<figure class="fig esp" aria-label="{{ f.aria }}" data-esp>
+  <div class="esp__stage">
+    <div class="esp__track" aria-hidden="true"><span class="esp__arrow"></span></div>
+    <span class="esp__ball" aria-hidden="true"></span>
+    <ol class="esp__nodes" aria-live="polite">
+      {% for c in items %}<li>
+        <button type="button" class="esp__b" aria-pressed="false" aria-controls="esp-t{{ loop.index }}">
+          <span class="esp__dot">{{ espicon(loop.index) }}<span class="esp__n">{{ loop.index }}</span></span>
+          <span class="esp__lab"><strong>{{ c.title }}</strong> <span>{{ f.short[loop.index0] }}</span></span>
+        </button>
+        <div class="esp__txt" id="esp-t{{ loop.index }}">
+          <p class="esp__k">{{ f.stage.replace('{n}', loop.index|string) }}</p>
+          <p class="esp__t">{{ c.title }}</p>
+          <p>{{ c.text.replace('==', '') }}</p>
+        </div>
+      </li>{% endfor %}
+    </ol>
+    <div class="esp__center">
+      <span class="esp__loopi" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M19 3v4h-4"/></svg></span>
+      <div><p class="esp__k">{{ f.again }}</p>
+      <p class="esp__t">{{ f.calm }}</p>
+      <p class="esp__d">{{ f.text }}</p></div>
+    </div>
+  </div>
+  <figcaption class="fig__foot"><span>{{ f.hint }}</span>{{ replay(f.replay) }}</figcaption>
+</figure>
+{% endmacro %}
+
+{% macro esperanza(f) %}
+<figure class="fig hope" aria-label="{{ f.aria }}" data-hope>
+  <div class="hope__stage">
+    {% include "_trena.html" %}
+    <button type="button" class="hope__b hope__pain" aria-pressed="false" data-p="1"><strong>{{ f.pain }}</strong> <em>{{ f.into }}</em></button>
+    {% for t in f.threads %}<button type="button" class="hope__b hope__pill hope__pill--{{ loop.index }}" aria-pressed="false" data-p="{{ loop.index + 1 }}">{{ t }}</button>
+    {% endfor %}
+    <button type="button" class="hope__b hope__core" aria-pressed="false" data-p="5"><strong>{{ f.center }}</strong> <span>{{ f.held }}</span></button>
+  </div>
+  <div class="hope__panel" aria-live="polite">
+    <div class="hope__p is-on" data-k="0"><p class="hope__k">{{ f.default.k }}</p><p class="hope__t">{{ f.default.t }}</p><p>{{ f.default.text }}</p></div>
+    {% for p in f.panels %}<div class="hope__p" data-k="{{ loop.index }}"><p class="hope__k">{{ p.k }}</p><p class="hope__t">{{ p.t }}</p><p>{{ p.text }}</p></div>
+    {% endfor %}
+  </div>
+  <figcaption class="fig__foot"><span>{{ f.hint }}</span>{{ replay(f.replay) }}</figcaption>
+</figure>
+{% endmacro %}
