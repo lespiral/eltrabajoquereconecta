@@ -323,3 +323,8 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 ## Política: correu lespiral@lespiral.cat a «Quan ens escrius» (decisió de l'Aleix, 22/12 16:00) — PUBLICAT 22/12/2026 (main 81d5e1a)
 - Canviat a la política es i ca; la política (text) ja no cita esperanza.activa@. Al peu de totes les pàgines (incloent-hi la política) continua el correu de contacte esperanza.activa@elarasocial.com, i a /contacto/ i /ca/contacte/ no s'ha tocat.
 - Publicat amb l'OK de l'Aleix (22/12 16:05). La data de la política ja era 22/12/2026. Comprovat en directe: lespiral@ 5 cops a cada llengua, cap esperanza.activa@ al text de la política (només al peu), 1 H1, canonical, hreflang, 2 anys, formulari amb telèfon obligatori a /contacto/ i /ca/contacte/, sitemap 26 URL. Sense enviar cap formulari. Pendent: avisar «Protecció de dades»; correu d'aviso legal i cookies (esperanza.activa@) sense tocar.
+
+## Sèrie «Apunts de psicologia de l'alliberament» (28/12/2026) — branca local `apunts-psicologia`, NO publicada
+- Pla: Drive › Gestor de Disseny › Publicació introducció › «Pla publicació introducció v4». Article (ca indexable, es noindex), pàgina de la sèrie (/recursos/psicologia-liberacion/, /ca/recursos/psicologia-alliberament/) i bloc a Recursos > Articles. Sense el dibuix de Martín-Baró (sense permís confirmat).
+- Codi: `site.series` a site.json (es, ca); `_serie.html`, `serie.html`; cos d'article amb enllaços [text](url), `figure` i `sign`; les pàgines noindex no surten a hreflang, sitemap, feed ni llms.
+- En publicar: posar la data real a `date`, build, passar a main; sol·licitar indexació a Search Console de les 2 URL catalanes; targeta per a Elara.
