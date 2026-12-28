@@ -40,7 +40,8 @@
       "type": "text",
       "title": "Informació per correu",
       "paragraphs": [
-        "Si marques la casella, fem servir el teu nom i el teu correu per enviar-te informació de cursos i activitats de L'Espiral - Elara Social. Ho fem perquè hi consents (article 6.1.a del RGPD i article 21 de la LSSI). És voluntari. Et pots donar de baixa quan vulguis responent BAIXA o escrivint a lespiral@lespiral.cat. Guardem el teu correu a la llista fins que et donis de baixa."
+        "Si marques la casella, fem servir el teu nom i el teu correu per enviar-te informació de cursos i activitats de L'Espiral - Elara Social. Ho fem perquè hi consents (article 6.1.a del RGPD i article 21 de la LSSI). És voluntari. Et pots donar de baixa quan vulguis responent BAIXA o escrivint a lespiral@lespiral.cat. Guardem el teu correu a la llista fins que et donis de baixa.",
+        "**Butlletí.** Si t'apuntes al butlletí, l'enviem amb Brevo (Sendinblue SAS, França), que guarda les dades a la Unió Europea. És voluntari i et pots donar de baixa a cada correu. Tota la informació: https://lespiral.cat/ca/politica-de-privacitat/"
       ]
     },
     {
@@ -54,7 +55,7 @@
       "type": "text",
       "title": "Qui més hi té accés",
       "paragraphs": [
-        "Només els serveis que fem servir, en nom nostre: Google (correu i formulari de contacte), WhatsApp (Meta), GitHub (allotjament de la web) i SW Hosting (gestió del domini). No venem les teves dades ni les cedim a ningú. Alguns d'aquests serveis poden tractar dades fora de la Unió Europea, amb les garanties que demana el RGPD."
+        "Només els serveis que fem servir, en nom nostre: Google (correu i formulari de contacte), WhatsApp (Meta), GitHub (allotjament de la web) i SW Hosting (gestió del domini). Brevo (Sendinblue SAS, França): envia el butlletí i gestiona les altes i baixes. Guarda les dades a la Unió Europea. No venem les teves dades ni les cedim a ningú. Alguns d'aquests serveis poden tractar dades fora de la Unió Europea, amb les garanties que demana el RGPD."
       ]
     },
     {

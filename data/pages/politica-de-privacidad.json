@@ -39,7 +39,8 @@
       "type": "text",
       "title": "Información por correo",
       "paragraphs": [
-        "Si marcas la casilla, usamos tu nombre y tu correo para enviarte información de cursos y actividades de L'Espiral - Elara Social. Lo hacemos porque consientes (artículo 6.1.a del RGPD y artículo 21 de la LSSI). Es voluntario. Puedes darte de baja cuando quieras respondiendo BAJA o escribiendo a lespiral@lespiral.cat. Guardamos tu correo en la lista hasta que te des de baja."
+        "Si marcas la casilla, usamos tu nombre y tu correo para enviarte información de cursos y actividades de L'Espiral - Elara Social. Lo hacemos porque consientes (artículo 6.1.a del RGPD y artículo 21 de la LSSI). Es voluntario. Puedes darte de baja cuando quieras respondiendo BAJA o escribiendo a lespiral@lespiral.cat. Guardamos tu correo en la lista hasta que te des de baja.",
+        "**Boletín.** Si te apuntas al boletín, lo enviamos con Brevo (Sendinblue SAS, Francia), que guarda los datos en la Unión Europea. Es voluntario y puedes darte de baja en cada correo. Toda la información: https://lespiral.cat/politica-de-privacidad/"
       ]
     },
     {
@@ -53,7 +54,7 @@
       "type": "text",
       "title": "Quién más tiene acceso",
       "paragraphs": [
-        "Solo los servicios que usamos, en nuestro nombre: Google (correo y formulario de contacto), WhatsApp (Meta), GitHub (alojamiento de la web) y SW Hosting (gestión del dominio). No vendemos tus datos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
+        "Solo los servicios que usamos, en nuestro nombre: Google (correo y formulario de contacto), WhatsApp (Meta), GitHub (alojamiento de la web) y SW Hosting (gestión del dominio). Brevo (Sendinblue SAS, Francia): envía el boletín y gestiona las altas y bajas. Guarda los datos en la Unión Europea. No vendemos tus datos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
       ]
     },
     {

@@ -334,3 +334,9 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - 28/12: Search Console: indexació demanada (acceptada) per a les 3 URL catalanes: introducció, Apunt 01 i pàgina de la sèrie. Revisar d'aquí a uns dies si consten indexades.
 - 28/12 (10:51): Apunt 01 ca, l'enllaç de Martín-Baró va a es.wikipedia (el de ca.wikipedia no existeix). Introducció i Apunt 01 afegits a la secció d'articles (Recursos i portada, ca i es).
 - REGLA (Aleix, 28/12): en publicar un article, actualitzar sempre la secció d'articles de la web (llista `resources.articles.items` de data/site.json i data/ca/site.json, més nou primer; foto 16:9 a src/img/fotos i data/images.json) i avisar l'Aleix en acabar perquè demani la fitxa a elarasocial.com.
+
+## Butlletí amb Brevo: text de privacitat (28/12/2026) — branca `butlleti-brevo`, NO publicat
+- Encàrrec de «Protecció de dades»: paràgraf «Boletín / Butlletí» afegit a «Información por correo / Informació per correu» i Brevo a «Quién más tiene acceso / Qui més hi té accés» (es i ca). `docs/` no s'ha tocat.
+- Esborrany: l'Aleix l'ha de comentar amb l'advocada. Publicar només amb el seu OK: actualitzar la data de la política, build, passar a main i avisar «Protecció de dades».
+- Abans de publicar aquí: la política de lespiral.cat (es i ca) ha de tenir el text del butlletí; el 28/12 encara no parlava de Brevo.
+- Més endavant: només un enllaç al formulari de Brevo (no incrustat), quan estigui publicat i hi hagi l'adreça.
