@@ -330,3 +330,4 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - En publicar: posar la data real a `date`, build, passar a main; sol·licitar indexació a Search Console de les 2 URL catalanes; targeta per a Elara.
 - 28/12 (08:49, publicat): títol sense cometes a «inconscient/inconsciente» (també miniatures og, retocades); dedicatòria: Mario Gutiérrez (abans, per error, Salvador), peu de foto enllaçat a essex.ac.uk. Els textos v4 de Drive encara tenen el nom i les cometes antigues.
 - 28/12 (10:02, publicat): peu de foto «Mario Gutiérrez-Roig» i, al paràgraf dels sistemes, enllaç a elarasocial.com i frase nova sobre Elara Social (es, ca).
+- 28/12 (10:43, publicat): Apunt 01 «Qui va ser Ignacio Martín-Baró» (ca indexable, text v2 «Treball catala v2»; es noindex). Infografies a src/templates/_info.html (blocs «info» del JSON); apunts nous a site.series.notes. Pendent: comprovar l'enllaç de la Cátedra Libre i Search Console.
