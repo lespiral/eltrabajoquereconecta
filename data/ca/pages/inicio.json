@@ -59,7 +59,7 @@
       "id": "recursos",
       "label": "Recursos",
       "title": "Per practicar i per ==llegir==",
-      "lead": "Pràctiques guiades per fer sol o en grup, i articles per conèixer i experimentar El Treball que Reconnecta.",
+      "lead": "Pràctiques guiades per fer a soles o en grup, articles sobre El Treball que Reconnecta i apunts per aprendre psicologia de l'alliberament.",
       "button": "Anar a Recursos"
     },
     {
@@ -73,7 +73,7 @@
           "id": "persones",
           "chip": "Per a persones",
           "tone": "teal",
-          "title": "Si ho vols viure per tu",
+          "title": "Si ho vols viure tu",
           "text": "Espais individuals i de grup, de mentoria i acompanyament, per tornar a trobar-te i fer el pas següent.",
           "items": [
             {

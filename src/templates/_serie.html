@@ -6,7 +6,6 @@
 {% for n in s.notes %}
   <li><a class="serie__item" href="{{ aroot }}{{ art_links[n.article].path }}"><img src="{{ aroot }}assets/img/{{ n.thumb }}" alt="" width="92" height="100" loading="lazy"><span><span class="serie__k">{{ n.k }}</span><{{ hl }} class="serie__t">{{ art_links[n.article].title }}</{{ hl }}></span></a></li>
 {% endfor %}
-  <li><div class="serie__item serie__item--soon"><span class="serie__n">{{ s.soon_n }}</span><span><span class="serie__k">{{ s.soon }}</span><{{ hl }} class="serie__t">{{ s.next }}</{{ hl }}></span></div></li>
 </ol>
 {% endmacro %}
 {% macro dedication(aroot) %}

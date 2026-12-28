@@ -1,0 +1,379 @@
+{
+  "title": "Las tres historias que habitamos",
+  "h1": "Las tres historias que habitamos",
+  "slug": "recursos/las-tres-historias-que-habitamos",
+  "tab_title": "Las tres historias que habitamos: práctica guiada de Joanna Macy | El Trabajo que Reconecta",
+  "template": "practica.html",
+  "section": "recursos",
+  "jsonld": "practice",
+  "og_type": "article",
+  "description": "Práctica guiada para reconocer desde qué historia miras el mundo y cómo se nota en el cuerpo. Con una pausa de 1 minuto. Guía de Aleix Boronat.",
+  "published": "2026-12-28",
+  "modified": "2026-12-28",
+  "og": {
+    "file": "practicas/las-tres-historias-og.jpg",
+    "alt": "Tres círculos que se cruzan: las tres historias"
+  },
+  "practice": {
+    "order": [
+      "start",
+      "ways",
+      "lab",
+      "daily",
+      "practice",
+      "faq",
+      "close"
+    ],
+    "bg": {
+      "start": "cream",
+      "ways": "white",
+      "daily": "cream",
+      "practice": "white",
+      "faq": "cream",
+      "close": "white"
+    },
+    "kicker": "Práctica guiada · Sesión 3",
+    "lead": "Hay días en que el mundo parece hablar con tres voces a la vez. Una dice que todo puede seguir igual, otra muestra lo que se está deshaciendo, y una tercera señala gestos concretos de reparación y vida compartida.",
+    "by": {
+      "pre": "Por ",
+      "post": ", terapeuta gestalt, facilitador de El Trabajo que Reconecta · Actualizado el "
+    },
+    "buttons": {
+      "start": "Empezar el recorrido",
+      "start_href": "#contexto",
+      "timer": "Ir a la pausa de 1 minuto",
+      "timer_href": "#pausa"
+    },
+    "map": {
+      "kind": "stories",
+      "label": "Orientación interior",
+      "switch_label": "Orientación interior",
+      "what": "Qué pasa aquí:",
+      "labels": [
+        "TÚ"
+      ],
+      "legend": [
+        "Lo de siempre",
+        "Desmoronamiento",
+        "Gran Giro"
+      ],
+      "states": [
+        {
+          "button": "Dentro del relato",
+          "title": "Atrapados dentro de un relato",
+          "text": "Cuando una historia pasa desapercibida, parece la única realidad posible. Reaccionamos en piloto automático, con tensión en la mandíbula o peso en el pecho, sin darnos cuenta de desde dónde estamos mirando."
+        },
+        {
+          "button": "Con espacio",
+          "title": "Espacio para reconocerlas",
+          "text": "Cuando identificamos la historia que nos habita, puede perder parte de su fuerza. Puede aparecer un pequeño espacio en el cuerpo desde el que escuchar las tres voces y decidir cómo responder."
+        }
+      ]
+    },
+    "start": {
+      "id": "contexto",
+      "kicker": "El contexto",
+      "title": "Tres marcos de realidad que respiramos a la vez",
+      "lead": "Cuando hablamos de \"historias\" nos referimos a los marcos desde los que ordenamos la experiencia: lo que nos dice qué es normal, qué parece inevitable y dónde ponemos la energía. A menudo nos atraviesan las tres a la vez. Una parte sigue el ritmo habitual, otra percibe las fracturas del mundo con una lucidez punzante, y una tercera mantiene viva la disponibilidad para cuidar y participar.",
+      "scene": {
+        "label": "Escena cotidiana · Un martes por la tarde",
+        "title": "Tres voces en el camino a casa",
+        "paras": [
+          "Vuelves a casa en la línea verde del metro después de una jornada larga. En el móvil repasas los pendientes de mañana y compruebas que llegarás a tiempo al mercado del barrio antes de que cierren. El cuerpo va deprisa, la mandíbula está ligeramente apretada y una especie de piloto automático te sostiene para que todo funcione. Aquí respira lo de siempre.",
+          "De pronto, entre mensajes, aparece un titular sobre la sequía persistente y los precios imposibles del alquiler en tu calle. En dos segundos notas un hundimiento en el pecho y un pensamiento seco: \"esto ha ido demasiado lejos, no hay nada que hacer\". Es el paso del Gran Desmoronamiento, que quita el maquillaje y deja ver la fragilidad.",
+          "Al salir a la plaza ves a dos vecinas recogiendo cajas de una cooperativa de consumo y saludándose con calma. Te paras un instante, la exhalación se alarga un poco y notas que los hombros bajan. Nada de lo que te preocupaba ha desaparecido, y a la vez algo dentro de ti vuelve a orientarse. Ese gesto discreto pertenece al Gran Giro."
+        ]
+      },
+      "body_label": "En el cuerpo:",
+      "signs": [
+        {
+          "title": "Las cosas como siempre",
+          "text": "Ofrece una apariencia de estabilidad: agendas llenas, rutinas y la confianza en que alguna innovación futura lo resolverá. A menudo nace del cansancio o del miedo a sentir demasiado de golpe.",
+          "body": "prisa mecánica, mandíbula tensa, niebla útil."
+        },
+        {
+          "title": "El Gran Desmoronamiento",
+          "text": "Mira de frente las fracturas ecológicas y sociales. Nos despierta de la inercia colectiva, y cuando ocupa toda la mirada puede derivar en fatalismo y dejarnos inmóviles.",
+          "body": "opresión en el pecho, alarma difusa, agitación o peso."
+        },
+        {
+          "title": "El Gran Giro",
+          "text": "Más discreto y sin garantías. Reconoce el daño y señala comunidades, cuidados y formas de cooperación que participan en una cultura que sostenga la vida.",
+          "body": "un poco más de aire, verticalidad, orientación."
+        }
+      ],
+      "note": {
+        "label": "Sin juicio.",
+        "text": "Ninguna de estas reacciones te descalifica. La parte que corre a menudo te protege del cansancio; la que ve el desmoronamiento intenta mantenerte despierto; la que se abre a la relación recuerda que aún puedes responder."
+      }
+    },
+    "ways": {
+      "id": "cuatro-senales",
+      "prefix": "senal",
+      "kicker": "Cuatro señales",
+      "title": "Cómo se hace notar cada historia",
+      "lead": "Cada pestaña recoge una pregunta, una pequeña orientación corporal y una situación reconocible.",
+      "q_label": "Pregunta brújula para hacerte hoy",
+      "s_label": "Situación cotidiana",
+      "g_label": "Una orientación realista",
+      "items": [
+        {
+          "tab": "Señal 01",
+          "name": "Prisa y niebla",
+          "label": "Historia de lo de siempre",
+          "heading": "Cuando el cuerpo acelera para no sentir demasiado",
+          "text": "A menudo nos agarramos a la normalidad por cansancio o para protegernos de una inmensidad que nos desborda. Puede aparecer como una mandíbula apretada, hombros altos o una niebla práctica que permite terminar el día sin hacerse preguntas incómodas.",
+          "question": "¿Qué historia manda en mí cuando estoy cansado y solo quiero llegar al final del día?",
+          "street": "En el trabajo encadenas reuniones y correos sin levantar la cabeza. Cuando un compañero comenta la ola de calor en abril, sonríes rápido, cambias de tema y vuelves enseguida a la pantalla.",
+          "gesture": "Agradece en silencio a la parte que te ha ayudado a salir adelante hasta aquí. Después suelta un poco la mandíbula y nota el peso de los pies en el suelo durante tres respiraciones."
+        },
+        {
+          "tab": "Señal 02",
+          "name": "Peso y alarma",
+          "label": "Historia del Gran Desmoronamiento",
+          "heading": "Cuando la lucidez se vuelve peso y bloqueo",
+          "text": "Ver las fracturas del mundo nos despierta. Cuando ese relato ocupa todo el campo de visión, el pecho se hunde, se enciende una alarma difusa y aparece la sensación de que es demasiado tarde para cualquier gesto.",
+          "question": "¿Qué historia me cierra el cuerpo o me deja con la sensación de que no puedo con esto?",
+          "street": "En una sobremesa de domingo, la conversación deriva hacia la crisis de la vivienda y la sequía. Notas un nudo en el estómago y te quedas callado, convencido de que cualquier iniciativa del barrio sirve de poco.",
+          "gesture": "Si la presión en el pecho o la garganta sube demasiado, vuelve a lo más concreto: el apoyo de la silla, un color de la habitación y el ritmo sencillo del aire que entra y sale."
+        },
+        {
+          "tab": "Señal 03",
+          "name": "Disponibilidad y vértigo",
+          "label": "Historia del Gran Giro",
+          "heading": "Cuando aparece aire y también un poco de respeto",
+          "text": "Esta tercera voz suena más discreta y sin promesas fáciles. A menudo trae un poco más de espacio interior o de verticalidad, junto a cierto miedo comprensible, porque participar en la vida pide más que observarla de lejos.",
+          "question": "¿Qué historia, sin prometerme nada, me devuelve un poco más presente?",
+          "street": "En el mercado municipal te paras dos minutos a hablar con una tendera de proximidad a la que conoces de vista. Escuchas cómo le ha ido la semana y te vas con la sensación sencilla de formar parte de un tejido vivo.",
+          "gesture": "Deja que una cualidad pequeña (verdad, presencia, cuidado o un coraje modesto) encuentre un lugar en el cuerpo. Acompáñalo alargando un poco la espalda o poniendo una mano en el pecho."
+        },
+        {
+          "tab": "Señal 04",
+          "name": "Elegir una sola",
+          "label": "Convivencia interna",
+          "heading": "La confusión de querer elegir una sola historia",
+          "text": "Pensar que tenemos que elegir la historia correcta y expulsar las otras dos suele generar culpa o exigencia. Dentro conviven partes que buscan seguridad, partes que custodian la lucidez y partes con ganas de vincularse.",
+          "question": "¿Puedo escuchar estas tres voces dentro de mí sin forzar una conclusión inmediata?",
+          "street": "En un mismo trayecto en metro te sorprendes pensando en las vacaciones, angustiándote por el futuro de tus hijos e ilusionándote con un proyecto comunitario. En lugar de juzgarlo, lo reconoces como algo humano.",
+          "gesture": "Imagina las tres atmósferas delante de ti como tres relatos reales de nuestro tiempo. Nota cuál te resulta más familiar hoy y recuerda que eres más amplio que cualquiera de ellas."
+        }
+      ]
+    },
+    "lab": {
+      "kicker": "Un laboratorio para jugar",
+      "title": "Hacer espacio alrededor de lo que sentimos",
+      "lead": "El mundo interior es más amplio que cualquier relato único. Dos juegos para observar qué le pasa al cuerpo. Aquí no hay respuestas correctas.",
+      "m1": {
+        "kind": "space",
+        "kicker": "Modelo 1 · Amplitud de observación",
+        "title": "Dar aire a las tres voces",
+        "text": "Mueve el control y observa qué cambia cuando las tres historias tienen más espacio alrededor. La respiración puede hacer de puente.",
+        "label": "Estado de la observación",
+        "value": 35,
+        "cuts": [
+          30,
+          68
+        ],
+        "fmt": "{n}% de espacio",
+        "min": "0% muy cerca",
+        "max": "100% presencia abierta",
+        "states": [
+          {
+            "name": "Muy cerca",
+            "text": "Cuando las tres voces se amontonan, cuesta distinguir qué pertenece al momento presente y qué viene de una alarma antigua. El cuerpo tiende a cerrarse o a acelerar."
+          },
+          {
+            "name": "Primer margen",
+            "text": "La respiración empieza a abrir una rendija. Ya puedes notar que lo de siempre o el desánimo son relatos que te están visitando, sin que ocupen todo el horizonte."
+          },
+          {
+            "name": "Presencia amplia",
+            "text": "Las tres historias siguen presentes y a la vez hay aire alrededor. Desde este espacio más habitable puedes escuchar tus partes y elegir un pequeño paso realista."
+          }
+        ]
+      },
+      "m2": {
+        "kind": "tags",
+        "kicker": "Modelo 2 · Cualidad corporal",
+        "title": "Dos maneras de estar",
+        "buttons": [
+          "Cierre protector",
+          "Disponibilidad viva"
+        ],
+        "auto": {
+          "label": "Alternancia suave",
+          "stop": "Detener la alternancia"
+        },
+        "poles": [
+          "CIERRE PROTECTOR",
+          "DISPONIBILIDAD VIVA"
+        ],
+        "steps": [
+          {
+            "title": "Cierre protector",
+            "text": "Cuando la presión aumenta, el pecho se encoge o la respiración se queda arriba. Este cierre tiene sentido como defensa, aunque reduce el margen para orientarnos.",
+            "tags": [
+              "Respiración corta",
+              "La mirada fija en la prisa"
+            ]
+          },
+          {
+            "title": "Disponibilidad viva",
+            "text": "La espalda se alarga un poco y la exhalación baja. La tristeza o la inquietud siguen teniendo sitio, junto a la capacidad de mirar, relacionarse y responder.",
+            "tags": [
+              "Más verticalidad",
+              "Aire para orientarse"
+            ]
+          }
+        ]
+      }
+    },
+    "daily": {
+      "kicker": "En el día a día",
+      "title": "Una pregunta sencilla para la semana",
+      "lead": "Una vez al día, pregúntate: \"¿Desde qué historia estoy mirando esto ahora mismo?\" Si te apetece, anota tres momentos breves de la semana.",
+      "gesture_label": "Gesto posible:",
+      "items": [
+        {
+          "kicker": "Por la mañana",
+          "title": "Antes de arrancar",
+          "text": "Mientras preparas el café o miras el móvil antes de salir de casa, observa qué relato se activa primero. ¿Notas la prisa de la lista de tareas o el peso de un titular que te encoge el pecho?",
+          "gesture": "apoyar los dos pies planos en el suelo antes de pasar a la siguiente pantalla."
+        },
+        {
+          "kicker": "En movimiento",
+          "title": "Calle, metro o mercado",
+          "text": "Caminando por el barrio o haciendo cola en el mercado, date cuenta del ritmo del cuerpo. Cuando manda lo de siempre, caminamos como una cinta transportadora; cuando abrimos un poco la atención, volvemos a notar la luz, las caras y el aire.",
+          "gesture": "soltar los hombros en un semáforo en rojo y alargar una exhalación."
+        },
+        {
+          "kicker": "En las relaciones",
+          "title": "Cuando la conversación deriva al desánimo",
+          "text": "En una sobremesa con amigos o familia es fácil oscilar entre bromear para pasar página y caer en la sensación de que todo está perdido. Puedes escuchar sin discutir y dejar sitio a una cualidad modesta de presencia o cuidado.",
+          "gesture": "anotar un instante de la semana en el que hayas sentido cooperación, verdad o ternura."
+        }
+      ]
+    },
+    "practice": {
+      "id": "practica",
+      "kind": "stories",
+      "kicker": "Práctica breve",
+      "title": "Reconocer la atmósfera y hacer sitio a una cualidad",
+      "lead": "Recorre los tres pasos a tu ritmo y, cuando quieras, termina con una pausa de un minuto.",
+      "steps": [
+        {
+          "tab": "Paso 1 · Apoyo",
+          "title": "1. Reconocer el apoyo y la postura",
+          "text": "Siéntate de una manera lo bastante amable para que el cuerpo no tenga que luchar contra la forma. Nota el contacto de los pies con el suelo, el peso en la silla y la respiración tal como llega hoy, sin necesidad de cambiarla."
+        },
+        {
+          "tab": "Paso 2 · Atmósfera",
+          "title": "2. Observar qué atmósfera se acerca",
+          "text": "Deja que aparezcan las tres historias delante de ti: lo de siempre, el peso del desmoronamiento y el hilo discreto del Gran Giro. Nota sin juzgar cuál habla más alto ahora mismo y dónde la sientes: mandíbula, pecho, vientre u hombros."
+        },
+        {
+          "tab": "Paso 3 · Cualidad",
+          "title": "3. Hacer sitio a una cualidad pequeña",
+          "text": "Pregúntate qué cualidad del Gran Giro podría tener hoy un poco más de espacio en ti: presencia, verdad, ternura o un compromiso modesto. Acompáñalo con un gesto mínimo: una exhalación más larga o soltar la mandíbula."
+        }
+      ],
+      "prev": "Anterior",
+      "next": "Siguiente paso",
+      "to_timer": "Ir a la pausa de 1 minuto",
+      "to_timer_start": true,
+      "note": "Si notar el cuerpo te incomoda, abre los ojos, mira a tu alrededor o apoya los pies con más fuerza. Puedes parar cuando quieras y volver otro día."
+    },
+    "timer": {
+      "id": "pausa",
+      "bands": [
+        46,
+        31,
+        16
+      ],
+      "label": "Pausa de 1 minuto",
+      "title": "Un minuto de escucha corporal",
+      "unit": "segundos",
+      "msgs": [
+        "Pulsa iniciar para hacer una pausa. Cada quince segundos aparece una indicación breve.",
+        "Nota el peso del cuerpo en la silla y el contacto de los pies con el suelo. Deja que la respiración vaya a su ritmo.",
+        "Observa qué historia te acompaña más ahora: la prisa de lo de siempre, el peso del desmoronamiento o una chispa de disponibilidad.",
+        "Acoge la parte que habla más alto. Tu mundo interior es más amplio que cualquier relato único.",
+        "Elige una cualidad pequeña para hoy (presencia, verdad o cuidado) y acompáñala con una exhalación un poco más larga.",
+        "Abre suavemente la mirada al espacio que te rodea. No hace falta entenderlo todo ahora; basta con haberte detenido un minuto."
+      ],
+      "start": "Iniciar pausa de 1 minuto",
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "again": "Volver a hacer la pausa",
+      "reset": "Reiniciar",
+      "nojs": "Esta pausa necesita JavaScript. Sin él, puedes hacer un minuto de calma a tu ritmo con los mismos pasos."
+    },
+    "faq": {
+      "kicker": "Preguntas frecuentes",
+      "title": "Dudas habituales sobre esta práctica",
+      "items": [
+        {
+          "q": "¿Cuánto dura esta práctica?",
+          "a": "Leer la guía lleva unos diez minutos. La pausa final dura un minuto y puedes repetirla cuando quieras."
+        },
+        {
+          "q": "¿Cuáles son las tres historias?",
+          "a": "Las cosas como siempre, el Gran Desmoronamiento y el Gran Giro. Joanna Macy y Chris Johnstone las describen como tres maneras de mirar nuestro tiempo que ocurren a la vez."
+        },
+        {
+          "q": "¿Qué hago si al notar el cuerpo me siento peor?",
+          "a": "Abre los ojos, mira a tu alrededor, apoya los pies con más fuerza o deja la práctica. Puedes parar siempre y volver otro día. Si necesitas un apoyo más terapéutico, en L'Espiral podemos acompañarte.",
+          "links": [
+            {
+              "text": "L'Espiral",
+              "page": "espiral"
+            }
+          ]
+        },
+        {
+          "q": "¿Puedo hacerla en grupo?",
+          "a": "Sí. Puedes leerla en voz alta con otras personas y compartir después qué ha aparecido. Elara Social acompaña a grupos y entidades que quieren recorrer El Trabajo que Reconecta.",
+          "links": [
+            {
+              "text": "El Trabajo que Reconecta",
+              "page": "inicio",
+              "anchor": "que-es"
+            }
+          ]
+        }
+      ]
+    },
+    "close": {
+      "quote": "Reconocer la historia que nos habita ya abre un pequeño espacio para elegir cómo responder.",
+      "care": "Este trabajo toca temas que duelen: la situación del mundo, la pérdida, el miedo. Ve a tu ritmo, párate cuando lo necesites y deja cualquier práctica que te desborde. Si necesitas un apoyo más terapéutico, los psicólogos y terapeutas de L'Espiral podemos acompañarte.",
+      "source": {
+        "label": "Fuente e inspiración",
+        "text": "Las tres historias son de Joanna Macy y Chris Johnstone, \"Active Hope\" (2012), dentro de El Trabajo que Reconecta, desarrollado por Joanna Macy y muchas otras personas. La mirada sobre el cuerpo y las partes dialoga con Susan McConnell, \"Somatic Internal Family Systems Therapy\" (2020)."
+      },
+      "to_spiral": "Seguir con La Espiral",
+      "to_resources": "Volver a Recursos",
+      "link_first": true,
+      "prev": {
+        "label": "Práctica anterior:",
+        "page": "elegir-la-vida-ojos-abiertos",
+        "text": "Elegir la vida con los ojos abiertos"
+      },
+      "more_label": "Para seguir leyendo",
+      "more": [
+        {
+          "page": "inicio",
+          "anchor": "que-es",
+          "label": "Qué es El Trabajo que Reconecta"
+        },
+        {
+          "page": "esperanza-activa",
+          "label": "Esperanza Activa"
+        },
+        {
+          "page": "contacto",
+          "label": "Contacto"
+        }
+      ]
+    }
+  }
+}

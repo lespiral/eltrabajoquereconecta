@@ -5,9 +5,9 @@
     "biblioteca"
   ],
   "kicker": "Recursos",
-  "description": "Recursos del Trabajo que Reconecta: prácticas guiadas, en preparación, y artículos para entrar en el método con calma.",
+  "description": "Recursos del Trabajo que Reconecta: prácticas guiadas, artículos y apuntes de psicología de la liberación.",
   "h1": "Recursos para practicar y para leer",
-  "lead": "Prácticas guiadas y artículos del Trabajo que Reconecta, a tu ritmo.",
+  "lead": "Prácticas guiadas, artículos del Trabajo que Reconecta y apuntes de psicología de la liberación, a tu ritmo.",
   "photo": {
     "file": "park-bench",
     "pos": "center 55%",
@@ -35,17 +35,20 @@
       "group": "practices",
       "label": "Recursos",
       "title": "Prácticas guiadas",
-      "lead": "Dos prácticas para empezar, y las tres de la Espiral en preparación."
+      "lead": "Tres prácticas, a tu ritmo."
     },
     {
       "type": "resgrid",
       "id": "articulos",
       "group": "articles",
-      "series": true,
       "plain": true,
       "label": "Recursos",
-      "title": "Artículos",
+      "title": "Artículos del Trabajo que Reconecta",
       "lead": "Reflexiones y explicaciones del método, escritas con palabras propias y con las fuentes a la vista."
+    },
+    {
+      "type": "apunts",
+      "id": "apunts"
     },
     {
       "type": "note",

@@ -1,0 +1,379 @@
+{
+  "title": "Les tres històries que habitem",
+  "h1": "Les tres històries que habitem",
+  "slug": "recursos/les-tres-histories-que-habitem",
+  "tab_title": "Les tres històries que habitem: pràctica guiada de Joanna Macy | El Treball que Reconnecta",
+  "template": "practica.html",
+  "section": "recursos",
+  "jsonld": "practice",
+  "og_type": "article",
+  "description": "Pràctica guiada per reconèixer des de quina història mires el món i com es nota al cos. Amb una pausa d'1 minut. Guia d'Aleix Boronat.",
+  "published": "2026-12-28",
+  "modified": "2026-12-28",
+  "og": {
+    "file": "practicas/las-tres-historias-og.jpg",
+    "alt": "Tres cercles que es creuen: les tres històries"
+  },
+  "practice": {
+    "order": [
+      "start",
+      "ways",
+      "lab",
+      "daily",
+      "practice",
+      "faq",
+      "close"
+    ],
+    "bg": {
+      "start": "cream",
+      "ways": "white",
+      "daily": "cream",
+      "practice": "white",
+      "faq": "cream",
+      "close": "white"
+    },
+    "kicker": "Pràctica guiada · Sessió 3",
+    "lead": "Hi ha dies en què el món sembla parlar amb tres veus alhora. Una diu que tot pot continuar igual, una altra mostra allò que s'està desfent, i una tercera assenyala gestos concrets de reparació i vida compartida.",
+    "by": {
+      "pre": "Per ",
+      "post": ", terapeuta gestalt i facilitador d'El Treball que Reconnecta · Actualitzat el "
+    },
+    "buttons": {
+      "start": "Començar el recorregut",
+      "start_href": "#contexto",
+      "timer": "Anar a la pausa d'1 minut",
+      "timer_href": "#pausa"
+    },
+    "map": {
+      "kind": "stories",
+      "label": "Orientació interior",
+      "switch_label": "Orientació interior",
+      "what": "Què passa aquí:",
+      "labels": [
+        "TU"
+      ],
+      "legend": [
+        "Continuïtat",
+        "Desfeta",
+        "Gran Gir"
+      ],
+      "states": [
+        {
+          "button": "Dins del relat",
+          "title": "Capturats dins d'un relat",
+          "text": "Quan una història passa desapercebuda, sembla l'única realitat possible. Reaccionem en pilot automàtic, amb tensió a la mandíbula o pes al pit, sense adonar-nos des d'on estem mirant."
+        },
+        {
+          "button": "Amb espai",
+          "title": "Espai per reconèixer-les",
+          "text": "Quan identifiquem la història que ens habita, pot perdre part de la seva força. Pot aparèixer un petit espai al cos des d'on escoltar les tres veus i decidir com respondre."
+        }
+      ]
+    },
+    "start": {
+      "id": "contexto",
+      "kicker": "El context",
+      "title": "Tres marcs de realitat que respirem alhora",
+      "lead": "Quan parlem d'\"històries\", ens referim als marcs des dels quals ordenem l'experiència: allò que ens diu què és normal, què sembla inevitable i on posem l'energia. Sovint ens travessen totes tres alhora. Una part segueix el ritme habitual, una altra percep les fractures del món amb lucidesa punxant, i una tercera manté viva la disponibilitat per cuidar i participar.",
+      "scene": {
+        "label": "Escena quotidiana · Un dimarts al vespre",
+        "title": "Tres veus en un trajecte cap a casa",
+        "paras": [
+          "Tornes cap a casa amb la línia verda del metro després d'una jornada llarga. Al mòbil repasses la llista de pendents de demà i comproves que arribaràs a temps al mercat del barri abans que tanquin. El cos va de pressa, la mandíbula està lleugerament premuda i una mena de pilot automàtic et sosté perquè tot rutlli. Aquí respira la continuïtat.",
+          "De sobte, entre missatges, apareix un titular sobre la sequera persistent i els preus impossibles del lloguer al teu carrer. En dos segons notes un enfonsament al pit i un pensament sec: \"això va massa lluny, no hi ha res a fer\". És el pas del Gran Enfonsament, que treu el maquillatge i deixa veure la fragilitat.",
+          "Quan surts a la plaça, veus dues veïnes recollint caixes d'una cooperativa de consum i saludant-se amb calma. Et pares un instant, l'exhalació s'allarga una mica i notes que les espatlles baixen. Res del que t'amoïnava ha desaparegut, i alhora alguna cosa dins teu es torna a orientar. Aquest gest discret pertany al Gran Gir."
+        ]
+      },
+      "body_label": "Al cos:",
+      "signs": [
+        {
+          "title": "La continuïtat",
+          "text": "Ofereix una aparença d'estabilitat: agendes plenes, rutines i la confiança que alguna innovació futura ho resoldrà. Sovint neix del cansament o de la por de sentir massa de cop.",
+          "body": "pressa mecànica, mandíbula tensa, boira útil."
+        },
+        {
+          "title": "El Gran Enfonsament",
+          "text": "Mira de cara les fractures ecològiques i socials. Ens desperta de la inèrcia col·lectiva, i quan ocupa tota la mirada pot derivar en fatalisme i deixar-nos immòbils.",
+          "body": "opressió al pit, alarma difusa, agitació o pes."
+        },
+        {
+          "title": "El Gran Gir",
+          "text": "Més discret i sense garanties. Reconeix el dany i assenyala comunitats, cures i formes de cooperació que participen en una cultura que sostingui la vida.",
+          "body": "una mica més d'aire, verticalitat, orientació."
+        }
+      ],
+      "note": {
+        "label": "Sense judici.",
+        "text": "Cap d'aquestes reaccions et desqualifica. La part que corre sovint et protegeix del cansament; la que veu la desfeta intenta mantenir-te despert; la que s'obre a la relació recorda que encara pots respondre."
+      }
+    },
+    "ways": {
+      "id": "cuatro-senales",
+      "prefix": "senal",
+      "kicker": "Quatre senyals",
+      "title": "Com es deixa notar cada història",
+      "lead": "Cada pestanya recull una pregunta, una petita orientació corporal i una situació reconeixible.",
+      "q_label": "Pregunta brúixola per fer-te avui",
+      "s_label": "Situació quotidiana",
+      "g_label": "Una orientació realista",
+      "items": [
+        {
+          "tab": "Senyal 01",
+          "name": "Pressa i boira",
+          "label": "Història de la continuïtat",
+          "heading": "Quan el cos accelera per no sentir massa",
+          "text": "Sovint ens agafem a la normalitat per cansament o per protegir-nos d'una immensitat que ens desborda. Pot aparèixer com una mandíbula tensa, espatlles altes o una boira pràctica que permet acabar el dia sense fer-se preguntes incòmodes.",
+          "question": "Quina història em domina quan estic cansat i només vull arribar al final del dia?",
+          "street": "A la feina, encadenes reunions i correus sense aixecar el cap. Quan un company comenta l'onada de calor a l'abril, fas un somriure ràpid, canvies de tema i tornes de seguida a la pantalla.",
+          "gesture": "Agraeix en silenci la part que t'ha ajudat a tirar endavant fins aquí. Després deixa anar lleument la mandíbula i nota el pes dels peus sobre el terra durant tres respiracions."
+        },
+        {
+          "tab": "Senyal 02",
+          "name": "Pes i alarma",
+          "label": "Història del Gran Enfonsament",
+          "heading": "Quan la lucidesa es torna pes i bloqueig",
+          "text": "Veure les fractures del món ens desperta. Quan aquest relat ocupa tot el camp visual, el pit s'enfonsa, s'encén una alarma difusa i apareix la sensació que és massa tard per a qualsevol gest.",
+          "question": "Quina història em fa tancar el cos o em deixa amb la sensació que no puc amb això?",
+          "street": "En una sobretaula de diumenge, la conversa deriva cap a la crisi de l'habitatge i la sequera. Notes un nus a l'estómac i et quedes mut, convençut que qualsevol iniciativa del barri serveix de poc.",
+          "gesture": "Si la pressió al pit o a la gola puja massa, torna a allò més concret: el suport de la cadira, un color de l'habitació i el ritme simple de l'aire entrant i sortint."
+        },
+        {
+          "tab": "Senyal 03",
+          "name": "Disponibilitat i vertigen",
+          "label": "Història del Gran Gir",
+          "heading": "Quan entra aire i alhora fa una mica de respecte",
+          "text": "Aquesta tercera veu sona més discreta i sense promeses fàcils. Sovint porta una mica més d'espai intern o de verticalitat, al costat d'una certa por comprensible, perquè participar en la vida és més exigent que observar-la de lluny.",
+          "question": "Quina història, sense prometre'm res, em torna una mica més present?",
+          "street": "Al mercat municipal, pares dos minuts a parlar amb una paradista de proximitat que coneixes de vista. Escoltes com li ha anat la setmana i surts amb la sensació senzilla de formar part d'un teixit viu.",
+          "gesture": "Deixa que una qualitat petita (veritat, presència, cura o coratge modest) trobi un lloc al cos. Acompanya-ho allargant lleument l'esquena o posant una mà al pit."
+        },
+        {
+          "tab": "Senyal 04",
+          "name": "Triar-ne una sola",
+          "label": "Convivència interna",
+          "heading": "La confusió de voler triar una sola història",
+          "text": "Pensar que hem d'escollir la història correcta i expulsar les altres dues acostuma a generar culpa o exigència. Dins nostre conviuen parts que busquen seguretat, parts que custodien la lucidesa i parts amb ganes de vincular-se.",
+          "question": "Puc escoltar aquestes tres veus dins meu sense forçar una conclusió immediata?",
+          "street": "En un mateix trajecte en metro, et sorprens pensant en les vacances, angoixant-te pel futur dels fills i il·lusionant-te per un projecte comunitari. En lloc de jutjar-ho, ho reconeixes com una cosa humana.",
+          "gesture": "Imagina les tres atmosferes davant teu com tres relats reals del nostre temps. Nota quina et resulta més familiar avui i recorda que tu ets més ampli que qualsevol d'elles."
+        }
+      ]
+    },
+    "lab": {
+      "kicker": "Un laboratori per jugar",
+      "title": "Fer espai al voltant del que sentim",
+      "lead": "El món intern és més ampli que qualsevol relat únic. Dos jocs per observar què li passa al cos. Aquí no hi ha respostes correctes.",
+      "m1": {
+        "kind": "space",
+        "kicker": "Model 1 · Amplitud d'observació",
+        "title": "Donar aire a les tres veus",
+        "text": "Mou el control i observa què canvia quan les tres històries tenen més espai al voltant. La respiració pot fer de pont.",
+        "label": "Estat de l'observació",
+        "value": 35,
+        "cuts": [
+          30,
+          68
+        ],
+        "fmt": "{n}% d'espai",
+        "min": "0% molt a prop",
+        "max": "100% presència oberta",
+        "states": [
+          {
+            "name": "Molt a prop",
+            "text": "Quan les tres veus s'amunteguen, costa distingir què pertany al moment present i què ve d'una alarma antiga. El cos tendeix a tancar-se o a accelerar."
+          },
+          {
+            "name": "Primer marge",
+            "text": "La respiració comença a obrir una escletxa. Ja pots notar que la continuïtat o el desànim són relats que t'estan visitant, sense que ocupin tot l'horitzó."
+          },
+          {
+            "name": "Presència àmplia",
+            "text": "Les tres històries continuen presents i alhora hi ha aire al seu voltant. Des d'aquest espai més habitable pots escoltar les teves parts i triar un petit pas realista."
+          }
+        ]
+      },
+      "m2": {
+        "kind": "tags",
+        "kicker": "Model 2 · Qualitat corporal",
+        "title": "Dues maneres de ser-hi",
+        "buttons": [
+          "Tancament protector",
+          "Disponibilitat viva"
+        ],
+        "auto": {
+          "label": "Alternança suau",
+          "stop": "Aturar l'alternança"
+        },
+        "poles": [
+          "TANCAMENT PROTECTOR",
+          "DISPONIBILITAT VIVA"
+        ],
+        "steps": [
+          {
+            "title": "Tancament protector",
+            "text": "Quan la pressió augmenta, el pit s'encongeix o la respiració es queda alta. Aquest tancament té sentit com a defensa, encara que redueix el marge per orientar-nos.",
+            "tags": [
+              "Respiració curta",
+              "La mirada fixa en la pressa"
+            ]
+          },
+          {
+            "title": "Disponibilitat viva",
+            "text": "L'esquena s'allarga lleument i l'exhalació baixa. La tristesa o la inquietud continuen tenint cabuda, al costat de la capacitat de mirar, relacionar-se i respondre.",
+            "tags": [
+              "Més verticalitat",
+              "Aire per orientar-se"
+            ]
+          }
+        ]
+      }
+    },
+    "daily": {
+      "kicker": "En el dia a dia",
+      "title": "Una pregunta senzilla per a la setmana",
+      "lead": "Un cop al dia, pregunta't: \"Des de quina història estic mirant això ara mateix?\" Si et ve de gust, anota tres moments breus de la setmana.",
+      "gesture_label": "Gest possible:",
+      "items": [
+        {
+          "kicker": "Al matí",
+          "title": "Abans d'arrencar",
+          "text": "Mentre fas el cafè o mires el mòbil abans de sortir de casa, observa quin relat s'activa primer. Notes la pressa de la llista de tasques o el pes d'un titular que et fa encongir el pit?",
+          "gesture": "posar els dos peus plans a terra abans de passar a la pantalla següent."
+        },
+        {
+          "kicker": "En moviment",
+          "title": "Carrer, metro o mercat",
+          "text": "Caminant pel barri o fent cua al mercat, adona't del ritme del cos. Quan la continuïtat domina, caminem com una cinta transportadora; quan obrim una mica l'atenció, tornem a notar la llum, les cares i l'aire.",
+          "gesture": "deixar anar les espatlles en un semàfor en vermell i allargar una exhalació."
+        },
+        {
+          "kicker": "En les relacions",
+          "title": "Quan la conversa deriva al desànim",
+          "text": "En una sobretaula amb amics o família, és fàcil oscil·lar entre fer broma per passar pàgina i caure en la sensació que tot està perdut. Pots escoltar sense discutir i deixar lloc a una qualitat modesta de presència o cura.",
+          "gesture": "anotar un instant de la setmana on hagis sentit cooperació, veritat o tendresa."
+        }
+      ]
+    },
+    "practice": {
+      "id": "practica",
+      "kind": "stories",
+      "kicker": "Pràctica breu",
+      "title": "Reconèixer l'atmosfera i fer lloc a una qualitat",
+      "lead": "Recorre els tres passos al teu ritme i, quan vulguis, acaba amb una pausa d'un minut.",
+      "steps": [
+        {
+          "tab": "Pas 1 · Suport",
+          "title": "1. Reconèixer el suport i la postura",
+          "text": "Seu d'una manera prou amable perquè el cos no hagi de lluitar contra la forma. Nota el contacte dels peus amb el terra, el pes sobre la cadira i la respiració tal com arriba avui, sense necessitat de modificar-la."
+        },
+        {
+          "tab": "Pas 2 · Atmosfera",
+          "title": "2. Observar quina atmosfera s'acosta",
+          "text": "Deixa aparèixer les tres històries davant teu: la continuïtat, el pes de la desfeta i el fil discret del Gran Gir. Nota sense jutjar quina parla més fort ara mateix i on la sents al cos: mandíbula, pit, ventre o espatlles."
+        },
+        {
+          "tab": "Pas 3 · Qualitat",
+          "title": "3. Fer lloc a una qualitat petita",
+          "text": "Pregunta't quina qualitat del Gran Gir podria tenir avui una mica més d'espai en tu: presència, veritat, tendresa o compromís modest. Acompanya-ho amb un gest mínim: una exhalació més llarga o deixar anar la mandíbula."
+        }
+      ],
+      "prev": "Anterior",
+      "next": "Pas següent",
+      "to_timer": "Anar a la pausa d'1 minut",
+      "to_timer_start": true,
+      "note": "Si notar el cos t'incomoda, obre els ulls, mira al teu voltant o recolza els peus amb més força. Pots parar quan vulguis i tornar un altre dia."
+    },
+    "timer": {
+      "id": "pausa",
+      "bands": [
+        46,
+        31,
+        16
+      ],
+      "label": "Pausa d'1 minut",
+      "title": "Un minut d'escolta corporal",
+      "unit": "segons",
+      "msgs": [
+        "Prem iniciar per fer una pausa. Cada quinze segons apareix una indicació breu.",
+        "Nota el pes del cos a la cadira i el contacte dels peus amb el terra. Deixa que la respiració vagi al seu ritme.",
+        "Observa quina història t'acompanya més ara: la pressa de la continuïtat, el pes de la desfeta o una espurna de disponibilitat.",
+        "Acull la part que parla més fort. El teu món intern és més ampli que qualsevol relat únic.",
+        "Tria una qualitat petita per a avui (presència, veritat o cura) i acompanya-la amb una exhalació una mica més llarga.",
+        "Obre suaument la mirada cap a l'espai que t'envolta. No cal entendre-ho tot ara; n'hi ha prou d'haver-te aturat un minut."
+      ],
+      "start": "Iniciar pausa d'1 minut",
+      "pause": "Pausar",
+      "resume": "Reprendre",
+      "again": "Tornar a fer la pausa",
+      "reset": "Reiniciar",
+      "nojs": "Aquesta pausa necessita JavaScript. Si no el tens activat, pots fer un minut de calma al teu ritme amb els mateixos passos."
+    },
+    "faq": {
+      "kicker": "Preguntes freqüents",
+      "title": "Dubtes habituals sobre aquesta pràctica",
+      "items": [
+        {
+          "q": "Quant dura aquesta pràctica?",
+          "a": "Per llegir la guia calen uns deu minuts. La pausa final dura un minut i pots repetir-la quan vulguis."
+        },
+        {
+          "q": "Quines són les tres històries?",
+          "a": "La continuïtat, el Gran Enfonsament i el Gran Gir. Joanna Macy i Chris Johnstone les descriuen com tres maneres de mirar el nostre temps que passen alhora."
+        },
+        {
+          "q": "Què faig si en notar el cos em sento pitjor?",
+          "a": "Obre els ulls, mira al teu voltant, recolza els peus amb més força o deixa la pràctica. Pots parar sempre i tornar un altre dia. Si necessites un suport més terapèutic, a L'Espiral et podem acompanyar.",
+          "links": [
+            {
+              "text": "L'Espiral",
+              "page": "espiral"
+            }
+          ]
+        },
+        {
+          "q": "Puc fer-la en grup?",
+          "a": "Sí. Pots llegir-la en veu alta amb altres persones i compartir després què ha aparegut. Elara Social acompanya grups i entitats que volen recórrer El Treball que Reconnecta.",
+          "links": [
+            {
+              "text": "El Treball que Reconnecta",
+              "page": "inicio",
+              "anchor": "que-es"
+            }
+          ]
+        }
+      ]
+    },
+    "close": {
+      "quote": "Reconèixer la història que ens habita ja obre un petit espai per triar com respondre.",
+      "care": "Aquest treball toca temes que fan mal: la situació del món, la pèrdua, la por. Ves al teu ritme, atura't quan ho necessitis i deixa qualsevol pràctica que et desbordi. Si necessites un suport més terapèutic, els psicòlegs i terapeutes de L'Espiral et podem acompanyar.",
+      "source": {
+        "label": "Font i inspiració",
+        "text": "Les tres històries són de Joanna Macy i Chris Johnstone, \"Active Hope\" (2012), dins El Treball que Reconnecta, desenvolupat per Joanna Macy i moltes altres persones. La mirada sobre el cos i les parts dialoga amb Susan McConnell, \"Somatic Internal Family Systems Therapy\" (2020)."
+      },
+      "to_spiral": "Seguir amb L'Espiral",
+      "to_resources": "Tornar a Recursos",
+      "link_first": true,
+      "prev": {
+        "label": "Pràctica anterior:",
+        "page": "elegir-la-vida-ojos-abiertos",
+        "text": "Escollir la vida amb els ulls oberts"
+      },
+      "more_label": "Per continuar llegint",
+      "more": [
+        {
+          "page": "inicio",
+          "anchor": "que-es",
+          "label": "Què és El Treball que Reconnecta"
+        },
+        {
+          "page": "esperanza-activa",
+          "label": "Esperança Activa"
+        },
+        {
+          "page": "contacto",
+          "label": "Contacte"
+        }
+      ]
+    }
+  }
+}

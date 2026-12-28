@@ -209,11 +209,20 @@
   qsa(document, "[data-presence]").forEach(function (root) {
     var range = qs(root, "[data-range]"), out = qs(root, "[data-out]"), states = qsa(root, ".pg-state");
     var field = qs(root, ".pg-pres__f"), arm = qs(root, ".pg-pres__a"), core = qs(root, ".pg-dose__core"), ring = qs(root, ".pg-dose__ring");
+    var circles = qsa(root, ".pg-sp__c"), halo = qs(root, ".pg-sp__h");
+    var cuts = root.dataset.cuts ? root.dataset.cuts.split(",").map(Number) : null, fmt = root.dataset.fmt || "";   /* pràctica 3: talls 0-29 / 30-67 / 68-100 i text «N% d'espai» */
     function upd() {
-      var v = +range.value, i = v < 30 ? 0 : (v <= 70 ? 1 : 2);
-      out.textContent = v + " %";
-      range.setAttribute("aria-valuetext", v + " %, " + states[i].getAttribute("data-name"));
+      var v = +range.value, i = cuts ? (v < cuts[0] ? 0 : (v < cuts[1] ? 1 : 2)) : (v < 30 ? 0 : (v <= 70 ? 1 : 2));
+      var shown = fmt ? fmt.replace("{n}", v) : v + " %";
+      out.textContent = shown;
+      range.setAttribute("aria-valuetext", shown + ", " + states[i].getAttribute("data-name"));
       states.forEach(function (s, k) { s.hidden = k !== i; });
+      if (circles.length) {   /* pràctica 3: les tres veus se separen del centre i el halo de l'espai creix */
+        var d = 6 + v * 0.62;
+        circles.forEach(function (c) { c.style.transform = "translate(" + (c.getAttribute("data-ax") * d).toFixed(1) + "px," + (c.getAttribute("data-ay") * d).toFixed(1) + "px)"; });
+        if (halo) halo.setAttribute("r", (18 + v * 0.9).toFixed(1));
+        return;
+      }
       if (core && ring) {   /* pràctica 2: el cercle del cor creix; l'anell (límit) queda fix i s'afluixa quan el cor el desborda */
         core.setAttribute("r", (14 + v * 0.9).toFixed(1));
         ring.setAttribute("stroke-dasharray", i === 0 ? "none" : (i === 1 ? "10 6" : "4 14"));
@@ -268,7 +277,8 @@
     var M = [root.dataset.m0, root.dataset.m1, root.dataset.m2, root.dataset.m3, root.dataset.m4, root.dataset.m5];
     var state = "idle", elapsed = 0, t0 = 0, tick = null, band = 0, shown = 60;
     function remaining() { return Math.max(0, Math.ceil((TOTAL - elapsed) / 1000)); }
-    function bandOf(r) { return r === 0 ? 5 : (r >= 47 ? 1 : (r >= 32 ? 2 : (r >= 17 ? 3 : 4))); }
+    var B = root.dataset.bands ? root.dataset.bands.split(",").map(Number) : [47, 32, 17];   /* pràctica 3: 60-46, 45-31, 30-16, 15-1 */
+    function bandOf(r) { return r === 0 ? 5 : (r >= B[0] ? 1 : (r >= B[1] ? 2 : (r >= B[2] ? 3 : 4))); }
     function paint() {
       var r = remaining();
       if (r !== shown) { shown = r; secEl.textContent = r; }
@@ -276,7 +286,7 @@
       var b = state === "idle" ? 0 : bandOf(r);
       if (b !== band) { band = b; if (msgEl.textContent !== M[b]) msgEl.textContent = M[b]; }
     }
-    function label() { go.textContent = state === "running" ? L.pause : (state === "paused" ? L.resume : (state === "done" ? L.again : L.start)); }
+    function label() { root.setAttribute("data-state", state); go.textContent = state === "running" ? L.pause : (state === "paused" ? L.resume : (state === "done" ? L.again : L.start)); }
     function stop() { if (tick) { clearInterval(tick); tick = null; } }
     function run() {
       state = "running"; t0 = performance.now() - elapsed;
@@ -297,6 +307,14 @@
     });
     reset.addEventListener("click", init);
     init();
+  });
+
+  /* Pràctica 3: l'enllaç «Anar a la pausa» del darrer pas porta a la pausa i, si encara no ha començat, en posa en marxa el compte enrere */
+  qsa(document, "[data-tolink-start]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      var t = document.getElementById((a.getAttribute("href") || "").slice(1)), g = t && qs(t, "[data-go]");
+      if (g && t.getAttribute("data-state") === "idle") g.click();
+    });
   });
 })();
 
@@ -349,6 +367,12 @@
     setTimeout(send, Math.max(0, 3050 - performance.now()));
   });
 
+  var news = form.querySelector("#cf-newsletter");
+  /* no-cors: no es pot llegir la resposta de Brevo; només s'envia el correu (OPT_IN) i Brevo fa la confirmació. */
+  function subscribe(url, mail) {
+    var b = new URLSearchParams({ EMAIL: mail, OPT_IN: "1", email_address_check: "", locale: "en" });
+    fetch(url, { method: "POST", mode: "no-cors", credentials: "omit", keepalive: true, body: b }).catch(function () {});
+  }
   function send() {
     form.elements.pagina.value = location.pathname;
     form.elements.t.value = Math.floor(performance.now() / 1000);
@@ -361,11 +385,65 @@
       .then(function (res) {
         clearTimeout(timer); done();
         if (res && res.ok === true) {
+          var msg = d.ok.replace("{email}", email);
+          /* Casella del butlletí (opcional): només el correu, al formulari públic de Brevo (sense clau API; Brevo envia el correu de confirmació). */
+          if (news && news.checked) { subscribe(news.getAttribute("data-brevo"), email); msg += " " + news.getAttribute("data-ok"); }
           form.hidden = true;
-          status.textContent = d.ok.replace("{email}", email);
+          status.textContent = msg;
           status.focus();
         } else { say(String((res && res.error) || "other")); btn.focus(); }
       })
       .catch(function () { clearTimeout(timer); done(); say("other"); btn.focus(); });
   }
+})();
+
+/* Infografies (doc 98): prémer una part en mostra el text (ja és a l'HTML); tornar-hi el treu. */
+(function () {
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)");
+  [].forEach.call(document.querySelectorAll("[data-esp]"), function (f) {
+    var stage = f.querySelector(".esp__stage"), ball = f.querySelector(".esp__ball");
+    var btns = [].slice.call(f.querySelectorAll(".esp__b")), txts = f.querySelectorAll(".esp__txt");
+    var start = null, visible = false, raf = 0;
+    function show(n) { btns.forEach(function (b, i) { b.setAttribute("aria-pressed", i === n ? "true" : "false"); txts[i].classList.toggle("is-on", i === n); }); }
+    btns.forEach(function (b, i) { b.addEventListener("click", function () { show(b.getAttribute("aria-pressed") === "true" ? -1 : i); }); });
+    /* Recorregut de la boleta: el contorn de la pista (bucle) o, al mòbil, la columna i la corba de tornada */
+    var path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    function measure() {
+      var s = stage.getBoundingClientRect(), t = f.querySelector(".esp__track").getBoundingClientRect();
+      var x = t.left - s.left + 2, y = t.top - s.top + 2, w = t.width - 4, h = t.height - 4, d;
+      if (window.matchMedia("(min-width: 760px)").matches) {
+        var r = Math.min(128, h / 2, w / 2);
+        d = "M" + (x + r) + " " + y + "H" + (x + w - r) + "A" + r + " " + r + " 0 0 1 " + (x + w) + " " + (y + r) + "V" + (y + h - r) + "A" + r + " " + r + " 0 0 1 " + (x + w - r) + " " + (y + h) + "H" + (x + r) + "A" + r + " " + r + " 0 0 1 " + x + " " + (y + h - r) + "V" + (y + r) + "A" + r + " " + r + " 0 0 1 " + (x + r) + " " + y + "Z";
+      } else {
+        var dot = f.querySelector(".esp__dot").getBoundingClientRect(), cx = dot.left - s.left + dot.width / 2, q = 20;
+        d = "M" + cx + " " + y + "V" + (y + h) + "H" + (x + q) + "Q" + x + " " + (y + h) + " " + x + " " + (y + h - q) + "V" + (y + q) + "Q" + x + " " + y + " " + (x + q) + " " + y + "Z";
+      }
+      path.setAttribute("d", d);
+    }
+    function frame(now) {
+      if (start === null) start = now;
+      measure();
+      var p = path.getPointAtLength((((now - start) / 18000) % 1) * path.getTotalLength());
+      ball.style.transform = "translate(" + p.x + "px," + p.y + "px)";
+      raf = visible && !still.matches ? requestAnimationFrame(frame) : 0;
+    }
+    function run() { if (!raf && !still.matches) raf = requestAnimationFrame(frame); }
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; if (visible) run(); }).observe(f);
+    else { visible = true; run(); }
+    f.querySelector("[data-replay]").addEventListener("click", function () { show(-1); start = null; run(); });
+  });
+  [].forEach.call(document.querySelectorAll("[data-hope]"), function (f) {
+    var btns = f.querySelectorAll(".hope__b"), panels = f.querySelectorAll(".hope__p");
+    function show(k) {
+      [].forEach.call(btns, function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-p") === k ? "true" : "false"); });
+      [].forEach.call(panels, function (p) { p.classList.toggle("is-on", p.getAttribute("data-k") === k); });
+    }
+    [].forEach.call(btns, function (b) { b.addEventListener("click", function () { show(b.getAttribute("aria-pressed") === "true" ? "0" : b.getAttribute("data-p")); }); });
+    function play() { f.classList.remove("is-play"); void f.offsetWidth; f.classList.add("is-play"); }
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { play(); io.disconnect(); } }, { threshold: 0.3 });
+      io.observe(f.querySelector(".hope__stage"));
+    }
+    f.querySelector("[data-replay]").addEventListener("click", function () { show("0"); play(); });
+  });
 })();

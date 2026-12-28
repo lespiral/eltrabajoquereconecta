@@ -28,6 +28,52 @@
         "label": "Una forma de actuar",
         "title": "La Esperanza Activa",
         "text": "Es convertirnos en participantes activos del proceso de acercarnos a aquello que esperamos."
+      },
+      "figure": {
+        "aria": "Del dolor y la incertidumbre a la Esperanza Activa: claridad, apoyo y acción",
+        "pain": "El dolor y la incertidumbre",
+        "into": "se transforman en… →",
+        "threads": [
+          "Claridad",
+          "Apoyo",
+          "Acción"
+        ],
+        "center": "Esperanza Activa",
+        "held": "sostenida por la comunidad",
+        "default": {
+          "k": "Del dolor a la Esperanza Activa",
+          "t": "Tres partes que se trenzan",
+          "text": "Toca el dolor, la claridad, el apoyo, la acción o el centro para ver la pregunta que los acompaña."
+        },
+        "panels": [
+          {
+            "k": "Dónde empiezas",
+            "t": "El dolor y la incertidumbre",
+            "text": "¿Qué me pesa? ¿Qué necesita ser escuchado?"
+          },
+          {
+            "k": "Primera parte del camino",
+            "t": "Claridad",
+            "text": "¿Qué me pasa? ¿Qué necesito? ¿Qué dirección quiero tomar?"
+          },
+          {
+            "k": "Segunda parte del camino",
+            "t": "Apoyo",
+            "text": "¿Qué personas, lugares o recursos me ayudan?"
+          },
+          {
+            "k": "Tercera parte del camino",
+            "t": "Acción significativa",
+            "text": "¿Qué acción pequeña, concreta y realista puedo hacer ahora?"
+          },
+          {
+            "k": "¿Qué quiere decir \"Esperanza Activa\"?",
+            "t": "Esperanza Activa",
+            "text": "Es lo que propone este recorrido: transformar el dolor y la incertidumbre en claridad, apoyo y acción significativa, sostenida por la comunidad."
+          }
+        ],
+        "hint": "Toca cada parte para saber más.",
+        "replay": "Volver a verlo"
       }
     },
     {
@@ -108,5 +154,6 @@
     "file": "women-walking",
     "pos": "center 40%",
     "alt": "Un grupo de mujeres caminando juntas por una plaza"
-  }
+  },
+  "goal": "Esta web tiene un objetivo: cultivar la Esperanza Activa, con prácticas guiadas, recursos y espacios para dar pasos reales junto a otras personas."
 }

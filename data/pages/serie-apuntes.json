@@ -5,12 +5,11 @@
   "title": "Apuntes de psicología de la liberación",
   "h1": "Apuntes de psicología de la liberación",
   "kicker": "Para aprender",
-  "lead": "Notas y reflexiones sobre la obra de Ignacio Martín-Baró, para leer en orden y a tu ritmo.",
-  "description": "Notas y reflexiones sobre la obra de Ignacio Martín-Baró, para leer en orden y a tu ritmo.",
+  "lead": "Apuntes y reflexiones sobre la obra de Ignacio Martín-Baró.",
+  "description": "Apuntes y reflexiones sobre la obra de Ignacio Martín-Baró.",
   "og": {
     "file": "apunts/og-introduccio-es.jpg",
     "alt": "La psicología de la liberación. Mi primer contacto inconsciente"
   },
-  "sections": [],
-  "noindex": true
+  "sections": []
 }

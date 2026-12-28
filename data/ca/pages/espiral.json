@@ -34,12 +34,22 @@
           "quote": "Quin pas concret puc fer aquesta setmana?"
         }
       ],
-      "lead": "Una manera de ==processar tant la bellesa com el dolor del món== i trobar maneres de respondre amb determinació."
-    },
-    {
-      "type": "loop",
-      "id": "bucle",
-      "text": "Es recorre en ordre i es pot tornar a cada etapa ==les vegades que calgui==. L'espiral no té pressa."
+      "lead": "Una manera de ==processar tant la bellesa com el dolor del món== i trobar maneres de respondre amb determinació.",
+      "figure": {
+        "aria": "Les quatre etapes de l'Espiral, en cercle",
+        "short": [
+          "El que sosté la vida",
+          "Fer lloc al que fa mal",
+          "Part d'una xarxa de vida",
+          "Passos concrets, amb altres persones"
+        ],
+        "stage": "Etapa {n} de 4",
+        "again": "I torna a començar",
+        "calm": "L'espiral no té pressa",
+        "text": "Es recorre en ordre i es pot tornar a cada etapa les vegades que calgui.",
+        "hint": "Toca un punt per saber-ne més.",
+        "replay": "Torna-ho a veure"
+      }
     },
     {
       "type": "note",

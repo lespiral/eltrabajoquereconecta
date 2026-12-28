@@ -113,7 +113,7 @@
         },
         {
           "title": "Tensió muscular crònica",
-          "text": "Mandíbula serrada, nus a la gola o pressió al pit: el cos adopta una postura de defensa permanent."
+          "text": "Mandíbula tensa, nus a la gola o pressió al pit: el cos adopta una postura de defensa permanent."
         },
         {
           "title": "Sentir menys per aguantar",
@@ -247,7 +247,7 @@
       "lead": "Escollir la vida comença en els petits intersticis de la rutina, abans d'empassar-nos una notícia difícil o de córrer cap a la tasca següent.",
       "items": [
         {
-          "kicker": "Pel matí",
+          "kicker": "Al matí",
           "title": "El cos abans de la pantalla",
           "text": "Abans d'obrir els titulars o mirar els missatges pendents al llit, recolza els peus plans a terra durant trenta segons. Nota la temperatura del terra i fes una exhalació completa. Recorda al teu cos que ets aquí, ara, abans d'entrar en el soroll del món.",
           "anchor": "Àncora: sensació de pes i gravetat"
@@ -275,7 +275,7 @@
         },
         {
           "q": "Quant dura i com es fa?",
-          "a": "Porta uns minuts: llegeixes els tres passos al teu ritme i acabes amb un minut cronometrat. Pots fer-la asseguda, dempeus o esperant l'autobús, sola o en grup."
+          "a": "Són uns quants minuts: llegeixes els tres passos al teu ritme i acabes amb un minut cronometrat. Pots fer-la asseguda, dempeus o esperant l'autobús, sola o en grup."
         },
         {
           "q": "Què faig si notar el cos em resulta incòmode?",
@@ -313,7 +313,7 @@
       ]
     },
     "close": {
-      "quote": "Avui em basta començar a ser-hi present.",
+      "quote": "Avui en tinc prou amb començar a ser-hi present.",
       "to_spiral": "Seguir amb L'Espiral",
       "to_resources": "Tornar a Recursos",
       "next": {

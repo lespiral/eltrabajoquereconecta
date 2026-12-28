@@ -7,6 +7,7 @@
     {% if page.kicker %}<p class="phead__k">{{ page.kicker }}</p>{% endif %}
     <h1>{{ page.h1 or page.title or site.name }}</h1>
     {% if page.lead %}<p class="phead__lead">{{ page.lead }}</p>{% endif %}
+    {% if page.goal %}<p class="phead__goal">{{ page.goal }}</p>{% endif %}
     {% if page.cta %}<p class="phead__cta"><a class="btn btn--light" href="{{ aroot }}{{ page.cta.path }}">{{ page.cta.label }}</a>{% if page.cta2 %} <a class="btn btn--outline-light" href="{{ aroot }}{{ page.cta2.path }}">{{ page.cta2.label }}</a>{% endif %}</p>{% endif %}
     {% if page.pills %}<ol class="phead__pills">{% for x in page.pills %}<li><span class="phead__n" aria-hidden="true">{{ x.n }}</span>{{ x.text }}</li>{% endfor %}</ol>{% endif %}
     {% if page.anchors %}<ul class="phead__pills phead__pills--a">{% for x in page.anchors %}<li><a{% if x.style %} class="is-{{ x.style }}"{% endif %} href="#{{ x.anchor }}">{{ x.label }}</a></li>{% endfor %}</ul>{% endif %}

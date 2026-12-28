@@ -205,42 +205,28 @@
           }
         },
         {
-          "label": "Etapa 1 · La Espiral",
-          "title": "Partir de la gratitud",
-          "text": "Empezamos por lo que amamos y agradecemos. Es el refugio desde el que se puede mirar lo difícil.",
-          "image": "farm-track"
-        },
-        {
-          "label": "Etapa 2 · La Espiral",
-          "title": "Honrar nuestro dolor por el mundo",
-          "text": "Damos espacio a la tristeza, la rabia y el miedo. Compartido y acompañado, el dolor deja de aislarnos.",
-          "image": "river-bench"
-        },
-        {
-          "label": "Etapa 3 · La Espiral",
-          "title": "Ver con ojos nuevos",
-          "text": "Cambiamos la mirada: nos sabemos parte de una red de vida más amplia.",
-          "image": "women-walking"
+          "page": "las-tres-historias",
+          "label": "Práctica guiada · Pausa de 1 minuto",
+          "title": "Las tres historias que habitamos",
+          "text": "Una práctica para reconocer desde qué historia estás mirando el mundo y cómo se nota en el cuerpo.",
+          "badge": "Sesión 3",
+          "link": "Hacer la práctica",
+          "photo": {
+            "src": "practicas/las-tres-historias",
+            "widths": [
+              600,
+              1200
+            ],
+            "alt": "Tres círculos que se cruzan: las tres historias"
+          }
         }
       ]
     },
     "articles": {
-      "title": "Artículos",
+      "title": "Artículos del Trabajo que Reconecta",
       "anchor": "articulos",
       "more": "Ver todos los artículos",
       "items": [
-        {
-          "article": "apuntes-01",
-          "label": "Artículo",
-          "text": "Ignacio Martín-Baró fue un psicólogo y sacerdote jesuita que defendió que para entender lo que le pasa a una persona hay que mirar también el mundo en el que vive.",
-          "image": "article-apunt01"
-        },
-        {
-          "article": "apuntes-introduccion",
-          "label": "Artículo",
-          "text": "Un recorrido personal de Aleix Boronat, desde El Salvador hasta el descubrimiento de Ignacio Martín-Baró y la psicología de la liberación.",
-          "image": "article-apunts-intro"
-        },
         {
           "article": "el-arte-de-sostener-el-mundo",
           "label": "Artículo",
@@ -252,27 +238,6 @@
           "label": "Artículo",
           "text": "Los límites de una psicología que solo adapta, y cómo el Trabajo que Reconecta me llevó a unir lo personal, lo social y lo ecológico.",
           "image": "article-facilito"
-        },
-        {
-          "soon": true,
-          "label": "Artículo",
-          "title": "Artículo en preparación",
-          "text": "Pronto encontrarás aquí un nuevo texto.",
-          "image": "cafe-terrace"
-        },
-        {
-          "soon": true,
-          "label": "Artículo",
-          "title": "Artículo en preparación",
-          "text": "Pronto encontrarás aquí un nuevo texto.",
-          "image": "bus-stop"
-        },
-        {
-          "soon": true,
-          "label": "Artículo",
-          "title": "Artículo en preparación",
-          "text": "Pronto encontrarás aquí un nuevo texto.",
-          "image": "park-path"
         }
       ]
     }
@@ -324,7 +289,7 @@
   },
   "series": {
     "name": "Apuntes de psicología de la liberación",
-    "intro": "Notas y reflexiones sobre la obra de Ignacio Martín-Baró, para leer en orden y a tu ritmo.",
+    "intro": "Apuntes y reflexiones sobre la obra de Ignacio Martín-Baró.",
     "learn": "Para aprender",
     "all": "Ver todos los apuntes",
     "first": "Introducción",

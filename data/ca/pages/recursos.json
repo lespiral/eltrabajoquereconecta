@@ -5,9 +5,9 @@
     "biblioteca"
   ],
   "kicker": "Recursos",
-  "description": "Recursos del Treball que Reconnecta: pràctiques guiades, en preparació, i articles per entrar al mètode amb calma.",
+  "description": "Recursos del Treball que Reconnecta: pràctiques guiades, articles i apunts de psicologia de l'alliberament.",
   "h1": "Recursos per practicar i per llegir",
-  "lead": "Pràctiques guiades i articles del Treball que Reconnecta, al teu ritme.",
+  "lead": "Pràctiques guiades, articles del Treball que Reconnecta i apunts de psicologia de l'alliberament, al teu ritme.",
   "photo": {
     "file": "park-bench",
     "pos": "center 55%",
@@ -35,17 +35,20 @@
       "group": "practices",
       "label": "Recursos",
       "title": "Pràctiques guiades",
-      "lead": "Dues pràctiques per començar, i les tres de l'Espiral en preparació."
+      "lead": "Tres pràctiques, al teu ritme."
     },
     {
       "type": "resgrid",
       "id": "articles",
       "group": "articles",
-      "series": true,
       "plain": true,
       "label": "Recursos",
-      "title": "Articles",
+      "title": "Articles del Treball que Reconnecta",
       "lead": "Reflexions i explicacions del mètode, escrites amb paraules pròpies i amb les fonts a la vista."
+    },
+    {
+      "type": "apunts",
+      "id": "apunts"
     },
     {
       "type": "note",
