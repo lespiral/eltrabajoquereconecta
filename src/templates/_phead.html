@@ -9,7 +9,7 @@
     {% if page.lead %}<p class="phead__lead">{{ page.lead }}</p>{% endif %}
     {% if page.cta %}<p class="phead__cta"><a class="btn btn--light" href="{{ aroot }}{{ page.cta.path }}">{{ page.cta.label }}</a>{% if page.cta2 %} <a class="btn btn--outline-light" href="{{ aroot }}{{ page.cta2.path }}">{{ page.cta2.label }}</a>{% endif %}</p>{% endif %}
     {% if page.pills %}<ol class="phead__pills">{% for x in page.pills %}<li><span class="phead__n" aria-hidden="true">{{ x.n }}</span>{{ x.text }}</li>{% endfor %}</ol>{% endif %}
-    {% if page.anchors %}<ul class="phead__pills phead__pills--a">{% for x in page.anchors %}<li><a href="#{{ x.anchor }}">{{ x.label }}</a></li>{% endfor %}</ul>{% endif %}
+    {% if page.anchors %}<ul class="phead__pills phead__pills--a">{% for x in page.anchors %}<li><a{% if x.style %} class="is-{{ x.style }}"{% endif %} href="#{{ x.anchor }}">{{ x.label }}</a></li>{% endfor %}</ul>{% endif %}
   </div>
   <svg class="phead__wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 26C180 58 360 6 600 22s420 40 600 6c90-17 180-12 240-4V60H0z" fill="#f6f7f4"/></svg>
 </header>

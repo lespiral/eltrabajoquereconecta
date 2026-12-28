@@ -251,6 +251,18 @@
   {% set all = site.resources[s.group]["items"] %}
   {% set live = all|selectattr("page")|list if s.group == "practices" else all %}
   {% set later = all|rejectattr("page")|list if s.group == "practices" else [] %}
+  {% if s.series %}
+  {% from "_serie.html" import slist %}
+  <div class="serie serie--block" id="apunts">
+    <div>
+      <p class="serie__learn">{{ site.series.learn }}</p>
+      <h3 class="serie__h">{{ site.series.name }}</h3>
+      <p>{{ site.series.intro }}</p>
+      <p><a class="btn btn--light" href="{{ aroot }}{{ pp['serie-apuntes'] }}">{{ site.series.all }} →</a></p>
+    </div>
+    {{ slist(aroot, 'h4') }}
+  </div>
+  {% endif %}
   <ul class="rgrid">{% for c in live %}<li>{{ rcard(c, aroot, 'h3', '(max-width: 700px) 100vw, 360px') }}</li>{% endfor %}</ul>
   {% if later %}{# doc 97: les pràctiques disponibles a dalt; les etapes «Properament» en un segon grup amb H3, mateixa graella #}
   <h3 class="rgroup">{{ site.resources.soon_group }}</h3>

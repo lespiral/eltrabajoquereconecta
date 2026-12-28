@@ -53,6 +53,17 @@ def bold(v):
     return v
 
 
+LINK = re.compile(r"\[([^\]]+)\]\((https?://[^\s)]+)\)")
+
+
+def inline(v):
+    """Text d'un article: [text](adreça) → enllaç, a més de la cursiva i la negreta."""
+    if not LINK.search(v):
+        return bold(v)
+    t = LINK.sub(r'<a href="\2" rel="noopener">\1</a>', str(escape(v)))
+    return Markup(ITAL.sub(r"<em>\1</em>", BOLD.sub(r"<strong>\1</strong>", t)))
+
+
 def merge(base, over):
     out = dict(base)
     for k, v in over.items():
@@ -151,7 +162,7 @@ def validate_item(a):
                 errors.append(f"{w}: una pràctica guiada ha de portar «{k}»")
         if a.get("stage") not in (1, 2, 3, 4):
             errors.append(f"{w}: «stage» ha de ser 1, 2, 3 o 4 (etapa de l'Espiral)")
-    a["body"] = [bold(b) if isinstance(b, str) else b for b in a.get("body", [])]
+    a["body"] = [inline(b) if isinstance(b, str) else ({"sign": inline(b["sign"])} if "sign" in b else b) for b in a.get("body", [])]
     a["words"] = sum(len(b.split()) for b in a["body"] if isinstance(b, str))
 
 
@@ -305,7 +316,12 @@ def render(lang, template, path, kind, stem, title, description, obj=None, **ctx
     for a in alts:
         a["url"] = SITE_URL + a["path"]
         a["href"] = aroot + a["path"]
-    default = next((a for a in alts if a["lang"] == BASE_LANG and not a["missing"]), None)
+    # una pàgina noindex no s'anuncia com a alternativa d'idioma (el selector d'idioma continua funcionant)
+    for a in alts:
+        coll = "pages" if kind in ("pages", "home") else kind
+        src = raw[a["lang"]][1] if coll == "pages" else raw[a["lang"]][2][coll]
+        a["noindex"] = bool(src.get(stem, {}).get("noindex"))
+    default = next((a for a in alts if a["lang"] == BASE_LANG and not a["missing"] and not a["noindex"]), None)
     ld = jsonld_for(lang, site, kind, obj or {}, canonical, title, description, stem) if canonical else []
     ld_json = [Markup(json.dumps(x, ensure_ascii=False).replace("</", "<\\/")) for x in ld]
     full_title = (obj or {}).get("tab_title") or (f"{title} · {site['name']}" if title != site["name"] else site["name"])
@@ -331,7 +347,7 @@ def render(lang, template, path, kind, stem, title, description, obj=None, **ctx
                 errors.append(f"{where}: {what} repetit (també a {SEEN[key]})")
             SEEN[key] = where
     if canonical and not (obj or {}).get("noindex"):
-        PAGES.append((canonical, {a["lang"]: a["url"] for a in alts if not a["missing"]}))
+        PAGES.append((canonical, {a["lang"]: a["url"] for a in alts if not a["missing"] and not a["noindex"]}))
         OUT_PAGES.append((lang, title, canonical, description))
     pending += len(PENDENT.findall(out))
     dest = OUT / path / "index.html" if not path.endswith(".html") else OUT / path
@@ -462,7 +478,7 @@ if not NOINDEX:
     for lang in LANGS:
         site, pages, items = raw[lang]
         pre = LANGS[lang]["prefix"]
-        arts = sorted(items.get("articles", {}).values(), key=lambda x: x.get("date", ""), reverse=True)
+        arts = sorted([x for x in items.get("articles", {}).values() if not x.get("noindex")], key=lambda x: x.get("date", ""), reverse=True)
         rows = []
         for a in arts:
             link = SITE_URL + url_path(lang, "articles", a) + "/"

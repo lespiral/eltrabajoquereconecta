@@ -6,7 +6,7 @@
   <script>document.documentElement.classList.add("js")</script>
   <title>{{ page_title }}</title>
   <meta name="description" content="{{ page_description }}">
-  {% if noindex or (page and page.noindex) %}<meta name="robots" content="noindex">{% endif %}
+  {% if noindex or (page and page.noindex) or (item and item.noindex) %}<meta name="robots" content="noindex">{% endif %}
   {% if canonical %}<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ feed_url }}">
   <link rel="canonical" href="{{ canonical }}">
   <meta property="og:url" content="{{ canonical }}">{% endif %}
@@ -22,7 +22,7 @@
   <meta property="og:image:alt" content="{{ og_alt or site.name }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="{{ og }}">{% endif %}
-  {% for a in alts if not a.missing %}<link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url }}">
+  {% for a in alts if not a.missing and not a.noindex and not ((page and page.noindex) or (item and item.noindex)) %}<link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url }}">
   {% endfor %}{% if default_alt %}<link rel="alternate" hreflang="x-default" href="{{ default_alt.url }}">{% endif %}
   <link rel="icon" type="image/png" sizes="48x48" href="{{ aroot }}assets/img/favicon-48.png">
   <link rel="apple-touch-icon" href="{{ aroot }}assets/img/apple-touch-icon.png">

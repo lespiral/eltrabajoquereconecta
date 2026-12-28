@@ -1,0 +1,15 @@
+{
+  "slug": "recursos/psicologia-alliberament",
+  "template": "serie.html",
+  "section": "recursos",
+  "title": "Apunts de psicologia de l'alliberament",
+  "h1": "Apunts de psicologia de l'alliberament",
+  "kicker": "Per aprendre",
+  "lead": "Notes i reflexions sobre l'obra d'Ignacio Martín-Baró, per llegir en ordre i al teu ritme.",
+  "description": "Notes i reflexions sobre l'obra d'Ignacio Martín-Baró, per llegir en ordre i al teu ritme.",
+  "og": {
+    "file": "apunts/og-introduccio-ca.jpg",
+    "alt": "La psicologia de l'alliberament. El meu primer contacte \"inconscient\""
+  },
+  "sections": []
+}

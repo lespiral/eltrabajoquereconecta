@@ -281,5 +281,30 @@
       "phone_bad": "Escriu un telèfon vàlid, amb un mínim de 9 xifres."
     },
     "tel_help": "Per si cal trucar-te o escriure't per WhatsApp per respondre't."
+  },
+  "series": {
+    "name": "Apunts de psicologia de l'alliberament",
+    "intro": "Notes i reflexions sobre l'obra d'Ignacio Martín-Baró, per llegir en ordre i al teu ritme.",
+    "learn": "Per aprendre",
+    "all": "Veure tots els apunts",
+    "first": "Introducció",
+    "soon": "Properament",
+    "next": "Qui va ser Ignacio Martín-Baró?",
+    "read": "Lectura de 8 min",
+    "list": "Els apunts, en ordre",
+    "article": "apuntes-introduccion",
+    "thumb": "apunts/introduccio-card.jpg",
+    "box": {
+      "title": "Comença el recorregut pels apunts",
+      "text": "Després d'aquesta introducció personal, la sèrie repassa les idees d'Ignacio Martín-Baró una per una i les baixa a la vida quotidiana.",
+      "soon": "Aviat, l'Apunt 01"
+    },
+    "dedication": {
+      "caption": "En Mario Salvador.",
+      "text": "\"Dedico aquesta sèrie d'articles a en Mario Salvador, amic, que ens va deixar massa aviat. Amb ell vaig viatjar a El Salvador amb SETEM, juntament amb la que avui és la meva dona i unes altres companyes. La política l'apassionava, i fins i tot va formar part d'una delegació del PSC que hi va anar durant les eleccions del 2009, quan va guanyar el FMLN. Aquests apunts també són per a ell. Mario, company, siguis on siguis, t'estimem.\"",
+      "file": "apunts/mario-salvador.jpg",
+      "w": 600,
+      "h": 412
+    }
   }
 }

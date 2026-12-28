@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% from "_serie.html" import slist, dedication %}
+{% block content %}
+<header class="head"><div class="wrap wrap--text">
+  <p class="kicker"><a href="{{ aroot }}{{ library_href }}">{{ site.library.title }}</a> · {{ page.kicker }}</p>
+  <h1>{{ page.h1 }}</h1>
+  <p class="lead">{{ page.lead }}</p>
+</div></header>
+<section class="sec"><div class="wrap wrap--text">
+  <h2 class="sr-only">{{ site.series.list }}</h2>
+  <div class="serie serie--page">{{ slist(aroot) }}</div>
+  {{ dedication(aroot) }}
+</div></section>
+{% endblock %}

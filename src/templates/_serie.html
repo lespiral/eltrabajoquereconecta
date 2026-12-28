@@ -1,0 +1,15 @@
+{# Sèrie «Apunts»: llista ordenada i dedicatòria (es fan servir a l'article, a la pàgina de la sèrie i a Recursos) #}
+{% macro slist(aroot, hl='h3') %}
+{% set s = site.series %}
+<ol class="serie__list">
+  <li><a class="serie__item" href="{{ aroot }}{{ art_links[s.article].path }}"><img src="{{ aroot }}assets/img/{{ s.thumb }}" alt="" width="92" height="100" loading="lazy"><span><span class="serie__k">{{ s.first }}</span><{{ hl }} class="serie__t">{{ art_links[s.article].title.split('. ', 1)[1] }}</{{ hl }}></span></a></li>
+  <li><div class="serie__item serie__item--soon"><span class="serie__n">01</span><span><span class="serie__k">{{ s.soon }}</span><{{ hl }} class="serie__t">{{ s.next }}</{{ hl }}></span></div></li>
+</ol>
+{% endmacro %}
+{% macro dedication(aroot) %}
+{% set d = site.series.dedication %}
+<aside class="dedica">
+  <figure class="dedica__fig"><img src="{{ aroot }}assets/img/{{ d.file }}" alt="{{ d.caption }}" width="{{ d.w }}" height="{{ d.h }}" loading="lazy"><figcaption>{{ d.caption }}</figcaption></figure>
+  <p>{{ d.text }}</p>
+</aside>
+{% endmacro %}

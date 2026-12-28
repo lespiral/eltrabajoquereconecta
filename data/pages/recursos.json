@@ -21,6 +21,11 @@
     {
       "label": "Artículos",
       "anchor": "articulos"
+    },
+    {
+      "label": "Apuntes",
+      "anchor": "apunts",
+      "style": "sol"
     }
   ],
   "sections": [
@@ -36,6 +41,7 @@
       "type": "resgrid",
       "id": "articulos",
       "group": "articles",
+      "series": true,
       "plain": true,
       "label": "Recursos",
       "title": "Artículos",

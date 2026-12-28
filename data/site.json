@@ -305,5 +305,30 @@
       "phone_bad": "Escribe un teléfono válido, con al menos 9 cifras."
     },
     "tel_help": "Por si hace falta llamarte o escribirte por WhatsApp para responderte."
+  },
+  "series": {
+    "name": "Apuntes de psicología de la liberación",
+    "intro": "Notas y reflexiones sobre la obra de Ignacio Martín-Baró, para leer en orden y a tu ritmo.",
+    "learn": "Para aprender",
+    "all": "Ver todos los apuntes",
+    "first": "Introducción",
+    "soon": "Próximamente",
+    "next": "¿Quién fue Ignacio Martín-Baró?",
+    "read": "Lectura de 8 min",
+    "list": "Los apuntes, en orden",
+    "article": "apuntes-introduccion",
+    "thumb": "apunts/introduccio-card.jpg",
+    "box": {
+      "title": "Empieza el recorrido por los apuntes",
+      "text": "Después de esta introducción personal, la serie repasa las ideas de Ignacio Martín-Baró una por una y las baja a la vida cotidiana.",
+      "soon": "Pronto, el Apunte 01"
+    },
+    "dedication": {
+      "caption": "Mario Salvador.",
+      "text": "\"Dedico esta serie de artículos a Mario Salvador, amigo, que nos dejó demasiado pronto. Con él viajé a El Salvador con SETEM, junto con la que hoy es mi mujer y otras compañeras. La política le apasionaba, e incluso formó parte de una delegación del PSC que estuvo allí durante las elecciones de 2009, cuando ganó el FMLN. Estos apuntes también son para él. Mario, compañero, estés donde estés, te queremos.\"",
+      "file": "apunts/mario-salvador.jpg",
+      "w": 600,
+      "h": 412
+    }
   }
 }
