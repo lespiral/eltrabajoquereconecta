@@ -341,3 +341,15 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - REGLA actualitzada (doc 98): els articles del TqR van a `resources.articles.items`; els apunts de psicologia NOMÉS a `series.notes` (data/site.json i ca). En publicar-ne un, avisar l'Aleix perquè demani la fitxa a elarasocial.com.
 - Truc: les captures de pàgina sencera no dibuixen l'animació de la trena; capturar l'element o fer servir reduced_motion.
 - 28/12: revisió del català central a tota la web (p. ex. «mirar de cara», «soc», «És clar que», «Al matí»). Textos legals no tocats; pendent per a «Protecció de dades»: «La web és allotjada» → «La web està allotjada» (privacitat ca).
+
+## 28/12 (doc 99) — Pràctica guiada 3 «Las tres historias que habitamos» — PUBLICAT (OK de l'Aleix 13:04; main 45d43fd)
+- URLs: `/recursos/las-tres-historias-que-habitamos/` i `/ca/recursos/les-tres-histories-que-habitem/` (stem `las-tres-historias`). Cap URL existent canviada. Sense bloc «En resumen/En resum» (`practice.summary` buit: la plantilla només el pinta si existeix).
+- Targeta 3a a Recursos i portada (site.json es/ca, «Sesión 3»/«Sessió 3»); frase de Recursos «Tres prácticas, a tu ritmo.»/«Tres pràctiques, al teu ritme.»; a la pràctica 2, enllaç «Siguiente práctica/Pràctica següent» (`close.next`), únic canvi a P2. P1 no tocada.
+- SEO: `tab_title` del doc tal qual (ES 91 car., CA 90: Google els pot tallar; alternativa curta «Las tres historias que habitamos · El Trabajo que Reconecta»). 1 H1, canonical, hreflang es/ca/x-default, OG, JSON-LD Article+BreadcrumbList+FAQPage idèntic a les 4 FAQ visibles, data 28/12/2026. Sitemap i llms.txt amb les 2 URL.
+- Imatge: tres cercles (tools/dibuixa-practica-3.py) → WebP 600/1200 per a la targeta i **og en JPEG 1200x630** (el doc deia WebP; JPEG per compatibilitat, com P1/P2).
+- Codi nou: plantilla practica.html (mapa `kind: stories`, lab `space`/`tags`, pas `stories`, `start.note`, `close.source`, `link_first`, `timer.id`); site.js (control amb `data-cuts`/`data-fmt`, cercles `.pg-sp__c`, temporitzador amb `data-bands="46,31,16"`, enllaç `data-tolink-start` que engega el compte); site.css (llegenda, `.pg-tags`, `.pg-src`, etc.).
+- Temporitzador: P3 canvia de missatge a 46/31/16 s restants (com diu el doc). P1/P2 el canvien a ~13–14 s (no tocat; decidir si s'unifica).
+- Textos afegits/adaptats (no són del doc): nojs del temporitzador (adaptat de P2), etiqueta del control «Estado de la observación», indicador «N% de espacio», llegenda de colors, peus de pol del lab, paràgraf «Fuente e inspiración» (P1/P2 no en tenen: valorar-ho).
+- Incoherència del doc, deixada tal qual: a CA la llegenda diu «Desfeta» i el text «Gran Enfonsament».
+- Comprovat (Playwright, ES i CA, 1440 i 390): sense desbordament horitzontal, botons ≥44 px, mapa, pestanyes (fletxes/Home/End), control als talls 29/30/67/68, alternança de 4 s (oculta amb reduced-motion), passos, enllaç que engega el temporitzador, bandes del temporitzador, pàgina sense JS (text i FAQ en HTML), cap « », cap vocabulari clínic.
+- Pendent: demanar indexació a Search Console de les 2 URL; verificar en directe quan desplegui GitHub Pages (~5 min).
