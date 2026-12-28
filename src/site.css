@@ -884,3 +884,20 @@ html:not(.js) .hope__p + .hope__p { margin-top: 14px; }
 }
 @keyframes hope-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes hope-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* Bloc de butlletí al final dels articles: targeta blanca sobre el fons crema, franja Agua de 4 px (mai sobre blau o verd) */
+.sec--nl { padding-top: 0; }
+.nl { max-width: 760px; background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--agua); border-radius: var(--radius); box-shadow: var(--shadow); padding: 28px 34px; }
+.nl__k { margin: 0 0 .5em; font: 700 .875rem/1.3 var(--font-head); letter-spacing: .1em; text-transform: uppercase; color: var(--agua); }
+.nl__t { text-wrap: balance; font-weight: 800; font-size: clamp(1.35rem, 3.4vw, 1.625rem); margin-bottom: .5em; }
+.nl__text { margin-bottom: 1.2em; }
+.nl .cform__send { width: auto; padding-inline: 1.8em; }
+.nl .cform__legal { font-size: .875rem; }
+.nl .ext, .nl__ok .ext { margin-left: 6px; vertical-align: -2px; }
+.nl__fail { margin: 14px 0 0; }
+.nl__fail[hidden] { display: none; }
+.nl__fail a { color: inherit; }
+.nl__okt { font-size: 1.25rem; margin-bottom: .5em; }
+.nl__okt:focus, .nl__fail:focus { outline-offset: 4px; }
+.nl__ok p:last-child, .nl__nojs { margin-bottom: 0; }
+@media (max-width: 640px) { .nl { padding: 24px 18px; } .nl .cform__send { width: 100%; } }
