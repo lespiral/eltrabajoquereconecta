@@ -355,6 +355,11 @@
     "page": "elegir-la-vida",
     "text": "Escollir la vida quan el món tremola"
    },
+   "next": {
+    "label": "Pràctica següent:",
+    "page": "las-tres-historias",
+    "text": "Les tres històries que habitem"
+   },
    "more_label": "Per continuar llegint",
    "more": [
     {

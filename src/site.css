@@ -517,6 +517,10 @@ html:not(.js) .js-only { display: none !important; }
 .pg-map__fig svg { display: block; width: 100%; height: auto; max-height: 230px; }
 .pg-map__core { margin: 0 0 .8em; font: 700 .95rem/1.3 var(--font-head); color: var(--agua-fosc); text-align: center; }
 .pg-map__txt { margin: 0; font-size: 1rem; line-height: 1.6; }
+.pg-map__leg { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; list-style: none; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px dashed var(--agua-200); font: 700 .88rem/1.35 var(--font-head); color: var(--blau-900); }
+.pg-map__leg li { display: inline-flex; align-items: center; gap: 8px; min-height: 28px; }
+.pg-map__dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; opacity: .75; }
+.pg-map__dot--1 { background: #01315b; } .pg-map__dot--2 { background: #c9764f; } .pg-map__dot--3 { background: #557e4c; }
 
 /* En resum */
 .pg-sum { padding: 0 0 clamp(24px, 4vw, 44px); background: var(--cream); }
@@ -577,6 +581,11 @@ html:not(.js) .js-only { display: none !important; }
 .pg-scene h3 { font-size: clamp(1.3rem, 2.6vw, 1.7rem); }
 .pg-scene p:last-child { margin: 0; max-width: 62em; font-size: 1.1rem; line-height: 1.75; }
 .pg-signs { margin-top: 0; }
+.pg-scene p { max-width: 62em; margin: 0 0 1em; font-size: 1.1rem; line-height: 1.75; }
+.pg-scene p:last-child { margin: 0; }
+.scard__body .pg-sign__b { margin-top: auto; padding-top: .8em; border-top: 1px solid var(--line); font-size: .98rem; line-height: 1.5; color: var(--agua-fosc); }
+.pg-note--w { margin: clamp(22px, 3vw, 30px) 0 0; background: #fff; }
+.pg-note strong { font-family: var(--font-head); color: var(--blau-900); }
 
 /* Quatre maneres */
 .pg-ways { display: grid; gap: 20px; }
@@ -645,6 +654,11 @@ html:not(.js) .js-only { display: none !important; }
 .pg-pb[hidden] { display: none; }
 .pg-svgt { font: 800 15px/1 var(--font-head); text-anchor: middle; fill: var(--blau-800); letter-spacing: .02em; }
 .pg-dose__core { transition: none; }
+.pg-sp__c, .pg-sp__h { transition: none; }
+.pg-sp__c { stroke: rgba(255,255,255,.55); stroke-width: 1.5; stroke-opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { .pg-sp__c { transition: transform .35s ease; } .pg-sp__h { transition: r .35s ease; } }
+.pg-tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: .9em 0 0; padding: 0; }
+.pg-tags li { padding: .3em .9em; border: 1px solid rgba(255,255,255,.45); border-radius: 999px; font: 700 .85rem/1.4 var(--font-head); color: var(--blau-100); }
 @media (prefers-reduced-motion: no-preference) { .pg-dose__core { transition: r .35s ease; } }
 .pg-psteps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .pg-pstep { padding: 16px 18px; border-radius: 14px; background: rgba(255,255,255,.1); }
@@ -661,6 +675,7 @@ html:not(.js) .js-only { display: none !important; }
 .pg-gesto h3 { font-size: 1.3rem; }
 .pg-gesto p { margin: 0 0 .9em; line-height: 1.65; }
 .pg-gesto .pg-gesto__a { margin: 0; padding-top: .8em; border-top: 1px solid var(--line); color: var(--agua-fosc); }
+.pg-gesto__a strong { font-family: var(--font-head); color: var(--blau-900); }
 
 /* FAQ, cita de cloenda, enllaços */
 .pg-faq { max-width: 780px; margin-top: 8px; }
@@ -675,6 +690,9 @@ html:not(.js) .js-only { display: none !important; }
 .pg-end { padding: clamp(10px, 2vw, 24px) 0 clamp(44px, 6vw, 80px); }
 .pg-end__btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 0 1.6em; max-width: none; }
 .pg-next { text-align: center; margin: -.6em 0 1.8em; max-width: none; }
+.pg-src { max-width: 760px; margin: 0 auto 1.6em; font-size: .98rem; line-height: 1.65; color: var(--muted); text-align: center; }
+.pg-src strong { font-family: var(--font-head); color: var(--blau-900); }
+.pg-next--first { margin: 0 0 1.4em; }
 .pg-more { text-align: center; }
 .pg-more__k { margin: 0 0 .5em; font: 800 .8rem/1.3 var(--font-head); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .pg-more ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; list-style: none; margin: 0; padding: 0; }

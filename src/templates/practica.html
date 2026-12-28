@@ -1,4 +1,4 @@
-{# Pràctiques guiades (docs 96 i 97): la mateixa plantilla serveix per a les dues. L'ordre de les seccions (P.order), els ids, els fons (P.bg)
+{# Pràctiques guiades (docs 96, 97 i 99): la mateixa plantilla serveix per a totes. L'ordre de les seccions (P.order), els ids, els fons (P.bg)
    i els dibuixos (P.map.kind, P.practice.kind, P.lab.m1.kind, P.lab.m2.kind) vénen de les dades: data/pages/<pràctica>.json i data/ca/pages/<pràctica>.json (clau `practice`).
    Tot el contingut és HTML al carregar; el JavaScript (site.js, bloc «Pràctica guiada») només ensenya un pas o una pestanya cada vegada i fa funcionar el cronòmetre.
    Els dibuixos són SVG propis, decoratius (aria-hidden); el text que els acompanya és el contingut real. #}
@@ -35,9 +35,15 @@
       {% for s in P.map.states %}
       <div class="pg-map__panel" data-panel="{{ loop.index0 }}">
         <p class="pg-map__t">{{ s.title }}</p>
-        <p class="pg-map__out">{{ s.outer }}</p>
+        {% if s.outer %}<p class="pg-map__out">{{ s.outer }}</p>{% endif %}
         <div class="pg-map__fig">
-          {% if P.map.kind == 'wall' %}
+          {% if P.map.kind == 'stories' %}
+            {% if loop.first %}
+            <svg viewBox="0 0 400 230" aria-hidden="true" focusable="false"><g fill-opacity=".6"><circle cx="200" cy="82" r="66" fill="#01315b"/><circle cx="162" cy="146" r="66" fill="#c9764f"/><circle cx="238" cy="146" r="66" fill="#557e4c"/></g><circle cx="200" cy="124" r="27" fill="#fff" stroke="#01315b" stroke-width="2.5"/><text class="pg-svgt" x="200" y="129">{{ P.map.labels[0] }}</text></svg>
+            {% else %}
+            <svg viewBox="0 0 400 230" aria-hidden="true" focusable="false"><g fill-opacity=".6"><circle cx="200" cy="40" r="36" fill="#01315b"/><circle cx="64" cy="170" r="36" fill="#c9764f"/><circle cx="336" cy="170" r="36" fill="#557e4c"/></g><circle cx="200" cy="124" r="62" fill="none" stroke="#1d6f7a" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><circle cx="200" cy="124" r="27" fill="#fff" stroke="#01315b" stroke-width="2.5"/><text class="pg-svgt" x="200" y="129">{{ P.map.labels[0] }}</text></svg>
+            {% endif %}
+          {% elif P.map.kind == 'wall' %}
             {% if loop.first %}
             <svg viewBox="0 0 400 230" aria-hidden="true" focusable="false"><path d="M10 34 Q100 8 200 34 T390 34" fill="none" stroke="#e2c668" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><path d="M10 206 Q100 230 200 206 T390 206" fill="none" stroke="#e2c668" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><circle cx="88" cy="118" r="52" fill="#e3f0f1" stroke="#1d6f7a" stroke-width="3"/><circle cx="312" cy="118" r="52" fill="#e4ece0" stroke="#557e4c" stroke-width="3"/><rect x="190" y="48" width="20" height="140" rx="5" fill="#01315b"/><text class="pg-svgt" x="88" y="124">{{ P.map.labels[0] }}</text><text class="pg-svgt" x="312" y="124">{{ P.map.labels[1] }}</text></svg>
             {% else %}
@@ -49,10 +55,15 @@
           <svg viewBox="0 0 400 230" aria-hidden="true" focusable="false"><path d="M10 40 Q100 10 200 40 T390 40" fill="none" stroke="#1d6f7a" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><path d="M10 200 Q100 230 200 200 T390 200" fill="none" stroke="#1d6f7a" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><circle cx="200" cy="103" r="62" fill="#557e4c" fill-opacity=".14" stroke="#557e4c" stroke-width="2" stroke-dasharray="3 5"/><circle cx="200" cy="103" r="40" fill="#557e4c" fill-opacity=".9" stroke="#3d5f35" stroke-width="3"/><circle cx="200" cy="103" r="14" fill="#e2c668"/></svg>
           {% endif %}
         </div>
-        <p class="pg-map__core">{{ s.core }}</p>
+        {% if s.core %}<p class="pg-map__core">{{ s.core }}</p>{% endif %}
         <p class="pg-map__txt"><strong>{{ P.map.what }}</strong> {{ s.text }}</p>
       </div>
       {% endfor %}
+      {% if P.map.legend %}
+      <ul class="pg-map__leg">
+        {% for t in P.map.legend %}<li><span class="pg-map__dot pg-map__dot--{{ loop.index }}" aria-hidden="true"></span>{{ t }}</li>{% endfor %}
+      </ul>
+      {% endif %}
     </div>
   </div>
 </div></header>
@@ -79,7 +90,18 @@
       {% for st in P.practice.steps %}
       <li class="pg-step" id="paso-{{ loop.index }}">
         <figure class="pg-step__fig">
-          {% if P.practice.kind == 'words' %}
+          {% if P.practice.kind == 'stories' %}
+          <svg viewBox="0 0 260 220" aria-hidden="true" focusable="false">
+            {% if loop.index == 1 %}
+            <path d="M30 190 Q130 180 230 190" fill="none" stroke="#557e4c" stroke-width="5" stroke-linecap="round"/><circle cx="105" cy="177" r="8" fill="#557e4c"/><circle cx="155" cy="177" r="8" fill="#557e4c"/>
+            <path d="M130 88 V160" fill="none" stroke="#01315b" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/><circle cx="130" cy="62" r="24" fill="#e2c668" fill-opacity=".5" stroke="#01315b" stroke-width="2.4"/>
+            {% elif loop.index == 2 %}
+            <g fill-opacity=".6"><circle cx="130" cy="82" r="46" fill="#01315b"/><circle cx="96" cy="138" r="46" fill="#c9764f"/><circle cx="164" cy="138" r="46" fill="#557e4c"/></g><circle cx="130" cy="119" r="15" fill="#fff" stroke="#01315b" stroke-width="2.4"/>
+            {% else %}
+            <g fill-opacity=".3"><circle cx="130" cy="70" r="34" fill="#01315b"/><circle cx="84" cy="146" r="34" fill="#c9764f"/></g><circle cx="176" cy="146" r="48" fill="#557e4c" fill-opacity=".6"/><circle cx="176" cy="146" r="62" fill="none" stroke="#1d6f7a" stroke-width="2.4" stroke-dasharray="4 5"/><circle cx="176" cy="146" r="14" fill="#e2c668" stroke="#fff" stroke-width="3"/>
+            {% endif %}
+          </svg>
+          {% elif P.practice.kind == 'words' %}
           <svg viewBox="0 0 260 220" aria-hidden="true" focusable="false">
             <ellipse cx="130" cy="140" rx="112" ry="48" fill="#1d6f7a" fill-opacity=".1" stroke="#1d6f7a" stroke-width="2.4"/>
             {% if loop.index == 1 %}
@@ -100,7 +122,7 @@
             <g{% if loop.index < 3 %} opacity=".2"{% endif %}><circle cx="130" cy="110" r="27" fill="#e2c668" fill-opacity=".35"/><path d="M130 85 C142 102 142 118 130 125 C118 118 118 102 130 85Z" fill="#e2c668" stroke="#01315b" stroke-width="2"/></g>
           </svg>
           {% endif %}
-          <figcaption>{{ st.caption }}</figcaption>
+          {% if st.caption %}<figcaption>{{ st.caption }}</figcaption>{% endif %}
         </figure>
         <div class="pg-step__body">
           <p class="pg-step__k">{{ st.tab }}</p>
@@ -114,12 +136,12 @@
       <button type="button" class="pg-btn pg-btn--text" data-prev>{{ arrow('←') }} {{ P.practice.prev }}</button>
       <button type="button" class="pg-btn pg-btn--navy" data-next>{{ P.practice.next }} {{ arrow('→') }}</button>
     </div>
-    <p class="pg-tolink"><a class="pg-btn pg-btn--sol" href="#minuto" data-tolink>{{ P.practice.to_timer }} {{ arrow('↓') }}</a></p>
+    <p class="pg-tolink"><a class="pg-btn pg-btn--sol" href="#{{ P.timer.id or 'minuto' }}" data-tolink{% if P.practice.to_timer_start %} data-tolink-start{% endif %}>{{ P.practice.to_timer }} {{ arrow('↓') }}</a></p>
   </div>
 
   <p class="pg-note">{{ P.practice.note }}</p>
 
-  <div class="pg-timer" id="minuto" role="group" aria-labelledby="pg-timer-t" data-timer
+  <div class="pg-timer" id="{{ P.timer.id or 'minuto' }}" role="group" aria-labelledby="pg-timer-t" data-timer{% if P.timer.bands %} data-bands="{{ P.timer.bands|join(',') }}"{% endif %}
        data-m0="{{ P.timer.msgs[0] }}" data-m1="{{ P.timer.msgs[1] }}" data-m2="{{ P.timer.msgs[2] }}" data-m3="{{ P.timer.msgs[3] }}" data-m4="{{ P.timer.msgs[4] }}" data-m5="{{ P.timer.msgs[5] }}"
        data-start="{{ P.timer.start }}" data-pause="{{ P.timer.pause }}" data-resume="{{ P.timer.resume }}" data-again="{{ P.timer.again }}">
     <p class="pg-timer__k">{{ P.timer.label }}</p>
@@ -148,13 +170,14 @@
   <div class="pg-scene">
     <p class="pg-scene__k">{{ P.start.scene.label }}</p>
     <h3>{{ P.start.scene.title }}</h3>
-    <p>{{ P.start.scene.text }}</p>
+    {% if P.start.scene.paras %}{% for t in P.start.scene.paras %}<p>{{ t }}</p>{% endfor %}{% else %}<p>{{ P.start.scene.text }}</p>{% endif %}
   </div>
   <ol class="scards pg-signs">
     {% for c in P.start.signs %}
-    <li class="scard"><div class="scard__top"><div class="scard__row"><span class="scard__n" aria-hidden="true">{{ '%02d' % loop.index }}</span></div><h3>{{ c.title }}</h3></div><div class="scard__body"><p>{{ c.text }}</p></div></li>
+    <li class="scard"><div class="scard__top"><div class="scard__row"><span class="scard__n" aria-hidden="true">{{ '%02d' % loop.index }}</span></div><h3>{{ c.title }}</h3></div><div class="scard__body"><p>{{ c.text }}</p>{% if c.body %}<p class="pg-sign__b"><strong>{{ P.start.body_label }}</strong> {{ c.body }}</p>{% endif %}</div></li>
     {% endfor %}
   </ol>
+  {% if P.start.note %}<p class="pg-note pg-note--w"><strong>{{ P.start.note.label }}</strong> {{ P.start.note.text }}</p>{% endif %}
 </div></section>
 {% endmacro %}
 
@@ -167,7 +190,7 @@
   <div class="pg-ways" data-ways>
     <div class="pg-tabs js-only" data-tabs>
       {% for w in P.ways["items"] %}
-      <button type="button" class="pg-tab" id="tab-{{ px }}-{{ loop.index }}" data-i="{{ loop.index0 }}" aria-controls="{{ px }}-{{ loop.index }}"><span class="pg-tab__k">{{ w.tab }}</span><span class="pg-tab__n">{{ w.name }}</span><span class="pg-tab__s">{{ w.short }}</span></button>
+      <button type="button" class="pg-tab" id="tab-{{ px }}-{{ loop.index }}" data-i="{{ loop.index0 }}" aria-controls="{{ px }}-{{ loop.index }}"><span class="pg-tab__k">{{ w.tab }}</span><span class="pg-tab__n">{{ w.name }}</span>{% if w.short %}<span class="pg-tab__s">{{ w.short }}</span>{% endif %}</button>
       {% endfor %}
     </div>
     {% for w in P.ways["items"] %}
@@ -193,7 +216,7 @@
   <p class="pg-lab__lead">{{ P.lab.lead }}</p>
   <div class="pg-lab__grid">
 
-    <div class="pg-model" data-presence>
+    <div class="pg-model" data-presence{% if P.lab.m1.cuts %} data-cuts="{{ P.lab.m1.cuts|join(',') }}"{% endif %}{% if P.lab.m1.fmt %} data-fmt="{{ P.lab.m1.fmt }}"{% endif %}>
       <p class="pg-model__k">{{ P.lab.m1.kicker }}</p>
       <h3>{{ P.lab.m1.title }}</h3>
       <p class="pg-model__d">{{ P.lab.m1.text }}</p>
@@ -201,24 +224,27 @@
         <figure class="pg-pres">
           {% if P.lab.m1.kind == 'dose' %}
           <svg viewBox="0 0 300 250" aria-hidden="true" focusable="false"><circle class="pg-dose__core" cx="150" cy="125" r="59" fill="#b9d4ad" fill-opacity=".45" stroke="#b9d4ad" stroke-width="2"/><circle class="pg-dose__ring" cx="150" cy="125" r="82" fill="none" stroke="#e2c668" stroke-width="8" stroke-dasharray="10 6"/><circle cx="150" cy="125" r="14" fill="#fff"/></svg>
+          {% elif P.lab.m1.kind == 'space' %}
+          <svg viewBox="0 0 300 250" aria-hidden="true" focusable="false"><circle class="pg-sp__h" cx="150" cy="125" r="40" fill="none" stroke="#e2c668" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><g fill-opacity=".6"><circle class="pg-sp__c" data-ax="0" data-ay="-1" cx="150" cy="125" r="62" fill="#01315b"/><circle class="pg-sp__c" data-ax="-0.866" data-ay="0.5" cx="150" cy="125" r="62" fill="#c9764f"/><circle class="pg-sp__c" data-ax="0.866" data-ay="0.5" cx="150" cy="125" r="62" fill="#557e4c"/></g><circle cx="150" cy="125" r="13" fill="#fff"/></svg>
           {% else %}
           <svg viewBox="0 0 300 250" aria-hidden="true" focusable="false"><circle class="pg-pres__f" cx="150" cy="125" r="74" fill="#557e4c" fill-opacity=".3" stroke="#b9d4ad" stroke-width="2"/><circle class="pg-pres__a" cx="150" cy="125" r="79" fill="none" stroke="#e2c668" stroke-width="9" stroke-dasharray="8 5"/><circle cx="150" cy="125" r="18" fill="#fff"/></svg>
           {% endif %}
         </figure>
         <div class="pg-model__ctl">
           <div class="pg-range js-only">
-            <label for="pg-cap">{{ P.lab.m1.label }}: <output data-out for="pg-cap">50 %</output></label>
-            <input type="range" id="pg-cap" min="0" max="100" step="1" value="50" data-range>
+            <label for="pg-cap">{{ P.lab.m1.label }}: <output data-out for="pg-cap">{% if P.lab.m1.fmt %}{{ P.lab.m1.fmt|replace('{n}', P.lab.m1.value or 50) }}{% else %}50 %{% endif %}</output></label>
+            <input type="range" id="pg-cap" min="0" max="100" step="1" value="{{ P.lab.m1.value or 50 }}" data-range>
             <p class="pg-range__ends"><span>{{ P.lab.m1.min }}</span><span>{{ P.lab.m1.max }}</span></p>
           </div>
           <ol class="pg-states">
             {% for s in P.lab.m1.states %}
             <li class="pg-state" data-state="{{ loop.index0 }}" data-name="{{ s.name }}"{% if loop.index0 == 1 %} data-initial{% endif %}>
-              <p class="pg-state__range">{{ s.range }}</p>
+              {% if s.range %}<p class="pg-state__range">{{ s.range }}</p>{% endif %}
               <h4>{{ s.name }}</h4>
-              <p><span class="pg-state__k">{{ P.lab.m1.breath }}:</span> {{ s.breath }}</p>
-              <p><span class="pg-state__k">{{ P.lab.m1.response }}:</span> {{ s.response }}</p>
-              <p class="pg-state__cap">{{ s.drawing }}</p>
+              {% if s.text %}<p>{{ s.text }}</p>{% endif %}
+              {% if s.breath %}<p><span class="pg-state__k">{{ P.lab.m1.breath }}:</span> {{ s.breath }}</p>{% endif %}
+              {% if s.response %}<p><span class="pg-state__k">{{ P.lab.m1.response }}:</span> {{ s.response }}</p>{% endif %}
+              {% if s.drawing %}<p class="pg-state__cap">{{ s.drawing }}</p>{% endif %}
             </li>
             {% endfor %}
           </ol>
@@ -231,7 +257,9 @@
       <h3>{{ P.lab.m2.title }}</h3>
       <div class="pg-model__vis pg-model__vis--col">
         <figure class="pg-pend" data-pend-fig>
-          {% if P.lab.m2.kind == 'words' %}
+          {% if P.lab.m2.kind == 'tags' %}
+          <svg viewBox="0 0 460 200" aria-hidden="true" focusable="false"><path d="M110 100 C180 40 280 160 350 100" fill="none" stroke="#b9d4ad" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><g class="pg-pend__p" data-pole="0"><circle cx="110" cy="104" r="30" fill="#e2c668" fill-opacity=".22" stroke="#e2c668" stroke-width="3"/><g stroke="#e2c668" stroke-width="3" stroke-linecap="round" fill="none"><path d="M52 104 H70 M64 98 L70 104 L64 110"/><path d="M168 104 H150 M156 98 L150 104 L156 110"/></g></g><g class="pg-pend__p" data-pole="1"><ellipse cx="350" cy="96" rx="40" ry="62" fill="#557e4c" fill-opacity=".3" stroke="#b9d4ad" stroke-width="3"/><circle cx="350" cy="96" r="76" fill="none" stroke="#b9d4ad" stroke-width="2" stroke-dasharray="4 6" opacity=".5"/><path d="M350 128 V60 M342 68 L350 60 L358 68" fill="none" stroke="#b9d4ad" stroke-width="3" stroke-linecap="round"/></g><circle class="pg-pend__dot" cx="110" cy="174" r="9" fill="#fff" stroke="#1d6f7a" stroke-width="3"/></svg>
+          {% elif P.lab.m2.kind == 'words' %}
           <svg viewBox="0 0 460 200" aria-hidden="true" focusable="false"><path d="M110 100 C180 40 280 160 350 100" fill="none" stroke="#b9d4ad" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><g class="pg-pend__p" data-pole="0"><circle cx="110" cy="100" r="64" fill="none" stroke="#e2c668" stroke-width="2" stroke-dasharray="4 6" opacity=".5"/><circle cx="110" cy="100" r="46" fill="#e2c668" fill-opacity=".22" stroke="#e2c668" stroke-width="3"/></g><g class="pg-pend__p" data-pole="1"><circle cx="350" cy="100" r="78" fill="none" stroke="#b9d4ad" stroke-width="2" stroke-dasharray="4 6" opacity=".5"/><circle cx="350" cy="100" r="56" fill="#557e4c" fill-opacity=".3" stroke="#b9d4ad" stroke-width="3"/></g><circle class="pg-pend__dot" cx="110" cy="174" r="9" fill="#fff" stroke="#1d6f7a" stroke-width="3"/></svg>
           {% else %}
           <svg viewBox="0 0 460 200" aria-hidden="true" focusable="false"><path d="M110 100 C180 40 280 160 350 100" fill="none" stroke="#b9d4ad" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><g class="pg-pend__p" data-pole="0"><circle cx="110" cy="100" r="50" fill="#e2c668" fill-opacity=".22" stroke="#e2c668" stroke-width="3"/></g><g class="pg-pend__p" data-pole="1"><circle cx="350" cy="100" r="50" fill="#557e4c" fill-opacity=".3" stroke="#b9d4ad" stroke-width="3"/></g><circle class="pg-pend__dot" cx="110" cy="174" r="9" fill="#fff" stroke="#1d6f7a" stroke-width="3"/></svg>
@@ -245,9 +273,10 @@
         <ol class="pg-psteps">
           {% for s in P.lab.m2.steps %}
           <li class="pg-pstep" data-i="{{ loop.index0 }}">
-            <p class="pg-pstep__k">{{ s.kicker }}</p>
+            {% if s.kicker %}<p class="pg-pstep__k">{{ s.kicker }}</p>{% endif %}
             <h4>{{ s.title }}</h4>
             <p>{{ s.text }}</p>
+            {% if s.tags %}<ul class="pg-tags">{% for t in s.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
           </li>
           {% endfor %}
         </ol>
@@ -269,7 +298,7 @@
       <p class="pg-gesto__k"><span class="pg-gesto__n" aria-hidden="true">{{ '%02d' % loop.index }}</span> {{ g.kicker }}</p>
       <h3>{{ g.title }}</h3>
       <p>{{ g.text }}</p>
-      <p class="pg-gesto__a"><em>{{ g.anchor }}</em></p>
+      {% if g.gesture %}<p class="pg-gesto__a"><strong>{{ P.daily.gesture_label }}</strong> {{ g.gesture }}</p>{% else %}<p class="pg-gesto__a"><em>{{ g.anchor }}</em></p>{% endif %}
     </li>
     {% endfor %}
   </ol>
@@ -279,7 +308,7 @@
 {# ───── Preguntes freqüents (el text visible és el mateix del JSON-LD) ───── #}
 {% macro m_faq(P) %}
 <section class="pg-sec pg-sec--{{ BG.get('faq', 'white') }}" id="preguntas-frecuentes"><div class="pg-in pg-in--text">
-  {{ ttl(P.faq.title) }}
+  {{ ttl(P.faq.title, P.faq.kicker) }}
   <div class="pg-faq">
     {% for f in P.faq["items"] %}
     <div class="pg-faq__i">
@@ -299,8 +328,11 @@
 </div></section>
 {{ section(care, aroot) }}
 <section class="pg-end"><div class="pg-in pg-in--text">
+  {% if P.close.source %}<p class="pg-src"><strong>{{ P.close.source.label }}:</strong> {{ P.close.source.text }}</p>{% endif %}
+  {% set nextlinks %}{% for l in [P.close.prev, P.close.next] if l %}<p class="pg-next{% if P.close.link_first %} pg-next--first{% endif %}">{{ l.label }} <a href="{{ aroot }}{{ pp[l.page] }}">{{ l.text }}</a></p>{% endfor %}{% endset %}
+  {% if P.close.link_first %}{{ nextlinks }}{% endif %}
   <p class="pg-end__btns"><a class="pg-btn pg-btn--navy" href="{{ aroot }}{{ pp['espiral'] }}">{{ P.close.to_spiral }}</a> <a class="pg-btn pg-btn--line" href="{{ aroot }}{{ library_href }}">{{ P.close.to_resources }}</a></p>
-  {% for l in [P.close.prev, P.close.next] if l %}<p class="pg-next">{{ l.label }} <a href="{{ aroot }}{{ pp[l.page] }}">{{ l.text }}</a></p>{% endfor %}
+  {% if not P.close.link_first %}{{ nextlinks }}{% endif %}
   <nav class="pg-more" aria-label="{{ P.close.more_label }}">
     <p class="pg-more__k">{{ P.close.more_label }}</p>
     <ul>
@@ -312,7 +344,7 @@
 
 <article class="pg">
 {{ m_head(P) }}
-{{ m_summary(P) }}
+{% if P.summary %}{{ m_summary(P) }}{% endif %}
 {% for b in ORDER %}
 {% if b == 'practice' %}{{ m_practice(P) }}
 {% elif b == 'start' %}{{ m_start(P) }}

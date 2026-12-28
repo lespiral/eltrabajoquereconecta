@@ -203,6 +203,22 @@
             ],
             "alt": "Mujer de unos cuarenta y cinco años, de pie en una cocina pequeña por la noche, con el móvil en la mano y la mirada perdida hacia la ventana"
           }
+        },
+        {
+          "page": "las-tres-historias",
+          "label": "Práctica guiada · Pausa de 1 minuto",
+          "title": "Las tres historias que habitamos",
+          "text": "Una práctica para reconocer desde qué historia estás mirando el mundo y cómo se nota en el cuerpo.",
+          "badge": "Sesión 3",
+          "link": "Hacer la práctica",
+          "photo": {
+            "src": "practicas/las-tres-historias",
+            "widths": [
+              600,
+              1200
+            ],
+            "alt": "Tres círculos que se cruzan: las tres historias"
+          }
         }
       ]
     },

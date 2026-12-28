@@ -190,6 +190,22 @@
             ],
             "alt": "Dona d'uns quaranta-cinc anys, dempeus en una cuina petita de nit, amb el mòbil a la mà i la mirada perduda cap a la finestra"
           }
+        },
+        {
+          "page": "las-tres-historias",
+          "label": "Pràctica guiada · Pausa d'1 minut",
+          "title": "Les tres històries que habitem",
+          "text": "Una pràctica per reconèixer des de quina història estàs mirant el món i com es nota al cos.",
+          "badge": "Sessió 3",
+          "link": "Fer la pràctica",
+          "photo": {
+            "src": "practicas/las-tres-historias",
+            "widths": [
+              600,
+              1200
+            ],
+            "alt": "Tres cercles que es creuen: les tres històries"
+          }
         }
       ]
     },

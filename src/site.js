@@ -209,11 +209,20 @@
   qsa(document, "[data-presence]").forEach(function (root) {
     var range = qs(root, "[data-range]"), out = qs(root, "[data-out]"), states = qsa(root, ".pg-state");
     var field = qs(root, ".pg-pres__f"), arm = qs(root, ".pg-pres__a"), core = qs(root, ".pg-dose__core"), ring = qs(root, ".pg-dose__ring");
+    var circles = qsa(root, ".pg-sp__c"), halo = qs(root, ".pg-sp__h");
+    var cuts = root.dataset.cuts ? root.dataset.cuts.split(",").map(Number) : null, fmt = root.dataset.fmt || "";   /* pràctica 3: talls 0-29 / 30-67 / 68-100 i text «N% d'espai» */
     function upd() {
-      var v = +range.value, i = v < 30 ? 0 : (v <= 70 ? 1 : 2);
-      out.textContent = v + " %";
-      range.setAttribute("aria-valuetext", v + " %, " + states[i].getAttribute("data-name"));
+      var v = +range.value, i = cuts ? (v < cuts[0] ? 0 : (v < cuts[1] ? 1 : 2)) : (v < 30 ? 0 : (v <= 70 ? 1 : 2));
+      var shown = fmt ? fmt.replace("{n}", v) : v + " %";
+      out.textContent = shown;
+      range.setAttribute("aria-valuetext", shown + ", " + states[i].getAttribute("data-name"));
       states.forEach(function (s, k) { s.hidden = k !== i; });
+      if (circles.length) {   /* pràctica 3: les tres veus se separen del centre i el halo de l'espai creix */
+        var d = 6 + v * 0.62;
+        circles.forEach(function (c) { c.style.transform = "translate(" + (c.getAttribute("data-ax") * d).toFixed(1) + "px," + (c.getAttribute("data-ay") * d).toFixed(1) + "px)"; });
+        if (halo) halo.setAttribute("r", (18 + v * 0.9).toFixed(1));
+        return;
+      }
       if (core && ring) {   /* pràctica 2: el cercle del cor creix; l'anell (límit) queda fix i s'afluixa quan el cor el desborda */
         core.setAttribute("r", (14 + v * 0.9).toFixed(1));
         ring.setAttribute("stroke-dasharray", i === 0 ? "none" : (i === 1 ? "10 6" : "4 14"));
@@ -268,7 +277,8 @@
     var M = [root.dataset.m0, root.dataset.m1, root.dataset.m2, root.dataset.m3, root.dataset.m4, root.dataset.m5];
     var state = "idle", elapsed = 0, t0 = 0, tick = null, band = 0, shown = 60;
     function remaining() { return Math.max(0, Math.ceil((TOTAL - elapsed) / 1000)); }
-    function bandOf(r) { return r === 0 ? 5 : (r >= 47 ? 1 : (r >= 32 ? 2 : (r >= 17 ? 3 : 4))); }
+    var B = root.dataset.bands ? root.dataset.bands.split(",").map(Number) : [47, 32, 17];   /* pràctica 3: 60-46, 45-31, 30-16, 15-1 */
+    function bandOf(r) { return r === 0 ? 5 : (r >= B[0] ? 1 : (r >= B[1] ? 2 : (r >= B[2] ? 3 : 4))); }
     function paint() {
       var r = remaining();
       if (r !== shown) { shown = r; secEl.textContent = r; }
@@ -276,7 +286,7 @@
       var b = state === "idle" ? 0 : bandOf(r);
       if (b !== band) { band = b; if (msgEl.textContent !== M[b]) msgEl.textContent = M[b]; }
     }
-    function label() { go.textContent = state === "running" ? L.pause : (state === "paused" ? L.resume : (state === "done" ? L.again : L.start)); }
+    function label() { root.setAttribute("data-state", state); go.textContent = state === "running" ? L.pause : (state === "paused" ? L.resume : (state === "done" ? L.again : L.start)); }
     function stop() { if (tick) { clearInterval(tick); tick = null; } }
     function run() {
       state = "running"; t0 = performance.now() - elapsed;
@@ -297,6 +307,14 @@
     });
     reset.addEventListener("click", init);
     init();
+  });
+
+  /* Pràctica 3: l'enllaç «Anar a la pausa» del darrer pas porta a la pausa i, si encara no ha començat, en posa en marxa el compte enrere */
+  qsa(document, "[data-tolink-start]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      var t = document.getElementById((a.getAttribute("href") || "").slice(1)), g = t && qs(t, "[data-go]");
+      if (g && t.getAttribute("data-state") === "idle") g.click();
+    });
   });
 })();
 

@@ -355,6 +355,11 @@
     "page": "elegir-la-vida",
     "text": "Elegir la vida cuando el mundo tiembla"
    },
+   "next": {
+    "label": "Siguiente práctica:",
+    "page": "las-tres-historias",
+    "text": "Las tres historias que habitamos"
+   },
    "more_label": "Para seguir leyendo",
    "more": [
     {
