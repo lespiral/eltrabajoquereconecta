@@ -9,7 +9,7 @@
 {% macro dedication(aroot) %}
 {% set d = site.series.dedication %}
 <aside class="dedica">
-  <figure class="dedica__fig"><img src="{{ aroot }}assets/img/{{ d.file }}" alt="{{ d.caption }}" width="{{ d.w }}" height="{{ d.h }}" loading="lazy"><figcaption>{{ d.caption }}</figcaption></figure>
+  <figure class="dedica__fig"><img src="{{ aroot }}assets/img/{{ d.file }}" alt="{{ d.caption }}" width="{{ d.w }}" height="{{ d.h }}" loading="lazy"><figcaption><a href="{{ d.link }}" target="_blank" rel="noopener">{{ d.caption }}</a></figcaption></figure>
   <p>{{ d.text }}</p>
 </aside>
 {% endmacro %}
