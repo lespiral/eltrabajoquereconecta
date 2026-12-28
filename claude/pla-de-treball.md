@@ -329,3 +329,4 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Codi: `site.series` a site.json (es, ca); `_serie.html`, `serie.html`; cos d'article amb enllaços [text](url), `figure` i `sign`; les pàgines noindex no surten a hreflang, sitemap, feed ni llms.
 - En publicar: posar la data real a `date`, build, passar a main; sol·licitar indexació a Search Console de les 2 URL catalanes; targeta per a Elara.
 - 28/12 (08:49, publicat): títol sense cometes a «inconscient/inconsciente» (també miniatures og, retocades); dedicatòria: Mario Gutiérrez (abans, per error, Salvador), peu de foto enllaçat a essex.ac.uk. Els textos v4 de Drive encara tenen el nom i les cometes antigues.
+- 28/12 (10:02, publicat): peu de foto «Mario Gutiérrez-Roig» i, al paràgraf dels sistemes, enllaç a elarasocial.com i frase nova sobre Elara Social (es, ca).
