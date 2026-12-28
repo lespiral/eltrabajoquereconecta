@@ -6,8 +6,8 @@
     "metode"
   ],
   "kicker": "Esperança Activa",
-  "description": "Què és l'Esperança Activa: una pràctica per mirar de front el que ens preocupa i triar un pas, amb propostes d'Elara Social per viure-ho acompanyat.",
-  "h1": "Mirar de front el que ens preocupa i triar un pas",
+  "description": "Què és l'Esperança Activa: una pràctica per mirar de cara el que ens preocupa i triar un pas, amb propostes d'Elara Social per viure-ho acompanyat.",
+  "h1": "Mirar de cara el que ens preocupa i triar un pas",
   "lead": "L'Esperança Activa no és optimisme ni un estat d'ànim: és una pràctica que es construeix amb passos reals.",
   "sections": [
     {
@@ -16,7 +16,7 @@
       "label": "Per començar",
       "title": "Què és l'Esperança Activa",
       "paragraphs": [
-        "Davant d'una època que a vegades ens demana massa, les defenses poden anestesiar-nos. Joanna Macy va advertir que un dels majors perills és ==la insensibilització i la incapacitat de respondre==. L'Esperança Activa és el contrari: ==prendre consciència, reconèixer la gravetat i triar actuar==."
+        "Davant d'una època que a vegades ens demana massa, les defenses poden anestesiar-nos. Joanna Macy va advertir que un dels perills més grans és ==la insensibilització i la incapacitat de respondre==. L'Esperança Activa és el contrari: ==prendre consciència, reconèixer la gravetat i triar actuar==."
       ],
       "left": {
         "icon": "hourglass",
