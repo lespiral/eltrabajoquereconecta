@@ -390,3 +390,9 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - DNS iguals (SOA 2026121500: zona tocada el 15/12 sense canviar registres); caducitat 14/02/2028 (RDAP). Nou al protocol: servei del formulari (Google Apps Script) i Brevo com a serveis externs.
 - Avís que continua: https://eltreballquereconnecta.cat/ dona error de certificat (ERR_CERT_AUTHORITY_INVALID); l'Aleix ho ha de mirar a SWPanel (el .cat es manté).
 - Truc: el script `fer_protocol.py` (a /home/claude/work/scripts, no al repositori) parteix del protocol anterior i en canvia els apartats; la comprovació en directe fa fetch dels fitxers des del navegador i en compara el SHA-256.
+
+## El .cat: certificat i redirecció revisats a SWPanel (29/12/2026, només lectura, res canviat)
+- eltreballquereconnecta.cat: actiu, caduca 14/02/2028, autorenovació activada, bloquejat contra trasllats. NS dns1/dns2.swpanel.com. Servei EM501 «Hosting Redirect Free» (creat 14/02/2025, renovació 10/12/2027) amb la redirecció DEFINIDA a https://eltrabajoquereconecta.com/ca/ (sense «frame»).
+- Línia de temps: «S'ha suspès el domini» el 19/12/2026 7:30 i «S'ha activat el domini» el 20/12/2026 22:25 (motiu: Per confirmar).
+- Causa de l'error de certificat: el domini no té cap certificat. Carteres de certificats SSL de SWPanel buida; el servei no ofereix millores (cap opció d'HTTPS); crt.sh no mostra cap certificat emès mai per a aquest nom. Per això https://eltreballquereconnecta.cat/ falla abans de redirigir. La redirecció per http:// no s'ha pogut provar (el navegador integrat bloqueja http).
+- Opcions proposades a l'Aleix (cap aplicada): no promocionar mai l'adreça amb https; preguntar al suport d'SW Hosting si Redirect Free admet HTTPS; si no, servei d'allotjament amb Let's Encrypt (Smart Hosting Free v2, preu: Per confirmar) amb una redirecció a .htaccess, o passar els DNS del .cat a Cloudflare (redirecció 301 amb HTTPS). Qualsevol canvi, només amb l'OK de l'Aleix.
