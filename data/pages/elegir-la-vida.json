@@ -8,7 +8,7 @@
   "og_type": "article",
   "description": "Ejercicio breve de presencia en 3 pasos y 1 minuto para volver al cuerpo cuando las noticias y el cansancio pesan. Con la guía de Aleix Boronat.",
   "published": "2026-12-13",
-  "modified": "2026-12-13",
+  "modified": "2026-12-30",
   "og": {
     "file": "practicas/elegir-la-vida-og.jpg",
     "alt": "Mujer de unos cincuenta años esperando en una parada de autobús, con el móvil en la mano y la mirada baja, en una avenida con plátanos de sombra"
@@ -23,10 +23,6 @@
     "buttons": {
       "start": "Empezar la práctica",
       "timer": "Pausa de 1 minuto"
-    },
-    "summary": {
-      "label": "En resumen",
-      "text": "Una práctica guiada de tres pasos y una pausa final de un minuto para notar el cansancio y volver al cuerpo. Se puede hacer sentada, de pie o en la parada del autobús, a tu ritmo."
     },
     "map": {
       "label": "Mapa interior",
@@ -104,7 +100,7 @@
       "scene": {
         "label": "Escena cotidiana · Un martes cualquiera",
         "title": "La presión bajo la superficie, en el vagón de metro",
-        "text": "Son las ocho de la mañana en la estación. Mientras esperas el metro con el café tibio en la mano, deslizas el dedo por la pantalla: titulares sobre la sequía, conflictos lejanos y la subida del alquiler en el barrio. Llegas a la oficina, saludas con una sonrisa automática y contestas veinte correos seguidos. Aparentemente todo funciona. Pero a media mañana notas los hombros subidos hasta las orejas, una respiración corta que no baja del pecho y una irritación sorda cuando alguien te pregunta \"¿Cómo estás?\". Detrás hay algo más que falta de sueño: el peso mudo de intentar aparentar que todo sigue igual mientras tu cuerpo percibe que el suelo se mueve."
+        "text": "Imagina que son las ocho de la mañana en la estación. Mientras esperas el metro, deslizas el dedo por la pantalla del móvil: titulares sobre la sequía, conflictos lejanos, una ola reaccionaria que avanza en todo el mundo y la subida imparable del precio del alquiler. Llegas a la oficina, saludas con una sonrisa automática y contestas veinte correos seguidos. Aparentemente todo funciona, pero a media mañana notas los hombros subidos hasta las orejas, una respiración corta que no baja del pecho y una cierta irritación cuando alguien te pregunta \"¿Cómo estás?\". Detrás hay algo más que falta de sueño: el peso mudo de intentar aparentar que todo sigue igual mientras tu cuerpo percibe que el mundo se desmorona."
       },
       "signs": [
         {
@@ -128,7 +124,7 @@
     "ways": {
       "kicker": "Cuatro maneras de desconectar",
       "title": "Cuatro maneras sutiles de no elegir la vida",
-      "lead": "Cuando la realidad pesa demasiado, activamos mecanismos de supervivencia: escudos antiguos que durante mucho tiempo nos han cuidado. Selecciona cada una de las cuatro para reconocerla y descubrir un gesto para probar.",
+      "lead": "Cuando la realidad pesa demasiado, activamos mecanismos de supervivencia: escudos antiguos que durante mucho tiempo nos han cuidado.",
       "q_label": "Pregunta brújula para hacerte hoy",
       "s_label": "Cómo se ve en la calle",
       "g_label": "Un gesto para probar",
@@ -177,7 +173,8 @@
           "street": "El sábado por la mañana, en lugar de descansar, empiezas a limpiar armarios compulsivamente, a contestar mensajes de trabajo y a organizar la semana siguiente con una sensación de alerta constante en el pecho.",
           "gesture": "Date cinco minutos sentado en una silla, sin hacer nada, para observar el impulso de levantarte y comprobar que no pasa nada grave si paras un rato."
         }
-      ]
+      ],
+      "hint": "Selecciona cada una de las cuatro para reconocerla y descubrir un gesto para probar."
     },
     "lab": {
       "kicker": "Un laboratorio para jugar",
@@ -270,14 +267,6 @@
       "title": "Preguntas frecuentes sobre esta práctica",
       "items": [
         {
-          "q": "¿Qué es esta práctica guiada?",
-          "a": "Es un ejercicio breve de presencia en tres pasos, con una pausa final de un minuto. Sirve para notar el cansancio que arrastramos y volver al cuerpo cuando las noticias y el ritmo diario pesan."
-        },
-        {
-          "q": "¿Cuánto dura y cómo se hace?",
-          "a": "Lleva unos minutos: lees los tres pasos a tu ritmo y terminas con un minuto cronometrado. Puedes hacerla sentada, de pie o esperando el autobús, a solas o en grupo."
-        },
-        {
           "q": "¿Qué hago si notar el cuerpo me resulta incómodo?",
           "a": "Abre los ojos, mira a tu alrededor o apoya los pies con más fuerza. Puedes parar cuando quieras y retomarla otro día."
         },
@@ -336,6 +325,20 @@
           "page": "contacto",
           "label": "Contacto"
         }
+      ]
+    },
+    "intro": {
+      "title": "¿De qué hablamos cuando hablamos de elegir la vida?",
+      "paras": [
+        "Cada vez más, con los tiempos que corren, oímos decir a muchas personas que, aunque siguen haciendo todo lo que toca hacer en su día a día, preparar la comida o ir a trabajar, por debajo sienten una inquietud que les cuesta definir.",
+        "Quizá es una presión en el pecho o un cansancio que no se explican del todo. Y es que la crisis climática, las fracturas sociales y la avalancha de noticias que recibimos cada día a través del móvil, en un mundo cada vez más incierto, no se quedan en la cabeza: también nos cambian la respiración y la manera de esperar el futuro.",
+        "El Trabajo que Reconecta acompaña todo esto. Es una propuesta que Joanna Macy desarrolló durante décadas para poder mirar lo que pasa en el mundo y seguir presentes, sin desconectarnos.",
+        "Suele hacerse en grupo, en comunidad, y sigue un recorrido llamado la Espiral: partir de la gratitud, honrar el dolor por el mundo, ver con nuevos ojos e ir hacia delante.",
+        "Para empezar a explorarla, hoy podemos hacernos una pregunta: ¿qué quiere decir hoy elegir la vida?",
+        "Empezaremos esta serie de recursos que ponemos a vuestro alcance con un gesto aparentemente sencillo: dejar que lo que pasa nos importe sin endurecernos ni hundirnos.",
+        "El Trabajo que Reconecta no pide optimismo ni heroicidades. Pide, como pequeño primer paso, tomar conciencia de cómo, a menudo, nos aceleramos, nos distraemos o nos cerramos para protegernos.",
+        "Esta práctica que hoy te propongo solo abre la puerta: antes de entenderlo todo, te propone llegar, hacerte presente en la respiración, en el cuerpo y en la pregunta.",
+        "Más abajo tienes tres pasos y una pausa de un minuto para probarlo. Empecemos."
       ]
     }
   }

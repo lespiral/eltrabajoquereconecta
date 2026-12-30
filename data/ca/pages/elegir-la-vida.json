@@ -8,7 +8,7 @@
   "og_type": "article",
   "description": "Exercici breu de presència en 3 passos i 1 minut per tornar al cos quan les notícies i el cansament pesen. Amb la guia d'Aleix Boronat.",
   "published": "2026-12-13",
-  "modified": "2026-12-13",
+  "modified": "2026-12-30",
   "og": {
     "file": "practicas/elegir-la-vida-og.jpg",
     "alt": "Dona d'uns cinquanta anys esperant en una parada d'autobús, amb el mòbil a la mà i la mirada baixa, en una avinguda amb plàtans d'ombra"
@@ -23,10 +23,6 @@
     "buttons": {
       "start": "Començar la pràctica",
       "timer": "Pausa d'1 minut"
-    },
-    "summary": {
-      "label": "En resum",
-      "text": "Una pràctica guiada de tres passos i una pausa final d'un minut per notar el cansament i tornar al cos. Es pot fer asseguda, dempeus o a la parada de l'autobús, al teu ritme."
     },
     "map": {
       "label": "Mapa interior",
@@ -104,7 +100,7 @@
       "scene": {
         "label": "Escena quotidiana · Un dimarts qualsevol",
         "title": "La pressió sota la superfície, al vagó de metro",
-        "text": "Són les vuit del matí a l'estació. Mentre esperes el metro amb el cafè tebi a la mà, llisques el dit per la pantalla: titulars sobre la sequera, conflictes llunyans i la pujada del lloguer al barri. Arribes a l'oficina, saludes amb un somriure automàtic i contestes vint correus seguits. Aparentment tot funciona. Però a mitja matinada notes les espatlles pujades fins a les orelles, una respiració curta que no baixa del pit i una irritació sorda quan algú et pregunta \"Com estàs?\". Hi ha alguna cosa més que manca de son: el pes mut d'intentar aparentar que tot continua igual mentre el teu cos percep que el terra es mou."
+        "text": "Imagina que són les vuit del matí a l'estació. Mentre esperes el metro, llisques el dit per la pantalla del mòbil: titulars sobre la sequera, conflictes llunyans, una onada reaccionària que avança a tot el món i la pujada imparable del preu del lloguer. Arribes a l'oficina, saludes amb un somriure automàtic i contestes vint correus seguits. Aparentment tot funciona, però a mig matí notes les espatlles pujades fins a les orelles, una respiració curta que no baixa del pit i una certa irritació quan algú et pregunta \"Com estàs?\". Al darrere hi ha alguna cosa més que manca de son: el pes mut d'intentar aparentar que tot continua igual mentre el teu cos percep que el món s'ensorra."
       },
       "signs": [
         {
@@ -128,7 +124,7 @@
     "ways": {
       "kicker": "Quatre maneres de desconnectar",
       "title": "Quatre maneres subtils de no escollir la vida",
-      "lead": "Quan la realitat pesa massa, activem mecanismes de supervivència: escuts antics que durant molt de temps ens han cuidat. Selecciona cada una de les quatre per reconèixer-la i descobrir un gest per provar.",
+      "lead": "Quan la realitat pesa massa, activem mecanismes de supervivència: escuts antics que durant molt de temps ens han cuidat.",
       "q_label": "Pregunta brúixola per fer-te avui",
       "s_label": "Com es veu al carrer",
       "g_label": "Un gest per provar",
@@ -177,7 +173,8 @@
           "street": "El dissabte al matí, en lloc de descansar, comences a netejar armaris compulsivament, a contestar missatges de feina i a organitzar la setmana següent amb una sensació d'alerta constant al pit.",
           "gesture": "Dona't cinc minuts assegut en una cadira, sense fer res, per observar l'impuls d'aixecar-te i comprovar que no passa res greu si pares una estona."
         }
-      ]
+      ],
+      "hint": "Selecciona cada una de les quatre per reconèixer-la i descobrir un gest per provar."
     },
     "lab": {
       "kicker": "Un laboratori per jugar",
@@ -270,14 +267,6 @@
       "title": "Preguntes freqüents sobre aquesta pràctica",
       "items": [
         {
-          "q": "Què és aquesta pràctica guiada?",
-          "a": "És un exercici breu de presència en tres passos, amb una pausa final d'un minut. Serveix per notar el cansament que arrosseguem i tornar al cos quan les notícies i el ritme diari pesen."
-        },
-        {
-          "q": "Quant dura i com es fa?",
-          "a": "Són uns quants minuts: llegeixes els tres passos al teu ritme i acabes amb un minut cronometrat. Pots fer-la asseguda, dempeus o esperant l'autobús, sola o en grup."
-        },
-        {
           "q": "Què faig si notar el cos em resulta incòmode?",
           "a": "Obre els ulls, mira al teu voltant o recolza els peus amb més força. Pots parar quan vulguis i reprendre-la un altre dia."
         },
@@ -336,6 +325,20 @@
           "page": "contacto",
           "label": "Contacte"
         }
+      ]
+    },
+    "intro": {
+      "title": "De què parlem quan parlem de triar la vida?",
+      "paras": [
+        "Cada vegada, amb els temps que corren, és més comú sentir les persones dir que, malgrat que continuen fent tot el que toca fer en el seu dia a dia, preparar el dinar o anar a treballar, per sota senten una inquietud que els costa de definir.",
+        "Potser és una pressió al pit o un cansament que no s'expliquen del tot. I és que la crisi climàtica, les fractures socials i l'allau de notícies que rebem cada dia a través del mòbil, en un món cada vegada més incert, no es queden al cap: també ens canvien la respiració i la manera d'esperar el futur.",
+        "El Treball que Reconnecta acompanya tot això. És una proposta que Joanna Macy va desenvolupar durant dècades per poder mirar el que passa al món i continuar-hi presents, sense desconnectar-nos-en.",
+        "S'acostuma a fer en grup, en comunitat, i segueix un recorregut anomenat l'Espiral: partir de la gratitud, honrar el dolor pel món, veure amb nous ulls i anar endavant.",
+        "Per a començar a explorar-la, avui ens podem fer una pregunta: què vol dir avui triar la vida?",
+        "Començarem aquesta sèrie de recursos que posem al vostre abast amb un gest aparentment senzill: deixar que el que passa ens importi sense endurir-nos ni enfonsar-nos.",
+        "El Treball que Reconnecta no demana optimisme ni heroïcitats. Demana, com a petit primer pas, prendre consciència de com, sovint, ens accelerem, ens distraiem o ens tanquem per protegir-nos.",
+        "Aquesta pràctica que et proposo avui només obre la porta: abans d'entendre-ho tot, et proposa arribar, fer-te present a la respiració, al cos i a la pregunta.",
+        "Més avall tens tres passos i una pausa d'un minut per provar-ho. Comencem."
       ]
     }
   }

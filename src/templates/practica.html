@@ -69,6 +69,14 @@
 </div></header>
 {% endmacro %}
 
+{# ───── Introducció (doc 100): H2 + paràgrafs de lectura, entre la capçalera i la primera secció ───── #}
+{% macro m_intro(P) %}
+<section class="pg-sec pg-sec--{{ BG.get('intro', 'cream') }} pg-introsec" id="{{ P.intro.id or 'introduccion' }}"><div class="pg-in">
+  {{ ttl(P.intro.title) }}
+  <div class="pg-introtxt">{% for t in P.intro.paras %}<p>{{ t }}</p>{% endfor %}</div>
+</div></section>
+{% endmacro %}
+
 {# ───── En resumen ───── #}
 {% macro m_summary(P) %}
 <section class="pg-sum" aria-labelledby="pg-sum-t"><div class="pg-in"><div class="pg-sum__in">
@@ -187,6 +195,7 @@
 <section class="pg-sec pg-sec--{{ BG.get('ways', 'white') }}" id="{{ P.ways.id or 'cuatro-maneras' }}"><div class="pg-in">
   {{ ttl(P.ways.title, P.ways.kicker) }}
   <p class="pg-intro">{{ P.ways.lead }}</p>
+  {% if P.ways.hint %}<p class="pg-hint">{{ P.ways.hint }}</p>{% endif %}
   <div class="pg-ways" data-ways>
     <div class="pg-tabs js-only" data-tabs>
       {% for w in P.ways["items"] %}
@@ -345,6 +354,7 @@
 <article class="pg">
 {{ m_head(P) }}
 {% if P.summary %}{{ m_summary(P) }}{% endif %}
+{% if P.intro %}{{ m_intro(P) }}{% endif %}
 {% for b in ORDER %}
 {% if b == 'practice' %}{{ m_practice(P) }}
 {% elif b == 'start' %}{{ m_start(P) }}
