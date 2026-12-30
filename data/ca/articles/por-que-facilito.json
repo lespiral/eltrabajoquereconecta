@@ -31,5 +31,9 @@
   "image": {
     "file": "por-que-facilito",
     "alt": "Una sala àmplia amb cadires apilades, una pissarra de cavallet i una persona preparant l'espai."
+  },
+  "og": {
+    "file": "compartir/por-que-facilito-ca.jpg",
+    "alt": "Una sala àmplia amb cadires apilades, una pissarra de cavallet i una persona preparant l'espai."
   }
 }

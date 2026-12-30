@@ -161,7 +161,7 @@
       "items": [
         {
           "page": "elegir-la-vida",
-          "label": "Pràctica guiada · 3 passos i 1 minut",
+          "label": "Pràctica guiada",
           "title": "Escollir la vida quan el món tremola",
           "text": "Un exercici breu per notar el cansament, tornar al cos i no anestesiar-nos ni desbordar-nos.",
           "badge": "Per començar",
@@ -172,12 +172,13 @@
               600,
               1200
             ],
-            "alt": "Dona d'uns cinquanta anys esperant en una parada d'autobús, amb el mòbil a la mà i la mirada baixa, en una avinguda amb plàtans d'ombra"
+            "alt": "Dona d'uns cinquanta anys esperant en una parada d'autobús, amb el mòbil a la mà i la mirada baixa, en una avinguda amb plàtans d'ombra",
+            "focus": "57% 50%"
           }
         },
         {
           "page": "elegir-la-vida-ojos-abiertos",
-          "label": "Pràctica guiada · Escolta d'1 minut",
+          "label": "Pràctica guiada",
           "title": "Escollir la vida amb els ulls oberts",
           "text": "Una pràctica per sortir del vaivé entre tancar-te i saturar-te, i mirar el que costa amb claredat i amb cor.",
           "badge": "Sessió 2",
@@ -188,12 +189,13 @@
               600,
               1200
             ],
-            "alt": "Dona d'uns quaranta-cinc anys, dempeus en una cuina petita de nit, amb el mòbil a la mà i la mirada perduda cap a la finestra"
+            "alt": "Dona d'uns quaranta-cinc anys, dempeus en una cuina petita de nit, amb el mòbil a la mà i la mirada perduda cap a la finestra",
+            "focus": "42% 50%"
           }
         },
         {
           "page": "las-tres-historias",
-          "label": "Pràctica guiada · Pausa d'1 minut",
+          "label": "Pràctica guiada",
           "title": "Les tres històries que habitem",
           "text": "Una pràctica per reconèixer des de quina història estàs mirant el món i com es nota al cos.",
           "badge": "Sessió 3",
@@ -204,7 +206,8 @@
               600,
               1200
             ],
-            "alt": "Un home amb motxilla i el mòbil a la mà s'atura en una plaça de barri a mirar dues veïnes que somriuen mentre aguanten una caixa de verdures"
+            "alt": "Un home amb motxilla i el mòbil a la mà s'atura en una plaça de barri a mirar dues veïnes que somriuen mentre aguanten una caixa de verdures",
+            "focus": "53% 50%"
           }
         }
       ]
@@ -218,13 +221,15 @@
           "article": "el-arte-de-sostener-el-mundo",
           "label": "Article",
           "text": "Com respondre a un món que ens desborda sense cremar-nos, amb un recorregut per les quatre etapes de l'Espiral.",
-          "image": "article-sostenir"
+          "image": "article-sostenir",
+          "focus": "70% 50%"
         },
         {
           "article": "por-que-facilito",
           "label": "Article",
           "text": "Els límits d'una psicologia que només adapta, i com el Treball que Reconnecta em va portar a unir el personal, el social i l'ecològic.",
-          "image": "article-facilito"
+          "image": "article-facilito",
+          "focus": "72% 50%"
         }
       ]
     }

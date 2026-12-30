@@ -174,7 +174,7 @@
       "items": [
         {
           "page": "elegir-la-vida",
-          "label": "Práctica guiada · 3 pasos y 1 minuto",
+          "label": "Práctica guiada",
           "title": "Elegir la vida cuando el mundo tiembla",
           "text": "Un ejercicio breve para notar el cansancio, volver al cuerpo y no anestesiarnos ni desbordarnos.",
           "badge": "Para empezar",
@@ -185,12 +185,13 @@
               600,
               1200
             ],
-            "alt": "Mujer de unos cincuenta años esperando en una parada de autobús, con el móvil en la mano y la mirada baja, en una avenida con plátanos de sombra"
+            "alt": "Mujer de unos cincuenta años esperando en una parada de autobús, con el móvil en la mano y la mirada baja, en una avenida con plátanos de sombra",
+            "focus": "57% 50%"
           }
         },
         {
           "page": "elegir-la-vida-ojos-abiertos",
-          "label": "Práctica guiada · Escucha de 1 minuto",
+          "label": "Práctica guiada",
           "title": "Elegir la vida con los ojos abiertos",
           "text": "Una práctica para salir del vaivén entre cerrarte y saturarte, y mirar lo difícil con claridad y con corazón.",
           "badge": "Sesión 2",
@@ -201,12 +202,13 @@
               600,
               1200
             ],
-            "alt": "Mujer de unos cuarenta y cinco años, de pie en una cocina pequeña por la noche, con el móvil en la mano y la mirada perdida hacia la ventana"
+            "alt": "Mujer de unos cuarenta y cinco años, de pie en una cocina pequeña por la noche, con el móvil en la mano y la mirada perdida hacia la ventana",
+            "focus": "42% 50%"
           }
         },
         {
           "page": "las-tres-historias",
-          "label": "Práctica guiada · Pausa de 1 minuto",
+          "label": "Práctica guiada",
           "title": "Las tres historias que habitamos",
           "text": "Una práctica para reconocer desde qué historia estás mirando el mundo y cómo se nota en el cuerpo.",
           "badge": "Sesión 3",
@@ -217,7 +219,8 @@
               600,
               1200
             ],
-            "alt": "Un hombre con mochila y el móvil en la mano se detiene en una plaza de barrio a mirar a dos vecinas que sonríen mientras sostienen una caja de verduras"
+            "alt": "Un hombre con mochila y el móvil en la mano se detiene en una plaza de barrio a mirar a dos vecinas que sonríen mientras sostienen una caja de verduras",
+            "focus": "53% 50%"
           }
         }
       ]
@@ -231,13 +234,15 @@
           "article": "el-arte-de-sostener-el-mundo",
           "label": "Artículo",
           "text": "Cómo responder a un mundo que nos desborda sin quemarnos, con un recorrido por las cuatro etapas de la Espiral.",
-          "image": "article-sostenir"
+          "image": "article-sostenir",
+          "focus": "70% 50%"
         },
         {
           "article": "por-que-facilito",
           "label": "Artículo",
           "text": "Los límites de una psicología que solo adapta, y cómo el Trabajo que Reconecta me llevó a unir lo personal, lo social y lo ecológico.",
-          "image": "article-facilito"
+          "image": "article-facilito",
+          "focus": "72% 50%"
         }
       ]
     }

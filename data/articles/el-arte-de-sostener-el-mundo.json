@@ -80,5 +80,9 @@
     "file": "el-arte-de-sostener-el-mundo",
     "alt": "Una mujer sentada en los escalones de un portal, con el móvil en la mano y una bolsa de la compra a su lado."
   },
-  "tab_title": "El arte de sostener el mundo · El Trabajo que Reconecta"
+  "tab_title": "El arte de sostener el mundo · El Trabajo que Reconecta",
+  "og": {
+    "file": "compartir/el-arte-de-sostener-el-mundo-es.jpg",
+    "alt": "Una mujer sentada en los escalones de un portal, con el móvil en la mano y una bolsa de la compra a su lado."
+  }
 }

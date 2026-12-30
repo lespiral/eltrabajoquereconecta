@@ -21,12 +21,12 @@
 <article class="rcard__a{% if not real %} rcard__a--soon{% endif %}">
   {% if c.photo %}{# targeta amb foto pròpia (3:2) i alt descriptiu: pràctica guiada del doc 96 #}
   <div class="rcard__img rcard__img--32">
-    <img src="{{ aroot }}assets/img/{{ c.photo.src }}-{{ c.photo.widths[-1] }}.webp" srcset="{% for w in c.photo.widths %}{{ aroot }}assets/img/{{ c.photo.src }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}" alt="{{ c.photo.alt }}" width="{{ c.photo.widths[-1] }}" height="{{ (c.photo.widths[-1] * 2 / 3)|round|int }}" loading="lazy" decoding="async">
+    <img src="{{ aroot }}assets/img/{{ c.photo.src }}-{{ c.photo.widths[-1] }}.webp" srcset="{% for w in c.photo.widths %}{{ aroot }}assets/img/{{ c.photo.src }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}" alt="{{ c.photo.alt }}"{% if c.photo.focus %} style="object-position: {{ c.photo.focus }}"{% endif %} width="{{ c.photo.widths[-1] }}" height="{{ (c.photo.widths[-1] * 2 / 3)|round|int }}" loading="lazy" decoding="async">
     {% if c.badge %}<span class="rcard__tag">{{ c.badge }}</span>{% endif %}
   </div>
   {% else %}
   <div class="rcard__img">
-    <img src="{{ aroot }}assets/img/fotos/{{ c.image }}-720.webp" srcset="{% for w in im.widths if w <= 720 %}{{ aroot }}assets/img/fotos/{{ c.image }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}" alt="" width="720" height="{{ (720 * im.ratio[1] / im.ratio[0])|round|int }}" loading="lazy" decoding="async">
+    <img src="{{ aroot }}assets/img/fotos/{{ c.image }}-720.webp" srcset="{% for w in im.widths if w <= 720 %}{{ aroot }}assets/img/fotos/{{ c.image }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}" alt=""{% if c.focus %} style="object-position: {{ c.focus }}"{% endif %} width="720" height="{{ (720 * im.ratio[1] / im.ratio[0])|round|int }}" loading="lazy" decoding="async">
     {% if not real %}<span class="rcard__veil" aria-hidden="true"><span class="rcard__badge">{{ site.resources.soon }}</span></span>{% endif %}
   </div>
   {% endif %}

@@ -906,3 +906,26 @@ html:not(.js) .hope__p + .hope__p { margin-top: 14px; }
 .nl__okt:focus, .nl__fail:focus { outline-offset: 4px; }
 .nl__ok p:last-child, .nl__nojs { margin-bottom: 0; }
 @media (max-width: 640px) { .nl { padding: 24px 18px; } .nl .cform__send { width: 100%; } }
+
+/* Targetes compactes (doc 104): miniatura a l'esquerra, text a la dreta, com la llista dels apunts */
+.rcard__a { flex-direction: row; align-items: stretch; }
+.rcard__img, .rcard__img--32 { flex: 0 0 34%; aspect-ratio: auto; min-height: 150px; }
+.rcard__img img { position: absolute; inset: 0; }
+.rcard__body { padding: 16px 20px 14px; justify-content: center; }
+.rcard__k { margin: 0 0 .35em; font-size: 12px; }
+.rcard__t, .rsec .rcard__t { margin: 0 0 .3em; font-size: 18px; line-height: 1.3; }
+.rcard__p { margin: 0 0 .7em; font-size: 15px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.rcard__f { margin: 0; }
+.rcard__tag { top: 8px; left: 8px; max-width: 62%; padding: .25em .7em; font-size: 12px; line-height: 1.2; white-space: normal; border-radius: 12px; }
+.rgrid--few, .rgrid { grid-template-columns: 1fr; gap: 14px; }
+.car--grid .car__track { grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 1000px) { .rgrid--few, .rgrid, .car--grid .car__track { grid-template-columns: 1fr 1fr; } }
+.rcard { flex-basis: 440px; }
+@media (max-width: 760px) {
+  .rcard { flex-basis: 100%; }
+  .rcard__img, .rcard__img--32 { flex-basis: 34%; min-height: 128px; }
+  .rcard__body { padding: 12px 14px; }
+  .rcard__t, .rsec .rcard__t { font-size: 16px; }
+  .rcard__p { display: none; }
+  .rcard__tag { padding: .2em .55em; font-size: 11px; }
+}

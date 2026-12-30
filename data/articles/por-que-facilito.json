@@ -31,5 +31,9 @@
   "image": {
     "file": "por-que-facilito",
     "alt": "Una sala amplia con sillas apiladas, una pizarra con caballete y una persona preparando el espacio."
+  },
+  "og": {
+    "file": "compartir/por-que-facilito-es.jpg",
+    "alt": "Una sala amplia con sillas apiladas, una pizarra con caballete y una persona preparando el espacio."
   }
 }

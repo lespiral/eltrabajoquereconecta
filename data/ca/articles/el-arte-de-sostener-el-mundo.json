@@ -80,5 +80,9 @@
     "file": "el-arte-de-sostener-el-mundo",
     "alt": "Una dona asseguda als graons d'un portal, amb el mòbil a la mà i una bossa de la compra al costat."
   },
-  "tab_title": "L’art de sostenir el món · El Treball que Reconnecta"
+  "tab_title": "L’art de sostenir el món · El Treball que Reconnecta",
+  "og": {
+    "file": "compartir/el-arte-de-sostener-el-mundo-ca.jpg",
+    "alt": "Una dona asseguda als graons d'un portal, amb el mòbil a la mà i una bossa de la compra al costat."
+  }
 }
