@@ -401,3 +401,11 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - ES i CA substituïts per «… - Treball/Trabajo … v4.md» (Drive): frases retocades, tret el quadre «Quant pesa…» i l'apartat «Aviat, més apunts». Títols i URL iguals.
 - Pendent (decisió de l'Aleix): «Lectura de 8 min» (ara és més curt, uns 5 min).
 - Truc: comparar el JSON de l'article amb el text del Drive normalitzat abans d'ensenyar-ho; així es va detectar un «no» perdut.
+
+## 30/12 (doc 100) — Pràctica 1: introducció i retocs (ES+CA) — PUBLICAT (OK de l'Aleix 07:20; main 3fbc280, canvi f054e4d)
+- URLs sense canvis: `/recursos/elegir-la-vida-cuando-el-mundo-tiembla/` i `/ca/recursos/escollir-la-vida-quan-el-mon-tremola/`. Dades: `data/pages/elegir-la-vida.json` i `data/ca/pages/elegir-la-vida.json`.
+- 1) `practice.intro {title, paras[9]}` (H2 + paràgrafs, secció `#introduccion`, entre la capçalera i «La práctica»; plantilla `m_intro`, estils `.pg-introsec/.pg-introtxt`). 2) `practice.summary` eliminat (la plantilla ja només el pinta si existeix; P2 conserva el seu «En resumen/En resum»). 3) `start.scene.text` nou. 4) `ways.lead` sense l'última frase; la frase va a `ways.hint` (paràgraf `.pg-hint`, 14 px, color #55606a sobre blanc ≈ 6:1) just a sobre de les pestanyes; plantilla: `{% if P.ways.hint %}`. 5) Les 2 primeres FAQ fora (visibles i JSON-LD): en queden 3.
+- `modified` = 2026-12-30 (data visible «Actualizado el 30 de diciembre de 2026» / «Actualitzat el 30 de desembre de 2026» i dateModified); `published` segueix 2026-12-13. Títol, H1, descripció, URL, disseny i la resta de textos, sense tocar.
+- Comprovat en local (1440 i 390, ES i CA): sense desbordament, 1 H1, 9 paràgrafs d'intro en HTML sense JS, 3 FAQ visibles = 3 al JSON-LD, pestanyes/passos/mapa funcionen, cap «En resum» a P1. Resta de pàgines: només canvia el token ?v=.
+- Nota del doc: el doc diu «Cuatro maneras de desconectar» per al bloc de la infografia; al lloc és el kicker («Cuatro maneras de desconectar») i el títol és «Cuatro maneras sutiles de no elegir la vida». La frase de l'indicador coincideix exacta; no hi ha cap ambigüitat.
+- Textos de l'Aleix aplicats tal qual (comes rectes). CA: «Per a començar», «dinar», «mig matí» tal com els va escriure.
