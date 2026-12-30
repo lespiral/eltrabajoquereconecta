@@ -415,3 +415,24 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - URLs sense canvis: `/recursos/elegir-la-vida-con-los-ojos-abiertos/` i `/ca/recursos/escollir-la-vida-amb-els-ulls-oberts/`. Dades: `data/pages/elegir-la-vida-ojos-abiertos.json` i `data/ca/pages/...` (indentació d'1 espai; fer `json.dumps(indent=1)` per no fer diffs enormes).
 - 8 canvis: 1) `practice.intro` (H2 + 8 paràgrafs, `#introduccion`, abans de «El punto de partida»; mateixa plantilla `m_intro` que P1). 2) `practice.lead` (entradeta). 3) `practice.summary` fora (ja no hi ha «En resumen» a P1 ni P2). 4) `start.lead` («Se genera un cansancio…»/«Es genera un cansament…»). 5) `start.scene.text`. 6) `ways.hint` (14 px) separat del `ways.lead`. 7) `lab.lead` amb «juegos»/«jocs» entre cometes rectes. 8) FAQ «¿Cuánto dura esta práctica?» fora (visible i JSON-LD): en queden 4.
 - `modified` 2026-12-30. Comprovat en local (1440/390, ES i CA): cap desbordament, botons ≥44 px, 1 H1, FAQ visibles = JSON-LD, pestanyes funcionen, cap «» ; la resta de pàgines només canvia el ?v=.
+
+## 30/12/2026 · Pràctica 3, introducció i retocs (doc 102 de Drive)
+
+**Fet i publicat (commit 7448253, ES + CA, mateixes URL):**
+- Introducció nova (H2 + 8 paràgrafs, HTML sense JS) abans de «El contexto», amb el mecanisme `practice.intro` de P1/P2.
+- Entradeta de la capçalera nova; eliminats els dos botons de la capçalera (la plantilla ara pinta `.pg-cta` només si hi ha `buttons`). El botó «Ir a la pausa de 1 minuto ↓» de l'últim pas es manté.
+- Escena quotidiana: 6 paràgrafs nous (el doc en dóna 6; l'etiqueta i el títol no canvien).
+- Frase «Sin juicio»: ara és un text sense etiqueta en negreta (`start.note.text` amb la frase d'obertura, tal com és al doc).
+- «Cada pestaña recoge…» passa a `ways.hint` (14 px, #55606a, AA); `ways.lead` buit, la plantilla no pinta el `.pg-intro` si no hi ha text.
+- Pestanya «Gran Giro»: canviades només les dues primeres frases.
+- Laboratori: entradeta nova i primera frase de «Cierre protector».
+- «Una pregunta para la semana» (ES) / «Una pregunta per a la setmana» (CA).
+- Passos 2 i 3 de la pràctica.
+- Eliminades 2 FAQ (durada i «tres historias») de la part visible i del JSON-LD; en queden 2.
+- Eliminat el bloc «Fuente e inspiración» / «Font i inspiració».
+- Data visible i `dateModified`: 30/12/2026.
+
+**Comprovat:** build 0 errors i 0 «[Per confirmar]»; diff de `docs/` només a les dues pàgines de la P3 (+ el token `?v=`); P1 i P2 intactes; 1 H1; canonical i hreflang sense canvis; sense « »; 1440 i 390 px en ES i CA sense desbordament ni errors de consola; indicació a 14 px; botons ≥44 px.
+
+**Per saber:** al doc, la frase «Sin juicio» en català diu «la desfeta» mentre la resta del text diu «Gran Enfonsament» (ho he deixat tal com és). El text de la P3 manté «Cierre protector» etc. tal com eren fora de les frases canviades.
+**Trucs:** si una peça de plantilla s'amaga amb `{% if %}`, cal compensar `trim_blocks` perquè les altres pràctiques no canviïn d'espais en blanc.
