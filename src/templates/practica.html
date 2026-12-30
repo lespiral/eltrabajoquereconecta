@@ -21,7 +21,8 @@
     <div data-rs><svg class="snake" viewBox="0 0 240 24" aria-hidden="true" focusable="false"><path d="M4 12C16 4 30 4 42 11S66 19 80 12 104 4 118 11 142 19 156 12 180 4 194 11 216 18 228 11" pathLength="100"/><circle r="5.5"/></svg></div>
     <p class="pg-lead">{{ P.lead }}</p>
     <p class="pg-by">{{ P.by.pre }}<a href="{{ aroot }}{{ pp['quien-soy'] }}">{{ site.author }}</a>{{ P.by.post }}<time datetime="{{ page.modified }}">{{ date_text }}</time></p>
-    <p class="pg-cta"><a class="pg-btn pg-btn--navy" href="{{ P.buttons.start_href or '#practica' }}">{{ P.buttons.start }}</a> <a class="pg-btn pg-btn--line" href="{{ P.buttons.timer_href or '#minuto' }}">{{ P.buttons.timer }}</a></p>
+{% if P.buttons and (P.buttons.start or P.buttons.timer) %}    <p class="pg-cta">{% if P.buttons.start %}<a class="pg-btn pg-btn--navy" href="{{ P.buttons.start_href or '#practica' }}">{{ P.buttons.start }}</a>{% endif %} {% if P.buttons.timer %}<a class="pg-btn pg-btn--line" href="{{ P.buttons.timer_href or '#minuto' }}">{{ P.buttons.timer }}</a>{% endif %}</p>{% endif %}
+
   </div>
 
   <div class="pg-head__map">
@@ -185,7 +186,7 @@
     <li class="scard"><div class="scard__top"><div class="scard__row"><span class="scard__n" aria-hidden="true">{{ '%02d' % loop.index }}</span></div><h3>{{ c.title }}</h3></div><div class="scard__body"><p>{{ c.text }}</p>{% if c.body %}<p class="pg-sign__b"><strong>{{ P.start.body_label }}</strong> {{ c.body }}</p>{% endif %}</div></li>
     {% endfor %}
   </ol>
-  {% if P.start.note %}<p class="pg-note pg-note--w"><strong>{{ P.start.note.label }}</strong> {{ P.start.note.text }}</p>{% endif %}
+  {% if P.start.note %}<p class="pg-note pg-note--w">{% if P.start.note.label %}<strong>{{ P.start.note.label }}</strong> {% endif %}{{ P.start.note.text }}</p>{% endif %}
 </div></section>
 {% endmacro %}
 
@@ -194,7 +195,8 @@
 {% set px = P.ways.prefix or 'senal' %}
 <section class="pg-sec pg-sec--{{ BG.get('ways', 'white') }}" id="{{ P.ways.id or 'cuatro-maneras' }}"><div class="pg-in">
   {{ ttl(P.ways.title, P.ways.kicker) }}
-  <p class="pg-intro">{{ P.ways.lead }}</p>
+  {% if P.ways.lead %}  <p class="pg-intro">{{ P.ways.lead }}</p>{% endif %}
+
   {% if P.ways.hint %}<p class="pg-hint">{{ P.ways.hint }}</p>{% endif %}
   <div class="pg-ways" data-ways>
     <div class="pg-tabs js-only" data-tabs>
