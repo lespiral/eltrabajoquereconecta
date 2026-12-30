@@ -80,5 +80,9 @@
         }
       ]
     }
-  ]
+  ],
+  "og": {
+    "file": "compartir/pagina-quien-soy-es.jpg",
+    "alt": "Retrato de Aleix Boronat"
+  }
 }

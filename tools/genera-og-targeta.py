@@ -6,6 +6,8 @@ Llegeix data/site.json i data/ca/site.json (targetes de resources.practices i re
 el títol és el de la pàgina, la foto és la de la targeta i el punt de focus és el camp «focus» (p. ex. "57% 50%").
 Escriu src/img/compartir/<id>-<llengua>.jpg (menys de 300 KB). CONTINGUT NOU: afegeix la targeta a site.json i torna a executar l'script;
 després posa "og": {"file": "compartir/<id>-<llengua>.jpg", "alt": "..."} a la pàgina o a l'article.
+PÀGINES GENERALS (portada, Recursos, La Espiral, Esperanza Activa, Quién soy, Contacto): llista GENERALS aquí sota; escriu
+src/img/compartir/pagina-<id>-<llengua>.jpg (sub-línia: eltrabajoquereconecta.com). Etiqueta = el «kicker» de la pàgina, títol = el seu H1.
 Ús: python3 -I tools/genera-og-targeta.py     (cal Playwright, /usr/bin/google-chrome i Pillow)"""
 import json, io, base64, html
 from pathlib import Path
@@ -18,13 +20,31 @@ PH_W = 610   # amplada de la foto (≈ 590 px; un pèl més perquè a «Las tres
 LANGS = {"es": (ROOT/"data", "El Trabajo que Reconecta", "Recursos · Prácticas", "Recursos · Artículos"),
          "ca": (ROOT/"data"/"ca", "El Treball que Reconnecta", "Recursos · Pràctiques", "Recursos · Articles")}
 
+# id, foto (relativa a src/img), focus, {llengua: (etiqueta, títol)}
+GENERALS = [
+ ("inicio", "fotos/river-bench-1600.webp", "78% 50%", {"es": ("El método de Joanna Macy", "Del dolor por el mundo a la acción, con Esperanza Activa"), "ca": ("El mètode de Joanna Macy", "Del dolor pel món a l'acció, amb Esperança Activa")}),
+ ("recursos", "fotos/park-bench-1600.webp", "28% 50%", {"es": ("Recursos", "Recursos para practicar y para leer"), "ca": ("Recursos", "Recursos per practicar i per llegir")}),
+ ("espiral", "fotos/park-path-1600.webp", "50% 50%", {"es": ("El camino", "La Espiral"), "ca": ("El camí", "L'Espiral")}),
+ ("esperanza-activa", "fotos/women-walking-1600.webp", "58% 50%", {"es": ("Esperanza Activa", "Mirar de frente lo que nos preocupa y elegir un paso"), "ca": ("Esperança Activa", "Mirar de cara el que ens preocupa i triar un pas")}),
+ ("quien-soy", "quien-soy/aleix-boronat-600.webp", "50% 50%", {"es": ("Aleix Boronat", "Quién soy"), "ca": ("Aleix Boronat", "Qui soc")}),
+ ("contacto", "fotos/cafe-terrace-720.webp", "72% 50%", {"es": ("Hablemos", "Contacto"), "ca": ("Parlem", "Contacte")}),
+]
+
 def load(p): return json.loads(Path(p).read_text(encoding="utf-8"))
 
+TRIM = {"cafe-terrace-720.webp": 0.03}   # fotos amb una vora negra de pel·lícula: es treu un 3 % per cada costat
+
 def photo_data_uri(img, focus):
-    im = Image.open(img).convert("RGB"); W, H = im.size
+    im = Image.open(img).convert("RGB")
+    t = TRIM.get(Path(img).name)
+    if t: W0, H0 = im.size; im = im.crop((round(W0*t), round(H0*t), W0-round(W0*t), H0-round(H0*t)))
+    W, H = im.size
     w = round(H * PH_W / 630); fx = float(focus.split("%")[0]) / 100
-    x0 = min(max(round(fx * W - w / 2), 0), W - w)
-    im = im.crop((x0, 0, x0 + w, H)).resize((PH_W, 630), Image.LANCZOS)
+    if w <= W:   # foto prou ampla: es talla d'esquerra a dreta amb el focus
+        x0 = min(max(round(fx * W - w / 2), 0), W - w); im = im.crop((x0, 0, x0 + w, H))
+    else:        # foto més estreta que el panell: es talla per dalt i per baix
+        h = round(W * 630 / PH_W); y0 = max((H - h) // 2 - round(H * 0.06), 0); im = im.crop((0, y0, W, y0 + h))
+    im = im.resize((PH_W, 630), Image.LANCZOS)
     b = io.BytesIO(); im.save(b, "JPEG", quality=92); return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
 
 HTML = """<html><head><meta charset="utf-8"><style>
@@ -52,6 +72,9 @@ def items():
         for it in site["articles"]["items"]:
             art = load(d / "articles" / f"{it['article']}.json")
             yield lang, it["article"], it["label"], art["title"], ROOT/"src"/"img"/"articles"/f"{load(ROOT/'data'/'articles'/(it['article']+'.json'))['image']['file']}.jpg", it.get("focus", "50% 50%"), brand, sa
+    for ident, foto, focus, textos in GENERALS:
+        for lang, (label, title) in textos.items():
+            yield lang, "pagina-" + ident, label, title, ROOT/"src"/"img"/foto, focus, LANGS[lang][1], "eltrabajoquereconecta.com"
 
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox", "--allow-file-access-from-files"])

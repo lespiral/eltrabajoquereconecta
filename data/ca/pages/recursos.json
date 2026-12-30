@@ -69,5 +69,9 @@
         }
       }
     }
-  ]
+  ],
+  "og": {
+    "file": "compartir/pagina-recursos-ca.jpg",
+    "alt": "Una dona amb auriculars asseguda en un banc d'un parc a la tardor, amb fulles seques a terra"
+  }
 }

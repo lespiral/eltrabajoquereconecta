@@ -69,5 +69,9 @@
         }
       }
     }
-  ]
+  ],
+  "og": {
+    "file": "compartir/pagina-recursos-es.jpg",
+    "alt": "Una mujer con auriculares sentada en un banco de un parque en otoño, con hojas secas en el suelo"
+  }
 }

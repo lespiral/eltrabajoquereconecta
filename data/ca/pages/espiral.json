@@ -90,5 +90,9 @@
     "file": "river-bench",
     "pos": "center 45%",
     "alt": "Un home assegut en un banc davant d'un riu, amb una xemeneia de fàbrica al fons"
+  },
+  "og": {
+    "file": "compartir/pagina-espiral-ca.jpg",
+    "alt": "Una persona vista de lluny en el creuament de dos camins d'un parc amb boira, entre plàtans sense fulles"
   }
 }

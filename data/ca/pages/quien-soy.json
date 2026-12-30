@@ -81,5 +81,9 @@
         }
       ]
     }
-  ]
+  ],
+  "og": {
+    "file": "compartir/pagina-quien-soy-ca.jpg",
+    "alt": "Retrat de l'Aleix Boronat"
+  }
 }

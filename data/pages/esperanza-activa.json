@@ -155,5 +155,9 @@
     "pos": "center 40%",
     "alt": "Un grupo de mujeres caminando juntas por una plaza"
   },
-  "goal": "Esta web tiene un objetivo: cultivar la Esperanza Activa, con prácticas guiadas, recursos y espacios para dar pasos reales junto a otras personas."
+  "goal": "Esta web tiene un objetivo: cultivar la Esperanza Activa, con prácticas guiadas, recursos y espacios para dar pasos reales junto a otras personas.",
+  "og": {
+    "file": "compartir/pagina-esperanza-activa-es.jpg",
+    "alt": "Un grupo de mujeres caminando juntas, de espaldas y con bolsas de tela, por una calle peatonal de barrio"
+  }
 }

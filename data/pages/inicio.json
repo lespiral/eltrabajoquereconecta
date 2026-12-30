@@ -191,5 +191,9 @@
     "file": "park-path",
     "pos": "center 40%",
     "alt": "Una persona sola, de espaldas, en un camino de un parque con niebla"
+  },
+  "og": {
+    "file": "compartir/pagina-inicio-es.jpg",
+    "alt": "Un hombre sentado de espaldas en un banco junto a un río, con un puente al fondo, en un día gris"
   }
 }

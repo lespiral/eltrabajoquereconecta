@@ -156,5 +156,9 @@
     "pos": "center 40%",
     "alt": "Un grup de dones caminant juntes per una plaça"
   },
-  "goal": "Aquesta web té un objectiu: cultivar l'Esperança Activa, amb pràctiques guiades, recursos i espais per fer passos reals amb altres persones."
+  "goal": "Aquesta web té un objectiu: cultivar l'Esperança Activa, amb pràctiques guiades, recursos i espais per fer passos reals amb altres persones.",
+  "og": {
+    "file": "compartir/pagina-esperanza-activa-ca.jpg",
+    "alt": "Un grup de dones caminant juntes, d'esquena i amb bosses de tela, per un carrer de vianants de barri"
+  }
 }

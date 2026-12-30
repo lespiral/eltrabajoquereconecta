@@ -58,5 +58,9 @@
         "label": "Más información en la política de privacidad"
       }
     }
-  ]
+  ],
+  "og": {
+    "file": "compartir/pagina-contacto-es.jpg",
+    "alt": "Un hombre con auriculares, sentado de espaldas en una terraza de plaza, bajo los plátanos"
+  }
 }

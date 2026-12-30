@@ -89,5 +89,9 @@
     "file": "river-bench",
     "pos": "center 45%",
     "alt": "Un hombre sentado en un banco frente a un río, con una chimenea de fábrica al fondo"
+  },
+  "og": {
+    "file": "compartir/pagina-espiral-es.jpg",
+    "alt": "Una persona vista de lejos en el cruce de dos caminos de un parque con niebla, entre plátanos sin hojas"
   }
 }

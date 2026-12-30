@@ -59,5 +59,9 @@
         "label": "Més informació a la política de privacitat"
       }
     }
-  ]
+  ],
+  "og": {
+    "file": "compartir/pagina-contacto-ca.jpg",
+    "alt": "Un home amb auriculars, assegut d'esquena en una terrassa de plaça, sota els plàtans"
+  }
 }

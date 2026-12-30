@@ -191,5 +191,9 @@
     "file": "park-path",
     "pos": "center 40%",
     "alt": "Una persona sola, d'esquena, en un camí d'un parc amb boira"
+  },
+  "og": {
+    "file": "compartir/pagina-inicio-ca.jpg",
+    "alt": "Un home assegut d'esquena en un banc vora un riu, amb un pont al fons, en un dia gris"
   }
 }
