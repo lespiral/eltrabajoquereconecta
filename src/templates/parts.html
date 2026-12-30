@@ -14,7 +14,7 @@
 {% endif %}
 </svg>{% endmacro %}
 {# Targeta de Recursos (doc 90): imatge 16/9, etiqueta, títol, text i peu. Sense article real = «Próximamente» (no és enllaç). #}
-{% macro rcard(c, aroot, hl='h3', sizes='(max-width: 760px) 290px, 440px', tag=true) %}
+{% macro rcard(c, aroot, hl='h3', sizes='(max-width: 760px) 290px, 440px', tag=false) %}
 {% set im = images[c.image] if c.image else none %}
 {% set real = (c.article and art_links[c.article]) or (c.page and {"title": c.title, "path": pp[c.page]}) %}
 {% set ttl = c.title or (real and real.title) %}
