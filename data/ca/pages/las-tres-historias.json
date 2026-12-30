@@ -36,7 +36,7 @@
     "lead": "Hi ha dies en què el nostre món sembla parlar amb tres veus alhora. Una diu que tot pot continuar igual, una altra mostra allò que s'està desfent, i una tercera assenyala gestos concrets de reparació i d'una vida compartida.",
     "by": {
       "pre": "Per ",
-      "post": ", terapeuta gestalt i facilitador d'El Treball que Reconnecta · Actualitzat el "
+      "post": ", terapeuta gestalt i facilitador del Treball que Reconnecta · Actualitzat el "
     },
     "map": {
       "kind": "stories",
@@ -131,7 +131,7 @@
           "text": "Veure les fractures del món ens desperta. Quan aquest relat ocupa tot el camp visual, el pit s'enfonsa, s'encén una alarma difusa i apareix la sensació que és massa tard per a qualsevol gest.",
           "question": "Quina història em fa tancar el cos o em deixa amb la sensació que no puc amb això?",
           "street": "En una sobretaula de diumenge, la conversa deriva cap a la crisi de l'habitatge i la sequera. Notes un nus a l'estómac i et quedes mut, convençut que qualsevol iniciativa del barri serveix de poc.",
-          "gesture": "Si la pressió al pit o a la gola puja massa, torna a allò més concret: el suport de la cadira, un color de l'habitació i el ritme simple de l'aire entrant i sortint."
+          "gesture": "Si la pressió al pit o a la gola puja massa, torna a allò més concret: el suport de la cadira, un color de l'habitació i el ritme simple de l'aire que entra i surt."
         },
         {
           "tab": "Senyal 03",
@@ -240,7 +240,7 @@
         {
           "kicker": "En moviment",
           "title": "Carrer, metro o mercat",
-          "text": "Caminant pel barri o fent cua al mercat, adona't del ritme del cos. Quan la continuïtat domina, caminem com una cinta transportadora; quan obrim una mica l'atenció, tornem a notar la llum, les cares i l'aire.",
+          "text": "Caminant pel barri o fent cua al mercat, adona't del ritme del cos. Quan la continuïtat domina, caminem com en una cinta transportadora; quan obrim una mica l'atenció, tornem a notar la llum, les cares i l'aire.",
           "gesture": "deixar anar les espatlles en un semàfor en vermell i allargar una exhalació."
         },
         {
@@ -363,14 +363,14 @@
     "intro": {
       "title": "De què parlem quan parlem de les tres històries que habitem?",
       "paras": [
-        "Potser en algun moment t'ha passat que, a l'hora de dinar, estàs fent plans per a les vacances, il·lusionat/ada amb el futur i, al cap d'una estona, veus les notícies i penses que tot se'n va a la merda i que potser valdria més la pena estalviar aquells diners \"per si de cas\"... i a la tarda passes per davant d'un hort comunitari on veus gent que està rient mentre planta cebes, o veus un grup de dones organitzant una trobada per a reclamar millores al barri i sents que encara hi ha esperança, que hi ha coses a fer.",
+        "Potser en algun moment t'ha passat que, a l'hora de dinar, estàs fent plans per a les vacances, il·lusionat/ada amb el futur i, al cap d'una estona, veus les notícies i penses que tot se'n va a la merda i que potser valdria més estalviar aquells diners \"per si de cas\"... i a la tarda passes per davant d'un hort comunitari on veus gent que està rient mentre planta cebes, o veus un grup de dones organitzant una trobada per reclamar millores al barri i sents que encara hi ha esperança, que hi ha coses a fer.",
         "El mateix dia, la mateixa persona, i tres maneres ben diferents de mirar el món.",
         "Joanna Macy, la desenvolupadora del Treball que Reconnecta, diu \"històries\" a les mirades des de les quals ens expliquem què està passant, què és normal i què hi podem fer.",
         "La primera història ens diu que tot pot continuar com sempre. La segona, el que ella anomenava el Gran Enfonsament, veu només tot el que s'està trencant, perdent, destruint. I la tercera, que és la que intenta afavorir el Treball que Reconnecta, és el Gran Gir, on posem la mirada (i la nostra acció) en la gent que cuida, repara i coopera per sostenir la vida (tot i no tenir cap garantia que se'n surti).",
-        "Sovint les vivim totes tres alhora. I no n'hi ha cap que et faci millor o pitjor persona. Ja que seguir com sempre pot venir del cansament, i veure-ho tot negre, de la preocupació per allò que estimem.",
+        "Sovint les vivim totes tres alhora. I no n'hi ha cap que et faci millor o pitjor persona: seguir com sempre pot venir del cansament, i veure-ho tot negre, de la preocupació per allò que estimem.",
         "El que proposa el Treball que Reconnecta és adonar-nos des de quina estem mirant. Quan ens n'adonem, quan ho podem reconèixer, s'obre un petit espai per decidir com volem respondre.",
         "Avui et proposo fer-te una pregunta: des de quina història estic mirant el món (o a mi mateix) ara mateix? I com ho noto al cos?",
-        "A continuació tens uns espais per explorar-ho i una pausa d'un minut per a donar-te temps. Comencem."
+        "A continuació tens uns espais per explorar-ho i una pausa d'un minut per donar-te temps. Comencem."
       ]
     }
   }
