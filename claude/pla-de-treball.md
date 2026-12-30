@@ -481,3 +481,7 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 ## 30/12/2026 · Enllaços a «Per què facilito» (branca `enllacos-castellarnau`, NO publicada)
 - Nom «Ferran Castellarnau» → entrevista a social.cat; «del llibre» → https://descontrol.cat/portfolio/relats-d-un-educador-social/ (ES i CA). Compte: l'adreça que surt a l'entrevista (relats-dun-...) dona 404.
 - PUBLICAT 30/12 («publica» de l'Aleix).
+
+## 30/12/2026 · Revisió del català de tota la web — PUBLICAT («publica» de l'Aleix)
+- Retocs d'articles, pràctiques i portada; textos legals sense canvis.
+- Decidit: en català les etapes es diuen sempre «Partir de l'agraïment», «Honorar el nostre dolor pel món», «Veure amb ulls nous», «Seguir endavant».
