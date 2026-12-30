@@ -161,7 +161,7 @@
       "items": [
         {
           "page": "elegir-la-vida",
-          "label": "Pràctica guiada",
+          "label": "Pràctica guiada 1",
           "title": "Escollir la vida quan el món tremola",
           "text": "Un exercici breu per notar el cansament, tornar al cos i no anestesiar-nos ni desbordar-nos.",
           "badge": "Per començar",
@@ -178,7 +178,7 @@
         },
         {
           "page": "elegir-la-vida-ojos-abiertos",
-          "label": "Pràctica guiada",
+          "label": "Pràctica guiada 2",
           "title": "Escollir la vida amb els ulls oberts",
           "text": "Una pràctica per sortir del vaivé entre tancar-te i saturar-te, i mirar el que costa amb claredat i amb cor.",
           "badge": "Sessió 2",
@@ -195,7 +195,7 @@
         },
         {
           "page": "las-tres-historias",
-          "label": "Pràctica guiada",
+          "label": "Pràctica guiada 3",
           "title": "Les tres històries que habitem",
           "text": "Una pràctica per reconèixer des de quina història estàs mirant el món i com es nota al cos.",
           "badge": "Sessió 3",

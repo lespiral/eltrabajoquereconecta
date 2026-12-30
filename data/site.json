@@ -174,7 +174,7 @@
       "items": [
         {
           "page": "elegir-la-vida",
-          "label": "Práctica guiada",
+          "label": "Práctica guiada 1",
           "title": "Elegir la vida cuando el mundo tiembla",
           "text": "Un ejercicio breve para notar el cansancio, volver al cuerpo y no anestesiarnos ni desbordarnos.",
           "badge": "Para empezar",
@@ -191,7 +191,7 @@
         },
         {
           "page": "elegir-la-vida-ojos-abiertos",
-          "label": "Práctica guiada",
+          "label": "Práctica guiada 2",
           "title": "Elegir la vida con los ojos abiertos",
           "text": "Una práctica para salir del vaivén entre cerrarte y saturarte, y mirar lo difícil con claridad y con corazón.",
           "badge": "Sesión 2",
@@ -208,7 +208,7 @@
         },
         {
           "page": "las-tres-historias",
-          "label": "Práctica guiada",
+          "label": "Práctica guiada 3",
           "title": "Las tres historias que habitamos",
           "text": "Una práctica para reconocer desde qué historia estás mirando el mundo y cómo se nota en el cuerpo.",
           "badge": "Sesión 3",
