@@ -436,3 +436,11 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 
 **Per saber:** al doc, la frase «Sin juicio» en català diu «la desfeta» mentre la resta del text diu «Gran Enfonsament» (ho he deixat tal com és). El text de la P3 manté «Cierre protector» etc. tal com eren fora de les frases canviades.
 **Trucs:** si una peça de plantilla s'amaga amb `{% if %}`, cal compensar `trim_blocks` perquè les altres pràctiques no canviïn d'espais en blanc.
+
+## 30/12/2026 · Pràctica 3, foto nova (doc 103 de Drive)
+
+**Fet i publicat (commit 3a90285):** la foto «Man_looking_at_laughing_neighbors_69149849.jpg» (2720×1530, Drive de lespiral.cat) substitueix la imatge dels tres cercles a la targeta de Recursos (ES i CA), a la portada (ES i CA) i a la imatge per compartir (og) de la pràctica 3. Els mateixos arxius de sempre, `src/img/practicas/las-tres-historias-{600,1200}.webp` (3:2, qualitat 80) i `-og.jpg` (1200×630), sense canviar noms ni URL. Les pàgines de les pràctiques no porten foto a dins, igual que P1 i P2.
+- Tall: 3:2 quedant-se amb els 2295 px de la dreta (s'han tret 425 px per l'esquerra). Per a l'og, tall 1200×630 des de x=400 i fins a baix de tot perquè es vegin els peus de l'home.
+- Alt ES i CA (de la targeta, a `site.json`, i de l'og, a la pàgina): els del doc 103.
+**Comprovat:** build 0 errors; el diff de `docs/` només toca les 3 imatges, la targeta (Recursos i portada, ES/CA) i les metadades og de la P3; targeta 3:2 a 1440 i 390 px sense desbordament ni errors; og alt correcte a les dues pàgines.
+**Truc:** les imatges de pràctiques es generen a mà (Pillow) a `src/img/practicas/`; el build les copia a `docs/assets/img/practicas/`.
