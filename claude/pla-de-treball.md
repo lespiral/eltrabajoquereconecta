@@ -396,3 +396,8 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Línia de temps: «S'ha suspès el domini» el 19/12/2026 7:30 i «S'ha activat el domini» el 20/12/2026 22:25 (motiu: Per confirmar).
 - Causa de l'error de certificat: el domini no té cap certificat. Carteres de certificats SSL de SWPanel buida; el servei no ofereix millores (cap opció d'HTTPS); crt.sh no mostra cap certificat emès mai per a aquest nom. Per això https://eltreballquereconnecta.cat/ falla abans de redirigir. La redirecció per http:// no s'ha pogut provar (el navegador integrat bloqueja http).
 - Opcions proposades a l'Aleix (cap aplicada): no promocionar mai l'adreça amb https; preguntar al suport d'SW Hosting si Redirect Free admet HTTPS; si no, servei d'allotjament amb Let's Encrypt (Smart Hosting Free v2, preu: Per confirmar) amb una redirecció a .htaccess, o passar els DNS del .cat a Cloudflare (redirecció 301 amb HTTPS). Qualsevol canvi, només amb l'OK de l'Aleix.
+
+## Apunt 01: text v4 (30/12/2026, publicat amb l'OK de l'Aleix, main 41a88dc)
+- ES i CA substituïts per «… - Treball/Trabajo … v4.md» (Drive): frases retocades, tret el quadre «Quant pesa…» i l'apartat «Aviat, més apunts». Títols i URL iguals.
+- Pendent (decisió de l'Aleix): «Lectura de 8 min» (ara és més curt, uns 5 min).
+- Truc: comparar el JSON de l'article amb el text del Drive normalitzat abans d'ensenyar-ho; així es va detectar un «no» perdut.
