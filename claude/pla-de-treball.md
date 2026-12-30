@@ -455,3 +455,10 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - **Com generar-les per a contingut nou:** afegir la targeta a `site.json` (i `focus`), executar `python3 -I tools/genera-og-targeta.py`, i afegir `og: {file: "compartir/<id>-<llengua>.jpg", alt: ...}` a la pàgina o article.
 **Comprovat:** build 0 errors i 0 «[Per confirmar]»; 1440, 1000 i 390 px en ES i CA sense desbordament ni errors de consola; Aleix va veure captures i va donar l'OK.
 **Truc:** les captures amb element screenshot mostren la capçalera enganxada creuada sobre les targetes; és un efecte de la captura, no de la web.
+
+## 30/12/2026 · Butlletí a Recursos i a les pràctiques (proposta del Gestor de disseny, aprovada 30/12) — PUBLICAT 30/12 (main 744bda9, «publica» de l'Aleix)
+
+**Fet (branca `butlleti-recursos-practiques`, commit a0e21a1):** el bloc del butlletí dels articles, al final de Recursos i de les 3 pràctiques guiades (ES i CA; no a la sèrie de psicologia), centrat i amb la mateixa amplada (760 px). Títol i text propis (`nlbox.practice` a `data/site.json` i `data/ca/site.json`); la casella, el text legal i els missatges són els de sempre.
+**Comprovat (simulat, cap alta real):** 8 pàgines × ordinador i mòbil; res de Brevo abans de prémer; 1 H1; sense desbordament ni errors.
+**Comprovat en directe (sense cap alta):** les 8 pàgines amb el bloc, la sèrie de psicologia sense, i res de Brevo en carregar.
+**Decidit per l'Aleix (30/12, 11:58):** «psicólogos y terapeutas» / «psicòlegs i terapeutes» de L'Espiral ES QUEDA COM ESTÀ en aquesta web. No tornar-ho a preguntar.

@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "parts.html" import section %}
+{% from "_news.html" import nlbox %}
 {% block content %}
 {% if page.photo %}
 {% include "_phead.html" %}
@@ -11,4 +12,7 @@
 </div></header>
 {% endif %}
 {% for s in page.sections %}{{ section(s, aroot) }}{% endfor %}
+{% if page.stem == 'recursos' %}
+<section class="sec sec--nlend"><div class="wrap">{{ nlbox(aroot, site.nlbox.practice) }}</div></section>
+{% endif %}
 {% endblock %}
