@@ -485,3 +485,7 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 ## 30/12/2026 · Revisió del català de tota la web — PUBLICAT («publica» de l'Aleix)
 - Retocs d'articles, pràctiques i portada; textos legals sense canvis.
 - Decidit: en català les etapes es diuen sempre «Partir de l'agraïment», «Honorar el nostre dolor pel món», «Veure amb ulls nous», «Seguir endavant».
+
+## 30/12/2026 · Apunt 01 amb títol nou — PUBLICAT («publica» de l'Aleix)
+- «Ignacio Martín-Baró, pare de la psicologia de l'alliberament» (es: «padre de la psicología de la liberación»). Adreces sense canvis. Pendent: canviar el títol a Elara Social.
+- Imatges per compartir de l'apunt: títol refet amb la font Gelasio.
