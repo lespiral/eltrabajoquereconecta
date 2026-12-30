@@ -1,10 +1,11 @@
-{# Bloc de butlletí al final de cada article (doc «Butlletí a les altres webs», 28/12/2026). Tot el text és HTML; res de Brevo es carrega fins que es prem el botó. #}
-{% macro nlbox(aroot) %}{% set n = site.nlbox %}{% set f = site.form %}
+{# Bloc de butlletí: final de cada article (doc «Butlletí a les altres webs», 28/12/2026) i, amb `copy` (títol i text propis) i centrat, final de Recursos
+   i de cada pràctica guiada (doc «on posar-lo», 30/12/2026). Tot el text és HTML; res de Brevo es carrega fins que es prem el botó. #}
+{% macro nlbox(aroot, copy=none) %}{% set n = site.nlbox %}{% set f = site.form %}
 {% set ext %}<svg class="ext" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> {{ site.ui.new_tab }}</span>{% endset %}
 <section class="nl" aria-labelledby="nl-t" data-nl>
   <p class="nl__k">{{ n.kicker }}</p>
-  <h2 class="nl__t" id="nl-t">{{ n.title }}</h2>
-  <p class="nl__text">{{ n.text }}</p>
+  <h2 class="nl__t" id="nl-t">{{ copy.title if copy else n.title }}</h2>
+  <p class="nl__text">{{ copy.text if copy else n.text }}</p>
   <p class="nl__nojs"><a href="{{ f.brevo }}" target="_blank" rel="noopener">{{ n.nojs }}{{ ext }}</a></p>
   <form class="cform nl__form" novalidate hidden data-brevo="{{ f.brevo }}" data-sending="{{ n.sending }}">
     <div class="cform__hp" aria-hidden="true"><label>Empresa <input id="nl-hp" type="text" tabindex="-1" autocomplete="off"></label></div>
