@@ -480,4 +480,4 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 
 ## 30/12/2026 · Enllaços a «Per què facilito» (branca `enllacos-castellarnau`, NO publicada)
 - Nom «Ferran Castellarnau» → entrevista a social.cat; «del llibre» → https://descontrol.cat/portfolio/relats-d-un-educador-social/ (ES i CA). Compte: l'adreça que surt a l'entrevista (relats-dun-...) dona 404.
-- Pendent: «publica» de l'Aleix (fusionar la branca a main).
+- PUBLICAT 30/12 («publica» de l'Aleix).
