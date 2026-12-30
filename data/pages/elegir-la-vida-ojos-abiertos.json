@@ -8,7 +8,7 @@
  "og_type": "article",
  "description": "Práctica guiada para salir del vaivén entre cerrarte y saturarte ante las malas noticias. Con una escucha de 1 minuto. Guía de Aleix Boronat.",
  "published": "2026-12-13",
- "modified": "2026-12-13",
+ "modified": "2026-12-30",
  "og": {
   "file": "practicas/con-los-ojos-abiertos-og.jpg",
   "alt": "Mujer de unos cuarenta y cinco años, de pie en una cocina pequeña por la noche, con el móvil en la mano y la mirada perdida hacia la ventana"
@@ -32,7 +32,7 @@
    "close": "white"
   },
   "kicker": "Práctica guiada · Sesión 2",
-  "lead": "A veces apartamos la mirada de las noticias difíciles porque nos importan demasiado. Esta práctica te ayuda a salir del vaivén entre cerrarte y saturarte, y a mirar la realidad con claridad y con corazón.",
+  "lead": "A veces apartamos la mirada de las situaciones difíciles porque nos importan demasiado, y sentimos que no podemos con ellas. Esta práctica te ayuda a salir del vaivén entre cerrarte y saturarte, y a mirar la realidad con claridad y con compasión.",
   "by": {
    "pre": "Por ",
    "post": ", terapeuta gestalt, facilitador de El Trabajo que Reconecta · Actualizado el "
@@ -42,10 +42,6 @@
    "start_href": "#contexto",
    "timer": "Ir a la escucha",
    "timer_href": "#escucha"
-  },
-  "summary": {
-   "label": "En resumen",
-   "text": "Una práctica guiada para salir del vaivén entre cerrarte ante las malas noticias y saturarte con ellas. Incluye dos juegos para notar qué le pasa a tu cuerpo y una escucha final de un minuto."
   },
   "map": {
    "kind": "wall",
@@ -77,11 +73,11 @@
    "id": "contexto",
    "kicker": "El punto de partida",
    "title": "Nos importa tanto que a veces miramos hacia otro lado",
-   "lead": "Hay un cansancio silencioso en mirar de frente lo que pasa. Entre recibir demasiado impacto y dejar de sentir, el corazón se va agotando.",
+   "lead": "Se genera un cansancio silencioso cuando apartamos la mirada de lo que nos pasa. Entre recibir demasiado impacto y dejar de sentir, el corazón se va agotando.",
    "scene": {
     "label": "Escena cotidiana · Un jueves por la noche",
     "title": "Una pequeña grieta delante de la pantalla, antes de cenar",
-    "text": "Son las nueve menos cuarto. Llegas a casa después de un día largo y te sientas un momento en el sofá. Abres el móvil y aparece la foto de un bosque quemado o el testimonio de una familia que pierde su casa. Notas una punzada en el pecho, una grieta silenciosa. Casi al mismo segundo, sin pensarlo, cierras la pestaña, vas a la cocina a calentar la cena y pones música de fondo. Lo haces sin frialdad ni egoísmo: no sabías cómo sostener esa pena sin hundirte antes de terminar el día."
+    "text": "Imagina que son las nueve menos cuarto de la noche y llegas a casa después de un día eterno. Te sientas un momento en el sofá y abres el móvil; de repente aparece la foto de una inundación que ha dejado 30 muertos en un país del sudeste asiático, o el testimonio de un hombre que, pese a tener trabajo, no puede pagar un alquiler y vive en la calle. No te es inocuo: notas una punzada en el pecho, como una grieta silenciosa. Casi al mismo tiempo, sin pensarlo, cierras la pantalla, te levantas, vas a la cocina a calentar la cena y pones música de fondo. Las noticias desaparecieron en un vaivén. Lo haces sin frialdad ni egoísmo... simplemente no sabías cómo sostener esa pena sin hundirte antes de terminar el día."
    },
    "signs": [
     {
@@ -107,7 +103,7 @@
    "prefix": "malentendido",
    "kicker": "Cuatro malentendidos",
    "title": "Cuatro ideas que nos alejan de elegir la vida",
-   "lead": "Solemos rechazar la invitación a implicarnos porque la confundimos con exigencias imposibles. Recorre estos cuatro malentendidos y descubre una alternativa más humana y habitable.",
+   "lead": "Solemos rechazar la invitación a implicarnos porque la confundimos con exigencias imposibles.",
    "q_label": "Pregunta brújula para hacerte hoy",
    "s_label": "Situación cotidiana",
    "g_label": "Una orientación realista",
@@ -156,12 +152,13 @@
      "street": "Discutes acaloradamente en cada sobremesa familiar para convencer a todo el mundo de la gravedad del momento, y terminas con la mandíbula tensa y sensación de soledad.",
      "gesture": "Antes de hablar o actuar, haz una pausa lo bastante amable para que la respiración baje. Escucha desde dónde nace tu impulso."
     }
-   ]
+   ],
+   "hint": "Recorre estos cuatro malentendidos y descubre una alternativa más humana y habitable."
   },
   "lab": {
    "kicker": "Un laboratorio para jugar",
    "title": "Entre cerrarse y desbordarse",
-   "lead": "Dos juegos para notar qué le pasa a tu cuerpo cuando el mundo te importa. Aquí no hay respuestas correctas: solo observar.",
+   "lead": "Dos \"juegos\" para notar qué le pasa a tu cuerpo cuando el mundo te importa. No hay respuestas correctas: solo observa.",
    "m1": {
     "kind": "dose",
     "kicker": "Modelo 1 · Dosificar la atención",
@@ -305,10 +302,6 @@
    "title": "Dudas habituales sobre esta práctica",
    "items": [
     {
-     "q": "¿Cuánto dura esta práctica?",
-     "a": "Leer la guía lleva unos diez minutos. La escucha final dura un minuto y puedes repetirla cuando quieras."
-    },
-    {
      "q": "¿Elegir la vida significa ser optimista?",
      "a": "Significa decidir a qué dedicamos nuestra atención y nuestra lealtad. Caben la tristeza, la rabia, el miedo y la duda de no saber cómo acabará."
     },
@@ -375,6 +368,19 @@
      "page": "contacto",
      "label": "Contacto"
     }
+   ]
+  },
+  "intro": {
+   "title": "¿De qué hablamos cuando hablamos de elegir la vida con los ojos abiertos?",
+   "paras": [
+    "Quizá en algún momento te ha pasado que estás tendiendo la ropa, o esperando que los niños salgan del colegio, miras un momento el móvil y te aparece la noticia de una nueva guerra, de un nuevo megaincendio en la otra punta del mundo o de un desahucio en el que una familia con niños pequeños se queda sin casa.",
+    "Y cuando lo lees, hay algo que se te encoge por dentro... y, casi sin darte cuenta, pasas a otra cosa, como si aquello no hubiera tenido ningún impacto en ti.",
+    "No siempre nos apartamos porque no nos importe. A menudo lo hacemos porque, en el fondo, nos importa demasiado. Y quizá sentimos que no podemos hacer nada.",
+    "Podemos pasar del \"quiero saberlo todo\", hasta saturarnos, al \"hoy no quiero saber nada\", para poder seguir funcionando. Y entre una cosa y la otra nos vamos saturando.",
+    "El Trabajo que Reconecta nos invita a mirar de otra manera el malestar que sentimos por el mundo o por aquello que nos toca: la pena, la rabia o el miedo por lo que pasa en el mundo también hablan del vínculo que tenemos con la vida. Y sentirlos, sentir la preocupación o el malestar, no quiere decir que seamos débiles.",
+    "Por eso elegir la vida no quiere decir pensar en positivo, ni tener que salvar el mundo solos, ni tener que ser fuertes a todas horas... puede ser algo mucho más pequeño: hacer una pausa antes de reaccionar, cuidar una relación, mirar un árbol con calma o descansar.",
+    "Hoy te propongo hacerte una pregunta: ¿qué pasa dentro de mí cuando oigo la palabra \"vida\"? ¿Y cuando oigo la palabra \"mundo\"?",
+    "A continuación tienes unos \"juegos\" para explorarlo y un minuto de escucha para terminar. Empecemos."
    ]
   }
  }
