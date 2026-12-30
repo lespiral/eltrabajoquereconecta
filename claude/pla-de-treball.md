@@ -444,3 +444,14 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Alt ES i CA (de la targeta, a `site.json`, i de l'og, a la pàgina): els del doc 103.
 **Comprovat:** build 0 errors; el diff de `docs/` només toca les 3 imatges, la targeta (Recursos i portada, ES/CA) i les metadades og de la P3; targeta 3:2 a 1440 i 390 px sense desbordament ni errors; og alt correcte a les dues pàgines.
 **Truc:** les imatges de pràctiques es generen a mà (Pillow) a `src/img/practicas/`; el build les copia a `docs/assets/img/practicas/`.
+
+## 30/12/2026 · Targetes compactes i imatges per compartir (doc 104 de Drive)
+
+**Fet i publicat (commits f286038 i 45ed47c):**
+- **Targetes compactes** (Recursos i portada; pràctiques i articles): miniatura a l'esquerra (34 % de l'amplada, mín. 150 px a ordinador i 128 px a mòbil), a la dreta etiqueta, títol, descripció de 2 línies i enllaç. 2 per fila des de 1000 px, 1 per sota. A mòbil la descripció s'amaga només amb CSS. CSS al final de `src/site.css`; cada foto té el seu punt de focus (`photo.focus` a les pràctiques, `focus` a les targetes d'articles, a `data/site.json` i `data/ca/site.json`).
+- **Etiqueta** de les pràctiques: «Práctica guiada N» / «Pràctica guiada N» (N = 1, 2, 3), a les targetes i a les imatges per compartir. Sense «3 pasos y 1 minuto» etc.
+- **Portada:** sense l'etiqueta groga («Para empezar», «Sesión 2»…) (macro `rcard(..., tag=false)`). A Recursos l'etiqueta groga continua (més petita, `max-width: 62 %`, a mòbil 11 px).
+- **Imatges per compartir** (1200×630, JPG <160 KB): `src/img/compartir/<id>-<es|ca>.jpg`, 10 en total (3 pràctiques + 2 articles × ES i CA). Composició dels apunts: panell blau #01315b, etiqueta, barra daurada, títol (Montserrat 800), logotip rodó + nom de l'entitat + «Recursos · Prácticas/Artículos», foto a la dreta (panell de 610 px, no 590, perquè a «Las tres historias» hi càpiguen els tres personatges). `og:image`, `twitter:image` i `og:image:alt` actualitzats. Les dels apunts no s'han tocat.
+- **Com generar-les per a contingut nou:** afegir la targeta a `site.json` (i `focus`), executar `python3 -I tools/genera-og-targeta.py`, i afegir `og: {file: "compartir/<id>-<llengua>.jpg", alt: ...}` a la pàgina o article.
+**Comprovat:** build 0 errors i 0 «[Per confirmar]»; 1440, 1000 i 390 px en ES i CA sense desbordament ni errors de consola; Aleix va veure captures i va donar l'OK.
+**Truc:** les captures amb element screenshot mostren la capçalera enganxada creuada sobre les targetes; és un efecte de la captura, no de la web.
