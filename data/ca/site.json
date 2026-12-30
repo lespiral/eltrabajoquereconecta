@@ -318,6 +318,10 @@
     "err_check": "Marca la casella per poder apuntar-te.",
     "err_send": "No hem pogut enviar-ho. Torna-ho a provar o",
     "nojs": "Apunta't al butlletí",
-    "err_link": "apunta't des d'aquest enllaç"
+    "err_link": "apunta't des d'aquest enllaç",
+    "practice": {
+      "title": "Vols que t'avisem quan publiquem una pràctica nova?",
+      "text": "Apunta't al butlletí: l'anunciarem per allà. També rebràs articles i activitats, com a màxim un correu a la setmana."
+    }
   }
 }

@@ -5,6 +5,7 @@
 {% extends "base.html" %}
 {% from "_title.html" import ttl %}
 {% from "parts.html" import section %}
+{% from "_news.html" import nlbox %}
 {% macro snake_c() %}<svg class="snake snake--c" viewBox="0 0 240 24" aria-hidden="true" focusable="false"><path d="M4 12C16 4 30 4 42 11S66 19 80 12 104 4 118 11 142 19 156 12 180 4 194 11 216 18 228 11" pathLength="100"/><circle r="5.5"/></svg>{% endmacro %}
 {% macro arrow(d) %}<span aria-hidden="true">{{ d }}</span>{% endmacro %}
 {% block content %}
@@ -368,4 +369,5 @@
 {% endif %}
 {% endfor %}
 </article>
+<section class="sec sec--nlend"><div class="wrap">{{ nlbox(aroot, site.nlbox.practice) }}</div></section>
 {% endblock %}
