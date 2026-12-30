@@ -477,3 +477,7 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 - Drive «Còpies de seguretat web» (cinc ZIP + Doc «Protocol d'emergència (30-12-2026)») i ZIP sencer a Descàrregues. Les còpies antigues es conserven.
 - RECUPERACIO.md actualitzat amb la diagnosi del .cat (sense certificat HTTPS; pendent de preguntar al suport d'SW Hosting).
 - Truc: `/home/claude/work/scripts/fer_docs_30_12.py` genera els textos a partir dels del 29/12; la propera vegada, partir dels del 30/12 i tornar a repartir els ZIP per mida.
+
+## 30/12/2026 · Enllaços a «Per què facilito» (branca `enllacos-castellarnau`, NO publicada)
+- Nom «Ferran Castellarnau» → entrevista a social.cat; «del llibre» → https://descontrol.cat/portfolio/relats-d-un-educador-social/ (ES i CA). Compte: l'adreça que surt a l'entrevista (relats-dun-...) dona 404.
+- Pendent: «publica» de l'Aleix (fusionar la branca a main).
