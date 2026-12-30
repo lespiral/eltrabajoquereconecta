@@ -364,10 +364,11 @@
 {% elif b == 'ways' %}{{ m_ways(P) }}
 {% elif b == 'lab' %}{{ m_lab(P) }}
 {% elif b == 'daily' %}{{ m_daily(P) }}
-{% elif b == 'faq' %}{{ m_faq(P) }}
+{% elif b == 'faq' %}<section class="sec sec--nlmid"><div class="wrap">{{ nlbox(aroot, site.nlbox.practice) }}</div></section>
+{{ m_faq(P) }}
 {% elif b == 'close' %}{{ m_close(P) }}
 {% endif %}
 {% endfor %}
 </article>
-<section class="sec sec--nlend"><div class="wrap">{{ nlbox(aroot, site.nlbox.practice) }}</div></section>
+{% if 'faq' not in ORDER %}<section class="sec sec--nlend"><div class="wrap">{{ nlbox(aroot, site.nlbox.practice) }}</div></section>{% endif %}
 {% endblock %}

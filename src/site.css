@@ -932,3 +932,6 @@ html:not(.js) .hope__p + .hope__p { margin-top: 14px; }
 /* Recursos i pràctiques guiades: el mateix bloc, centrat i fora de l'article (doc 30/12/2026) */
 .sec--nlend { padding-top: 0; }
 .sec--nlend .nl { margin-inline: auto; }
+
+/* Butlletí a les pràctiques, damunt de les preguntes freqüents */
+.sec--nlmid .nl { margin-inline: auto; }

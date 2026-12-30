@@ -5,7 +5,7 @@
 <section class="nl" aria-labelledby="nl-t" data-nl>
   <p class="nl__k">{{ n.kicker }}</p>
   <h2 class="nl__t" id="nl-t">{{ copy.title if copy else n.title }}</h2>
-  <p class="nl__text">{{ copy.text if copy else n.text }}</p>
+  <p class="nl__text">{{ copy.text if copy and copy.text else n.text }}</p>
   <p class="nl__nojs"><a href="{{ f.brevo }}" target="_blank" rel="noopener">{{ n.nojs }}{{ ext }}</a></p>
   <form class="cform nl__form" novalidate hidden data-brevo="{{ f.brevo }}" data-sending="{{ n.sending }}">
     <div class="cform__hp" aria-hidden="true"><label>Empresa <input id="nl-hp" type="text" tabindex="-1" autocomplete="off"></label></div>

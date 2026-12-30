@@ -78,7 +78,7 @@
 {% endif %}
 
 {% if item.coll == 'articles' %}
-<section class="sec sec--nl"><div class="wrap wrap--text">{{ nlbox(aroot) }}</div></section>
+<section class="sec sec--nl"><div class="wrap wrap--text">{{ nlbox(aroot, site.nlbox.apunte if item.series else site.nlbox.article) }}</div></section>
 {% endif %}
 </article>
 {% endblock %}

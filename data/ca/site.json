@@ -322,6 +322,12 @@
     "practice": {
       "title": "Vols que t'avisem quan publiquem una pràctica nova?",
       "text": "Apunta't al butlletí: l'anunciarem per allà. També rebràs articles i activitats, com a màxim un correu a la setmana."
+    },
+    "article": {
+      "title": "Vols que t'avisem quan hi hagi un article nou?"
+    },
+    "apunte": {
+      "title": "Vols que t'avisem quan hi hagi un apunt nou?"
     }
   }
 }
