@@ -52,6 +52,21 @@
       }
     },
     {
+      "type": "origin",
+      "id": "origen",
+      "title": "D'on ve l'Espiral",
+      "image": {
+        "file": "joanna-macy",
+        "alt": "Retrat de Joanna Macy",
+        "caption": "Joanna Macy (1929–2025)"
+      },
+      "paragraphs": [
+        "El Treball que Reconnecta va néixer a finals dels anys setanta, quan ==Joanna Macy== (1929–2025) i altres persones, entre elles Chellis Glendinning i Fran Peavey, van comprovar que ==compartir en grup la por i el dolor pel món donava energia per actuar==. Al principi es va dir *Despair and Empowerment Work*.",
+        "Després es va anar difonent amb llibres com *Despair and Personal Power in the Nuclear Age* (Macy, 1983), *Coming Back to Life* (Macy i Molly Young Brown, 1998) i *Active Hope* (Macy i Chris Johnstone, 2012; en castellà, *Esperanza activa*, Ediciones La Llave)."
+      ],
+      "label": "Origen"
+    },
+    {
       "type": "note",
       "style": "care",
       "title": "Cuidar el ritme",
@@ -69,21 +84,6 @@
           "href": "tel:+34626627124"
         }
       }
-    },
-    {
-      "type": "origin",
-      "id": "origen",
-      "title": "D'on ve l'Espiral",
-      "image": {
-        "file": "joanna-macy",
-        "alt": "Retrat de Joanna Macy",
-        "caption": "Joanna Macy (1929–2025)"
-      },
-      "paragraphs": [
-        "El Treball que Reconnecta va néixer a finals dels anys setanta, quan ==Joanna Macy== (1929–2025) i altres persones, entre elles Chellis Glendinning i Fran Peavey, van comprovar que ==compartir en grup la por i el dolor pel món donava energia per actuar==. Al principi es va dir *Despair and Empowerment Work*.",
-        "Després es va anar difonent amb llibres com *Despair and Personal Power in the Nuclear Age* (Macy, 1983), *Coming Back to Life* (Macy i Molly Young Brown, 1998) i *Active Hope* (Macy i Chris Johnstone, 2012; en castellà, *Esperanza activa*, Ediciones La Llave)."
-      ],
-      "label": "Origen"
     }
   ],
   "photo": {
