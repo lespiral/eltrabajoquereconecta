@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "_serie.html" import slist, dedication %}
+{% from "_news.html" import nlbox %}
 {% block content %}
 <header class="head"><div class="wrap wrap--text">
   <p class="kicker"><a href="{{ aroot }}{{ library_href }}">{{ site.library.title }}</a> · {{ page.kicker }}</p>
@@ -10,5 +11,6 @@
   <h2 class="sr-only">{{ site.series.list }}</h2>
   <div class="serie serie--page">{{ slist(aroot) }}</div>
   {{ dedication(aroot) }}
+  {{ nlbox(aroot) }}
 </div></section>
 {% endblock %}
