@@ -11,8 +11,10 @@
   {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
 </div></header>
 {% endif %}
-{% for s in page.sections %}{{ section(s, aroot) }}{% endfor %}
-{% if page.stem == 'recursos' %}
-<section class="sec sec--nlend"><div class="wrap">{{ nlbox(aroot, site.nlbox.practice) }}</div></section>
+{% for s in page.sections %}
+{# A Recursos, el butlletí va just abans de l'avís «Cuidar el ritmo» (petició de l'Aleix, 31/12/2026) #}
+{% if page.stem == 'recursos' and s.type == 'note' and s.style == 'care' %}
+<section class="sec sec--nlend sec--nlmid"><div class="wrap">{{ nlbox(aroot, site.nlbox.practice) }}</div></section>
 {% endif %}
+{{ section(s, aroot) }}{% endfor %}
 {% endblock %}
