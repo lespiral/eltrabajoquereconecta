@@ -501,3 +501,7 @@ Ordre nou: apunts, butlletí, «Cuidar el ritmo». ES i CA. Comprovat en directe
 ## 31/12/2026 · Portada: butlletí per sobre de l'avís (petició de l'Aleix) — PUBLICAT 31/12 (main f1faf4d, OK de l'Aleix), també a La Espiral i Esperanza Activa
 
 ES i CA, text general del butlletí (Recursos manté el de les pràctiques). Regla a `page.html` i `home.html`: el bloc va abans de qualsevol avís `care`. Comprovat en directe a la portada i La Espiral (ES) i a Esperança Activa (CA).
+
+## 31/12/2026 · La Espiral: Joanna Macy per sobre del butlletí (petició de l'Aleix) — A LA BRANCA `espiral-macy-sobre-butlleti`, SENSE PUBLICAR
+
+Ordre nou (ES i CA): etapes, «De dónde viene la Espiral», butlletí, «Cuidar el ritmo». Pendent: «publica» de l'Aleix.
