@@ -489,3 +489,7 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 ## 30/12/2026 · Apunt 01 amb títol nou — PUBLICAT («publica» de l'Aleix)
 - «Ignacio Martín-Baró, pare de la psicologia de l'alliberament» (es: «padre de la psicología de la liberación»). Adreces sense canvis. Pendent: canviar el títol a Elara Social.
 - Imatges per compartir de l'apunt: títol refet amb la font Gelasio.
+
+## 31/12/2026 · Butlletí a la pàgina de la sèrie de psicologia (petició de l'Aleix) — A LA BRANCA `butlleti-serie-psicologia`, SENSE PUBLICAR
+
+El bloc dels articles, sota la dedicatòria, a `recursos/psicologia-liberacion/` i la versió catalana. Provat en ordinador i mòbil amb Brevo interceptat (cap alta real). Pendent: «publica» de l'Aleix.
