@@ -935,3 +935,4 @@ html:not(.js) .hope__p + .hope__p { margin-top: 14px; }
 
 /* Butlletí a les pràctiques, damunt de les preguntes freqüents */
 .sec--nlmid .nl { margin-inline: auto; }
+.sec--nlmid { padding-bottom: 0; }
