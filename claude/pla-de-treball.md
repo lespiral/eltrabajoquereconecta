@@ -493,3 +493,7 @@ Fonts consultades: Comissió Europea (pàgina de directrius sobre l'art. 50 de l
 ## 31/12/2026 · Butlletí a la pàgina de la sèrie de psicologia (petició de l'Aleix) — PUBLICAT 31/12 (main dcaa3a5, «publica» de l'Aleix)
 
 El bloc dels articles, sota la dedicatòria, a `recursos/psicologia-liberacion/` i la versió catalana. Provat en ordinador i mòbil amb Brevo interceptat (cap alta real). Comprovat en directe (ES i CA, sense cap alta). Per millorar més endavant: el `lastmod` del sitemap es posa a la data del build a totes les URL, encara que la pàgina no canviï.
+
+## 31/12/2026 · Recursos: butlletí per sobre de l'avís (petició de l'Aleix) — A LA BRANCA `butlleti-recursos-sobre-avis`, SENSE PUBLICAR
+
+Ordre nou: apunts, butlletí, «Cuidar el ritmo». ES i CA. Pendent: «publica» de l'Aleix.
