@@ -498,6 +498,6 @@ El bloc dels articles, sota la dedicatòria, a `recursos/psicologia-liberacion/`
 
 Ordre nou: apunts, butlletí, «Cuidar el ritmo». ES i CA. Comprovat en directe.
 
-## 31/12/2026 · Portada: butlletí per sobre de l'avís (petició de l'Aleix) — A LA BRANCA `butlleti-portada`, SENSE PUBLICAR
+## 31/12/2026 · Portada: butlletí per sobre de l'avís (petició de l'Aleix) — PUBLICAT 31/12 (main f1faf4d, OK de l'Aleix), també a La Espiral i Esperanza Activa
 
-ES i CA, text general del butlletí. Pendent: «publica» de l'Aleix.
+ES i CA, text general del butlletí (Recursos manté el de les pràctiques). Regla a `page.html` i `home.html`: el bloc va abans de qualsevol avís `care`. Comprovat en directe a la portada i La Espiral (ES) i a Esperança Activa (CA).
