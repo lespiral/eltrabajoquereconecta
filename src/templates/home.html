@@ -1,6 +1,12 @@
 {% extends "base.html" %}
 {% from "parts.html" import section %}
+{% from "_news.html" import nlbox %}
 {% block content %}
 {% include "_phead.html" %}
-{% for s in page.sections %}{{ section(s, aroot, home_articles) }}{% endfor %}
+{% for s in page.sections %}
+{# El butlletí va just abans de l'avís «Cuidar el ritmo» (petició de l'Aleix, 31/12/2026) #}
+{% if s.type == 'note' and s.style == 'care' %}
+<section class="sec sec--nlend sec--nlmid"><div class="wrap">{{ nlbox(aroot) }}</div></section>
+{% endif %}
+{{ section(s, aroot, home_articles) }}{% endfor %}
 {% endblock %}
