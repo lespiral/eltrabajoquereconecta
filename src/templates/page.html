@@ -12,9 +12,9 @@
 </div></header>
 {% endif %}
 {% for s in page.sections %}
-{# A Recursos, el butlletí va just abans de l'avís «Cuidar el ritmo» (petició de l'Aleix, 31/12/2026) #}
-{% if page.stem == 'recursos' and s.type == 'note' and s.style == 'care' %}
-<section class="sec sec--nlend sec--nlmid"><div class="wrap">{{ nlbox(aroot, site.nlbox.practice) }}</div></section>
+{# El butlletí va just abans de l'avís «Cuidar el ritmo» (petició de l'Aleix, 31/12/2026). A Recursos, amb el text de les pràctiques #}
+{% if s.type == 'note' and s.style == 'care' %}
+<section class="sec sec--nlend sec--nlmid"><div class="wrap">{{ nlbox(aroot, site.nlbox.practice if page.stem == 'recursos' else none) }}</div></section>
 {% endif %}
 {{ section(s, aroot) }}{% endfor %}
 {% endblock %}
